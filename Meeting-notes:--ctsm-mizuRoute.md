@@ -1,4 +1,8 @@
-
+# March 31th 2021
+## Items
+- [ ] 1. restart test with ERS did not go successfully (though looks like it did restart)
+- [ ] 2. how to set new history frequency. 
+ 
 ***
 
 # March 24th 2021
