@@ -1,15 +1,14 @@
 # March 31st 2021
 ## Items
-- [ ] 1. restart test with ERS did not go successfully (though looks like it did restart)
+- [x] 1. restart test with ERS did not go successfully (though looks like it did restart)
 - [ ] 2. how to set new history frequency. 
  
 ## Discussions:
 
 ### 1. restart test
 Just to be informative and compatible with other components. Include current time step to start in restart file, and read in and add one.
-
-### 1.1. short-archive problem
-Erik fix and push it to mizuRoute cesm-coupling branch (in my personal).  This would fix restart test.
+Problem in restart test is due to the ROF short-archive problem
+Erik will fix and push it to mizuRoute cesm-coupling branch (in my personal).  This would fix restart test.
 
 ### 2. history file frequency.
 It is more complex than I thought- history file vs restart file timing. If restart happen in the middle of month and history file is monthly, restart run writes in the existing file not new file.
@@ -24,6 +23,7 @@ e.g.,  if hist_mfilt = 1, only write one time sample per file. If hist_mfilt = 5
 For example if frequency is daily. and hist_mfilt=365 then put daily values in a whole year worth on the file.
 if frequency is yearly, and hist_mfilt=1 then that would put the yearly average for each year on one file.
 
+mid-term plan to do this.
 
 ***
 
