@@ -1,3 +1,13 @@
+# April 6th 2021
+## Items
+- [ ] 1. restart test with ERS issue. update from Erik.
+
+## Discussions:
+
+### 1. restart test
+Looks like cime issues and need further investigations
+
+
 # March 31st 2021
 ## Items
 - [x] 1. restart test with ERS did not go successfully (though looks like it did restart)
