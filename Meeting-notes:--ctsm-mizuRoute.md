@@ -1,3 +1,17 @@
+# April 14th 2021
+## Items
+- [x] 1. short archive issue.
+- [x] 2. restart test with ERS issue.
+
+## Discussions:
+
+### 1. short-archive issue
+Erik fixed. ROF name needed to be mizuroute instead of mizuRoute. merged into pull-request NCAR#181
+
+### 2. restart test issue
+Fixing short-archive issue fixed restart test. restart test passed
+
+
 # April 6th 2021
 ## Items
 - [ ] 1. restart test with ERS issue. update from Erik.
