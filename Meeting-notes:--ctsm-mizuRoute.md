@@ -1,3 +1,12 @@
+# April 21th 2021
+## Items
+- [x] 1. ctsm update.
+
+## Discussions:
+
+### 1. short-archive issue
+Erik will work on this and let me know. Once it is done, 1. Pull ctsm from Erik. 2. run manage_external/checkout_externals. 3. pull cime.
+
 # April 14th 2021
 ## Items
 - [x] 1. short archive issue.
