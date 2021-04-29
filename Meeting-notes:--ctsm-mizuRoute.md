@@ -1,3 +1,9 @@
+# April 29th 2021
+
+## Discussions:
+1. Erik continues on CTSM updates and close to finishing testing. 
+2. Naoki makes mapping file between 0.5 LND grid and river network.
+
 # April 21th 2021
 ## Items
 - [x] 1. ctsm update.
