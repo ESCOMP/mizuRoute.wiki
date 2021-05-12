@@ -1,5 +1,12 @@
 # April 29th 2021
 
+1. PIO issue due to cime update in ctsm. cannot close netcdf. 
+
+2. Area correction. issue #183
+
+
+# April 29th 2021
+
 ## Discussions:
 1. Erik continues on CTSM updates and close to finishing testing. 
 2. Naoki makes mapping file between 0.5 LND grid and river network.
