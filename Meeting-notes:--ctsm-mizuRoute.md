@@ -1,8 +1,8 @@
-# April 29th 2021
+# May 12th 2021
 
 1. PIO issue due to cime update in ctsm. cannot close netcdf. 
 
-2. Area correction. issue #183
+2. Area correction. issue #183. very low priority. this would be needed for inconsistent projection of the grids across the model components
 
 
 # April 29th 2021
