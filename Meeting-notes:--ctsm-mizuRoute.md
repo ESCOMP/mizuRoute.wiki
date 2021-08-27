@@ -1,4 +1,15 @@
+# Aug 27th 2021
+Identified next tasks 
+## Next task items
+- [ ] 1. create hcru_hcru_HDMA and hcru_hcru_rMERIT grids.
+- [ ] 2. Incorporate another CTSM update.
+- [ ] 3. Remove time dimension from restart file, but write timing information.
+- [ ] 4. Check if MPI-serial works to compile without MPI library.
+- [ ] 5. Slowly work on tracer (maybe).
+
 # Aug 18th 2021
+Meeting with Jim and Mariana
+
 PIO history file writing was resolved at [#203](https://github.com/NCAR/mizuRoute/pull/203)
 
 pioSystem was initialized at CIME, and do not need to be initialized within mizuRoute. mizuRoute was confused between pioSystem initialized at CIME and the one initialized within mizuRoute
