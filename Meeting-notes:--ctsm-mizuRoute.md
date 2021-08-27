@@ -1,3 +1,8 @@
+# Aug 18th 2021
+PIO history file writing was resolved at [#203](https://github.com/NCAR/mizuRoute/pull/203)
+
+pioSystem was initialized at CIME, and do not need to be initialized within mizuRoute. mizuRoute was confused between pioSystem initialized at CIME and the one initialized within mizuRoute
+
 # May 12th 2021
 
 1. PIO issue due to cime update in ctsm. cannot close netcdf. 
