@@ -1,9 +1,15 @@
+# Sep 9th 2021
+Items to talk about
+1. hybrid run CTSM
+2. Update on incorporating recent CTSM update
+
+
 # Aug 27th 2021
 Identified next tasks 
 ## Next task items
 - [ ] 1. create hcru_hcru_HDMA and hcru_hcru_rMERIT grids.
 - [ ] 2. Incorporate another CTSM update.
-- [ ] 3. Remove time dimension from restart file, but write timing information.
+- [x] 3. Remove time dimension from restart file, but write timing information.
 - [ ] 4. Check if MPI-serial works to compile without MPI library.
 - [ ] 5. Slowly work on tracer (maybe).
 
