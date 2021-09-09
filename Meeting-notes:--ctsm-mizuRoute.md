@@ -7,7 +7,7 @@ Items to talk about
 # Aug 27th 2021
 Identified next tasks 
 ## Next task items
-- [ ] 1. create hcru_hcru_HDMA and hcru_hcru_rMERIT grids.
+- [x] 1. create hcru_hcru_HDMA and hcru_hcru_rMERIT grids.
 - [ ] 2. Incorporate another CTSM update.
 - [x] 3. Remove time dimension from restart file, but write timing information.
 - [ ] 4. Check if MPI-serial works to compile without MPI library.
