@@ -1,7 +1,7 @@
 # Sep 16th 2021
 - [x] Dave tells me mizuRoute's importance is that we don't have in-house ROF component expertise. so hopefully mizuRoute can handle that. mizuRoute also allows us to run on HRU's which is likely important for some types of work for CTSM.  
 
-Ok, good to know.
+- Ok, good to know.
 
 - [x] cime issues and PR.   
 
