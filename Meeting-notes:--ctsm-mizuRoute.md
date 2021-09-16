@@ -1,11 +1,17 @@
 # Sep 16th 2021
 - [x] Dave tells me mizuRoute's importance is that we don't have in-house ROF component expertise. so hopefully mizuRoute can handle that. mizuRoute also allows us to run on HRU's which is likely important for some types of work for CTSM.  
+
 Ok, good to know.
+
 - [x] cime issues and PR.   
+
 Included off-line mapping file in grid_config. can merge soon. 
 
 - [ ] mizuRoute issues for coupling
+
+
 - [x] Running with different number of threads for different components? Does that work for nuopc now?  
+
 yes. should be able to do. need to try.
 
 # Sep 9th 2021
