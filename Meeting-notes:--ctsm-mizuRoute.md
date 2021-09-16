@@ -3,16 +3,16 @@
 
 - Ok, good to know.
 
- [x] cime issues and PR.   
+- [x] cime issues and PR.   
 
-Included off-line mapping file in grid_config. can merge soon. 
+- Included off-line mapping file in grid_config. can merge soon. 
 
- [ ] mizuRoute issues for coupling
+- [x] mizuRoute issues for coupling
+- Included off-line mapping file in grid_config. can merge soon
 
+- [x] Running with different number of threads for different components? Does that work for nuopc now?  
 
- [x] Running with different number of threads for different components? Does that work for nuopc now?  
-
-yes. should be able to do. need to try.
+- yes. should be able to do. need to try.
 
 # Sep 9th 2021
 Items to talk about
