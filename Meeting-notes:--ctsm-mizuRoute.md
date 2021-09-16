@@ -1,3 +1,9 @@
+# Sep 16th 2021
+- Dave tells me mizuRoute's importance is that we don't have in-house ROF component expertise. so hopefully mizuRoute can handle that. mizuRoute also allows us to run on HRU's which is likely important for some types of work for CTSM.
+- cime issues and PR
+- mizuRoute issues for coupling
+- [x] Running with different number of threads for different components? Does that work for nuopc now?  yes. should be able to do. need to try.
+
 # Sep 9th 2021
 Items to talk about
 1. hybrid run CTSM
