@@ -7,7 +7,7 @@
   Global: 2-degree x MERIT-hydro,  2-degree x HDMA, 1-degree x MERIT-hydro,  1-degree x HDMA, 1/2-degree x MERIT-hydro,  1/2-degree x HDMA
   NLDAS: 1/8-degree x MERIT-hydro, 1/8-degree x HDMA
 
-  note:  a few cases are failing.  see issue [#226](https://github.com/ESCOMP/mizuRoute/issues/226), issue [#227](https://github.com/ESCOMP/mizuRoute/issues/227), 
+  note:  a few cases are failing.  see issue [#226](https://github.com/ESCOMP/mizuRoute/issues/226), issue [#227](https://github.com/ESCOMP/mizuRoute/issues/227)
 
 ## Limitations
 
@@ -32,19 +32,19 @@
 
 ## Need to address 
 
-- many errors in izumi
+- [ ] many errors in izumi
 
-- restart run won't write the existing history file. It will create new history file.
+- [ ] restart run won't write the existing history file. It will create new history file.
 
-- hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
+- [ ] hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
-- Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
+- [ ] Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
 
-- Need to pass evaporation/precipitation variable from LND for lake evaporation.
+- [ ] Need to pass evaporation/precipitation variable from LND for lake evaporation.
 
-- Need to Handle irrigation demands (more details?)
+- [ ] Need to Handle irrigation demands (more details?)
 
-- Need to pass QGWL variable (match up with MOSART functioning)
+- [ ] Need to pass QGWL variable (match up with MOSART functioning)
 
 
 ## Wish lists (long term)
