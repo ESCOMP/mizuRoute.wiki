@@ -1,20 +1,58 @@
 # As of 02-06-2022
 
+## what's working
+
+- one way coupling on cheyenne with intel
+
+  Global: 2-degree x MERIT-hydro,  2-degree x HDMA, 1-degree x MERIT-hydro,  1-degree x HDMA, 1/2-degree x MERIT-hydro,  1/2-degree x HDMA
+  NLDAS: 1/8-degree x MERIT-hydro, 1/8-degree x HDMA
+
+  note:  a few cases are failing.  see issue [#226](https://github.com/ESCOMP/mizuRoute/issues/226), issue [#227](https://github.com/ESCOMP/mizuRoute/issues/227), 
+
 ## Limitations
 
-- history files are yearly, monthly, daily
+- history files are yearly, monthly, daily (maybe ok)
 
-- restart requires the same number of MPI tasks as previous run. Otherwise, reach initialization uses the reach states at wrong reach. This is because the domain decomposition depends on the number of MPI tasks.   see issue
+- history output is identical to routing time step. No aggregation is implemented.
 
-- restart run won't write the existing history file. it will create new history file.  see issue
+- restart requires the same number of MPI tasks as previous run. Otherwise, reach initialization uses the reach states at wrong reach. This is because the domain decomposition depends on the number of MPI tasks.   see [#228](https://github.com/ESCOMP/mizuRoute/issues/228)
 
-- Hybrid run requires speed improvements.
+- Hybrid parallel (MPI and openMP) run needs to be tested (maybe working).  mizuRoute speeds up substantially with hybrid parallel.
 
-- Potential memory issue in MPI only run, if MPI tasks use many cores in each node.  
+- Potential memory issue in MPI only run especially for MERIT-Hydro network, if MPI tasks use many cores in each node.  
 
-- coupling is limited to one-way from LND to ROF.   
-
+- coupling is limited to one-way from LND to ROF.
 
 - PIO issue with gnu compiler (random failures). This has been problem for a few years now.
 
 - Lake model takes significantly large memory usage. Potentially problem for MERIT-Hydro network (not implemented yet).
+
+- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean for hill-slope)
+
+
+## Need to address 
+
+- many errors in izumi
+
+- restart run won't write the existing history file. It will create new history file.
+
+- hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
+
+- Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
+
+- Need to pass evaporation/precipitation variable from LND for lake evaporation.
+
+- Need to Handle irrigation demands (more details?)
+
+- Need to pass QGWL variable (match up with MOSART functioning)
+
+
+## Wish lists (long term)
+
+- Need to transport ice separately (match up with MOSART capability) 
+
+- river-ocean coupling
+
+- Tracer capability
+
+- stream temperature.
