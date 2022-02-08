@@ -7,7 +7,7 @@
   Global: 2-degree x MERIT-hydro,  2-degree x HDMA, 1-degree x MERIT-hydro,  1-degree x HDMA, 1/2-degree x MERIT-hydro,  1/2-degree x HDMA
   NLDAS: 1/8-degree x MERIT-hydro, 1/8-degree x HDMA
 
-  note:  a few cases are failing.  see issue [#226](https://github.com/ESCOMP/mizuRoute/issues/226), issue [#227](https://github.com/ESCOMP/mizuRoute/issues/227)
+  note:  a few cases are failing.  see issue [#226](https://github.com/ESCOMP/mizuRoute/issues/226) and issue [#227](https://github.com/ESCOMP/mizuRoute/issues/227)
 
 ## Limitations
 
