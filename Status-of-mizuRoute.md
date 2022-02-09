@@ -30,8 +30,6 @@
 
 - Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about hill-slope)
 
-- Quick visualization for history file (it is in vector format)
-
 ## Need to address 
 
 - [ ] many errors in izumi
@@ -52,6 +50,8 @@
 
 
 ## Wish lists (long term)
+
+- Quick visualization for history file (it is in vector format)
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
 
