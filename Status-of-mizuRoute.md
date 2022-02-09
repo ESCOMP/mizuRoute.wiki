@@ -38,7 +38,7 @@
 
 - [ ] hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
-- [ ] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
+- [ ] **Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.**
 
 - [ ] Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
 
@@ -51,11 +51,11 @@
 
 ## Wish lists (long term)
 
-- Quick visualization for history file (it is in vector format)
+- **Quick visualization for history file (it is in vector format)**
 
-- Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
+- **Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?**
 
-- river-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.
+- **river-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.**
 
 - Tracer capability.
 
