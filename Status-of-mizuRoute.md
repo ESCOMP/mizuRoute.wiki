@@ -5,6 +5,7 @@
 - one way coupling on cheyenne with intel
 
   Global: 2-degree x MERIT-hydro,  2-degree x HDMA, 1-degree x MERIT-hydro,  1-degree x HDMA, 1/2-degree x MERIT-hydro,  1/2-degree x HDMA
+  
   NLDAS: 1/8-degree x MERIT-hydro, 1/8-degree x HDMA
 
   note:  a few cases are failing.  see issue [#226](https://github.com/ESCOMP/mizuRoute/issues/226) and issue [#227](https://github.com/ESCOMP/mizuRoute/issues/227)
@@ -27,8 +28,9 @@
 
 - Lake model takes significantly large memory usage. Potentially problem for MERIT-Hydro network (not implemented yet).
 
-- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean for hill-slope)
+- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about hill-slope)
 
+- Quick visualization for history file (it is in vector format)
 
 ## Need to address 
 
@@ -37,6 +39,8 @@
 - [ ] restart run won't write the existing history file. It will create new history file.
 
 - [ ] hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
+
+- [ ] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
 
 - [ ] Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
 
@@ -49,10 +53,10 @@
 
 ## Wish lists (long term)
 
-- Need to transport ice separately (match up with MOSART capability) 
+- Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
 
-- river-ocean coupling
+- river-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.
 
-- Tracer capability
+- Tracer capability.
 
 - stream temperature.
