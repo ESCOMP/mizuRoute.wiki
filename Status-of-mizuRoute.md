@@ -1,4 +1,4 @@
-# As of 02-06-2022
+# As of 03-21-2022
 
 ## what's working
 
@@ -50,14 +50,15 @@
 
 - [ ] Need to pass QGWL variable (match up with MOSART functioning)
 
-
-## Wish lists (long term)
-
-- Quick visualization for history file (it is in vector format).
+## One year goal - for CESM3 release
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
 
 - River-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.
+
+## Wish lists (long term)
+
+- Quick visualization for history file (it is in vector format).
 
 - Tracer capability.
 
