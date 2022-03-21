@@ -34,7 +34,7 @@
 
 - [ ] many errors in izumi
 
-- [x] restart run won't write the existing history file. It will create new history file. #260, #269
+- [x] restart run won't write the existing history file. It will create new history file. [#260](https://github.com/ESCOMP/mizuRoute/pull/260), [#269](https://github.com/ESCOMP/mizuRoute/pull/269)
 
 - [ ] hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
