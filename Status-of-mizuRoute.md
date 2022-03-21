@@ -1,4 +1,6 @@
-# As of 03-21-2022
+**If you edit, please edit the date as well**
+
+##  As of 03-21-2022
 
 ## what's working
 
@@ -50,7 +52,7 @@
 
 - [ ] Need to pass QGWL variable (match up with MOSART functioning)
 
-## One year goal - for CESM3 release
+## One year goal for CESM3 release
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
 
