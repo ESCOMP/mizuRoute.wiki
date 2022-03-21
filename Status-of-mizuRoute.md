@@ -38,7 +38,7 @@
 
 - [ ] hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
-- [ ] **Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.**
+- [ ] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
 
 - [ ] Along with above gauge data add scripts to the repository for mizuRoute that allow simple visualization similar to the Land Model diagnostic package which displays river flow of major rivers (top 50), as well as total annual discharge to each major ocean (Global, Atlantic, Pacific, Indian)
 
@@ -53,11 +53,11 @@
 
 ## Wish lists (long term)
 
-- **Quick visualization for history file (it is in vector format)**
+- Quick visualization for history file (it is in vector format).
 
-- **Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?**
+- Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
 
-- **river-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.**
+- **river-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.
 
 - Tracer capability.
 
