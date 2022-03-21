@@ -57,7 +57,7 @@
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
 
-- **river-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.
+- River-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.
 
 - Tracer capability.
 
