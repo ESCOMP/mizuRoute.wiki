@@ -2,7 +2,13 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 ***
 
+# Mar 31th, 2022
 
+NLDA-USGS issue. need to describe what happen in issue (Erik) and Naoki add the cause (need to look at the code)
+
+Warning: external config change.  mizuRoute points to the specific tag and the lates branch is commented out now in .gitmodule 
+
+gitHub auto close issue when merging the pull-request. Need to add close (fix, or resolve) #issue number in main comment section. Then if the pull-request is merged, the issue tagged will close.
 
 # Mar 17th, 2022
 
