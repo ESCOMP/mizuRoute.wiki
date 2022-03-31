@@ -34,6 +34,8 @@
 
 ## Need to address 
 
+- [ ] history output aggregation
+
 - [ ] many errors in izumi
 
 - [x] restart run won't write the existing history file. It will create new history file. [#260](https://github.com/ESCOMP/mizuRoute/pull/260), [#269](https://github.com/ESCOMP/mizuRoute/pull/269)
