@@ -2,6 +2,11 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 ***
 
+# Apr 14th, 2022
+
+With Dave L.
+Naoki -- still trouble with the build? I did get the openmpi intel build fix PR to go into cime.
+
 # Mar 31th, 2022
 
 NLDA-USGS issue. need to describe what happen in issue (Erik) and Naoki add the cause (need to look at the code)
