@@ -1,6 +1,13 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 ***
+# Apr 20th, 2022
+With Sean
+
+Sean said need flood information from the river model
+
+It would be good to create test case for a basin (e.g.,Columbia, Colorado River) for Sean to to be able to test CTSM-mizuRoute
+
 
 # Apr 14th, 2022
 
