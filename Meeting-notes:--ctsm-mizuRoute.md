@@ -4,7 +4,7 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 # Apr 20th, 2022
 With Sean
 
-Sean said need flood information from the river model
+Sean said need flood information from the river model. This may require mizuRoute uses compound channel (or use river channel depth and compute flood volume when routed flow depth exceed the depth.  need to provide river depth as river parameters)
 
 It would be good to create test case for a basin (e.g.,Columbia, Colorado River) for Sean to to be able to test CTSM-mizuRoute
 
