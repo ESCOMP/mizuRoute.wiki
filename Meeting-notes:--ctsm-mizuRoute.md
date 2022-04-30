@@ -4,9 +4,9 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 # Apr 20th, 2022
 With Sean
 
-Sean said hillslope hydrology needs flood information from the river model. This may require mizuRoute uses compound channel (or use river channel depth and compute flood volume when routed flow depth exceed the depth. river depth for each reach as river parameters will be required, or estimated with some empirical equation if exist, just like river width computed now).
+Sean said hillslope hydrology needs flood information from the river model. This may require mizuRoute to use a compound channel (or use river channel depth) and compute flood volume when routed flow depth exceed the depth. river depth for each reach as river parameters will be required, or estimated with some empirical equation if exist, just like river width computed now.
 
-Will have to handle negative flow and irrigation.  Currently mizuRoute is able to inject or extract water from any reaches. mizuRoute needs to know which reaches and how much (this can be from user or coupler).
+Will have to handle negative flow and irrigation, which are coming from CLM.  Currently mizuRoute is able to inject or extract water from any reaches. mizuRoute needs to know which reaches, how much and when (this can be from user - time series of water injection/abstraction or CLM through the coupler).
 
 It would be good to create test case for a basin (e.g.,Columbia, Colorado River) for Sean to to be able to test CTSM-mizuRoute
 
