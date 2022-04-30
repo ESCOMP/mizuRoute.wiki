@@ -10,8 +10,7 @@ Will have to handle negative flow and irrigation, which are coming from CLM.  Cu
 
 It would be good to create test case for a basin (e.g.,Columbia, Colorado River) for Sean to to be able to test CTSM-mizuRoute
 
-[test](https://user-images.githubusercontent.com/5290615/166084159-c4f42759-9540-425e-878b-2c67840a6f12.mp4): 
-https://user-images.githubusercontent.com/5290615/166084159-c4f42759-9540-425e-878b-2c67840a6f12.mp4
+[overall mizuRoute procedure](https://user-images.githubusercontent.com/5290615/166084159-c4f42759-9540-425e-878b-2c67840a6f12.mp4){:target="_blank"}
 
 
 # Apr 14th, 2022
