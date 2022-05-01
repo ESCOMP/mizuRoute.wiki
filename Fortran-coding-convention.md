@@ -1,4 +1,4 @@
-Here are some coding guideline based on [CSU](https://alm.engr.colostate.edu/cb/wiki/16983). Also refer to [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions). You will find similar guidelines.
+Here are some coding guideline adapted from [CSU guidelines](https://alm.engr.colostate.edu/cb/wiki/16983). Also refer to [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions). You will find similar guidelines.
 
 # Table of Contents
 1. [Encouraged Features](#encouraged)
