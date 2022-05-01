@@ -1,4 +1,4 @@
-Here are some coding guideline. Also refer to [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions). You will find similar guidelines.
+Here are some coding guideline based on [CSU](https://alm.engr.colostate.edu/cb/wiki/16983). Also refer to [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions). You will find similar guidelines.
 
 # Table of Contents
 1. [Encouraged Features](#encouraged)
@@ -44,9 +44,9 @@ These usually help in the robustness of the code (by checking interface compatib
 * Use free format syntax.
 * Use consistent indentation across the code. Each level of indentation should use at least two spaces.
 * Use modules to organize source code.
-* FORTRAN keywords (e.g., DATA) shall not be used as variable names.
+* FORTRAN keywords (e.g., DATA) should not be used as variable names.
 * Use meaningful, understandable names for variables and parameters. Recognized abbreviations are acceptable as a means of preventing variable names getting too long.
-* Each externally-called function, subroutine, should contain a header. The content and style of the header should be consistent across the system, and should include the functionality of the function, as well as the description of the arguments, the author(s) names. A header could be replaced by a limited number of descriptive comments for small subroutines.
+* Each externally-called function and subroutine should contain a header. The content and style of the header should be consistent across the system, and should include the functionality of the function, as well as the description of the arguments. A header could be replaced by a limited number of descriptive comments for small subroutines.
 * Hard-coded numbers should be avoided when passed through argument lists since a compiler flag, which defines a default precision for constants, cannot be guaranteed.
 
 #### Recommended
@@ -72,7 +72,7 @@ These usually help in the robustness of the code (by checking interface compatib
 
 ## Robustness <a name="robustness"></a>
 #### Required
-* Use Implicit NONE in all codes: main programs, modules, etc. To ensure correct size and type declarations of variables/arrays.
+* Use `Implicit none` in all codes: main programs, modules, etc. To ensure correct size and type declarations of variables/arrays.
 * Use PRIVATE in modules before explicitly listing data, functions, procedures to be PUBLIC. This ensures encapsulation of modules and avoids potential naming conflicts. Exception to previous statement is when a module is entirely dedicated to PUBLIC data/functions (e.g. a module dedicated to constants).
 * Initialize all variables. Do not assume machine default value assignments.
 * Do not initialize variables of one type with values of another.
@@ -91,6 +91,7 @@ These usually help in the robustness of the code (by checking interface compatib
 
 ## Arrays <a name="arrays"></a>
 #### Required
+
 ## Dynamic Memory Allocation and Pointers <a name="memory"></a>
 
 #### Required
@@ -111,12 +112,10 @@ These usually help in the robustness of the code (by checking interface compatib
 ## Looping <a name="looping"></a>
 #### Required
 * Do not use GOTO to exit/cycle loops, use instead EXIT or CYCLE statements.
-
-#### Recommended
 * No numbered DO loops such as (DO 10 ...10 CONTINUE).
 
 ## I/O <a name="IO"></a>
-The second paragraph text
+xxxx
 
 ## Functions/Procedures <a name="procedures"></a>
 #### Required
@@ -160,9 +159,8 @@ The second paragraph text
 
 ## Obsolescent and discouraged Features <a name="discouraged"></a>
 
-* Do not use GOTO statements. These are hard to maintain and complicate understanding the code. If absolutely necessary to use GOTO (if using other constructs complicates the code structure), thoroughly document the use of the GOTO.
-
 #### Required
+* Do not use GOTO statements. These are hard to maintain and complicate understanding the code. 
 * No Common blocks. Modules are a better way to declare/store static data, with the added ability to mix data of various types, and to limit access to contained variables through use of the ONLY and PRIVATE clauses.
 * No assigned and computed GO TOs - use the CASE construct instead
 * No arithmetic IF statements - use the block IF construct instead
@@ -179,7 +177,7 @@ The second paragraph text
 * Do not make use of the equivalence statement, especially for variables of different types. Use pointers or derived types instead.
 
 #### Encouraged
-* No implicitly changing the shape of an array when passing it into a subroutine. Although actually forbidden in the standard it was very common practice in FORTRAN 77 to pass 'n' dimensional arrays into a subroutine where they would, say, be treated as a 1 dimensional array. This practice, though banned in Fortran 90, is still possible possiblewith external routines for which no Interface block has been supplied. This only works because of assumptions made about how the data is stored.
+* No implicitly changing the shape of an array when passing it into a subroutine. Although actually forbidden in the standard it was very common practice in FORTRAN 77 to pass 'n' dimensional arrays into a subroutine where they would, say, be treated as a 1 dimensional array. This practice, though banned in Fortran 90, is still possible possible with external routines for which no Interface block has been supplied. This only works because of assumptions made about how the data is stored.
 
 
 ## References <a name="references"></a>
