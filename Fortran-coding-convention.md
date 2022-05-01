@@ -14,7 +14,7 @@
 
 ## Source Files
 
-## Encouraged Features <a name="encourage"></a>
+## Encouraged Features <a name="encouraged"></a>
 Some introduction text, formatted in heading 2 style
 
 ## Interoperability and Portability <a name="portability"></a>
