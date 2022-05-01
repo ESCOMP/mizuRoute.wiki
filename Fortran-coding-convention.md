@@ -1,4 +1,4 @@
-Try to follow [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions) 
+Here are some coding guideline. Also refer to [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions). You will find similar guidelines.
 
 # Table of Contents
 1. [Encouraged Features](#encouraged)
