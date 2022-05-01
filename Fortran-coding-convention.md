@@ -1,4 +1,4 @@
-This is adapted from https://alm.engr.colostate.edu/cb/wiki/16983#section-General+Coding+Guidelines
+Try to follow [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions#CLMCodingConventions-Indentationindent) 
 
 # Table of Contents
 1. [Encouraged Features](#encouraged)
