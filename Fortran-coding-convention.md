@@ -1,4 +1,4 @@
-Try to follow [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions#CLMCodingConventions-Indentationindent) 
+Try to follow [CLM coding guideline](https://wiki.ucar.edu/display/ccsm/CLM+Coding+Conventions) 
 
 # Table of Contents
 1. [Encouraged Features](#encouraged)
