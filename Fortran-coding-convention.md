@@ -168,10 +168,10 @@ xxxx
 * Avoid DATA, ASSIGN Labeled DO BACKSPACE Blank COMMON, BLOCK DATA
 * Branch to END IF outside the block IF
 * DO non-integer Control
-* Hollerith Constants
-* PAUSE
-* multple RETURN
-* Alternate RETURN
+* No Hollerith Constants
+* No PAUSE
+* No multiple RETURN
+* No Alternate RETURN
 
 #### Recommended
 * Do not make use of the equivalence statement, especially for variables of different types. Use pointers or derived types instead.
