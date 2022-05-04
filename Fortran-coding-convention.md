@@ -111,7 +111,7 @@ These usually help in the robustness of the code (by checking interface compatib
 
 ## Looping <a name="looping"></a>
 #### Required
-* Do not use GOTO to exit/cycle loops, use instead EXIT or CYCLE statements.
+* Do not use `GOTO` to exit/cycle loops, use instead `EXIT` or `CYCLE` statements.
 * No numbered DO loops such as (DO 10 ...10 CONTINUE).
 
 ## I/O <a name="IO"></a>
@@ -119,16 +119,16 @@ xxxx
 
 ## Functions/Procedures <a name="procedures"></a>
 #### Required
-* The SAVE statement is discouraged; use module variables for state saving.
+* The `SAVE` statement is discouraged; use module variables for state saving.
 * Do not use an entry in a function subprogram.
 * Functions must not have pointer results.
-* The names of intrinsic functions (e.g., SUM) shall not be used for user-defined functions.
+* The names of intrinsic functions (e.g., `SUM`) should not be used for user-defined functions.
 * Procedures that return a single value should be functions; note that single values could also be user-defined types.
 * All communication with the module should be through the argument list or it should access its module variables.
 
 #### Recommended
-* All dummy arguments, except pointers, should include the INTENT clause in their declaration
-* Limit use of type specific intrinsic functions (e.g., AMAX, DMAX - use MAX in all cases).
+* All dummy arguments, except pointers, should include the `INTENT` clause in their declaration
+* Limit use of type specific intrinsic functions (e.g., `AMAX`, `DMAX` - use `MAX` in all cases).
 * Avoid statically dimensioned array arguments in a function/subroutine.
 * Check for invalid argument values.
 
@@ -141,7 +141,7 @@ xxxx
 ## General Coding Guidelines <a name="guidelines"></a>
 #### Required
 * Document the function interface: argument name, type, unit, description, constraint, defaults.
-* The INCLUDE statement shall not be used; use the USE statement instead.
+* `INCLUDE` statement should be avoided; use the `USE` statement instead.
 
 #### Recommended
 * Try to limit source column length, including comments, to 80 columns (or follow language specific limits).
