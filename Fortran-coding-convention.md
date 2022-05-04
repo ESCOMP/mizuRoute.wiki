@@ -26,7 +26,7 @@ These usually help in the robustness of the code (by checking interface compatib
 
 ## Interoperability and Portability <a name="portability"></a>
 ####  Required
-* Source code must conform to the ISO Fortran95 standard.
+* Source code must conform to the ISO Fortran03 standard.
 * No compiler- or platform-dependent extensions shall be used.
 * No use shall be made of compiler-dependent error specifier values (e.g. IOSTAT or STAT values).
 * Source code must compiled and run under gfortran (a part of the GNU Compiler Collection) and ifort (a part of the intel Compiler Collection) and ideally NVIDIA.
