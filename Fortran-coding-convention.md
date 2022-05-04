@@ -62,7 +62,7 @@ These usually help in the robustness of the code (by checking interface compatib
 * Use the same indentation for comments as for the rest of the code.
 * Functions, procedures, data that are naturally linked should be grouped in modules.
 * Limit to 80 the number of characters per line (maximum allowed under ISO is 132)
-* Use of operators <, >, <=, >=, ==, /= is encouraged (for readability) instead of .lt., .gt., .le., .ge., .eq., .ne.
+* Use of operators `<, >, <=, >=, ==, /=` is encouraged (for readability) instead of `.lt., .gt., .le., .ge., .eq., .ne.`
 * Modules should be named the same name as the files they reside in: To simplify the makefiles that compile them. Consequently, multiple modules in a single file are to be avoided where possible.
 * Use blanks to improve the appearance of the code, to separate syntactic elements (on either side of equal signs, etc) in type declaration statements
 * Always use the :: notation, even if there are no attributes.
@@ -73,7 +73,7 @@ These usually help in the robustness of the code (by checking interface compatib
 ## Robustness <a name="robustness"></a>
 #### Required
 * Use `Implicit none` in all codes: main programs, modules, etc. To ensure correct size and type declarations of variables/arrays.
-* Use PRIVATE in modules before explicitly listing data, functions, procedures to be PUBLIC. This ensures encapsulation of modules and avoids potential naming conflicts. Exception to previous statement is when a module is entirely dedicated to PUBLIC data/functions (e.g. a module dedicated to constants).
+* Use `PRIVATE` in modules before explicitly listing data, functions, procedures to be `PUBLIC`. This ensures encapsulation of modules and avoids potential naming conflicts. Exception to previous statement is when a module is entirely dedicated to PUBLIC data/functions (e.g. a module dedicated to constants).
 * Initialize all variables. Do not assume machine default value assignments.
 * Do not initialize variables of one type with values of another.
 
