@@ -2,7 +2,7 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 ***
 # May 4th, 2022
-Reviewed mizuRoute overall procedure and hillslope hydrology for brainstorming the coupling both.
+Reviewed mizuRoute overall procedure and hillslope hydrology for brainstorming how to couple both. If the spatial unit resolutions of mizuRoute and hillslope hydrology are the same, that would be ideal. if not, remapping could still work technically. 
 
 Reviewed coding guidelines (new wiki page)
 
