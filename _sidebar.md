@@ -4,4 +4,4 @@
 
 3. [Running CTSM-mizuRoute with debugger in cheyenne](https://github.com/ESCOMP/mizuRoute/wiki/Running-CTSM-mizuRoute-with-debugger-in-cheyenne)
 
-2. [mizuRoute Status](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute)
+4. [mizuRoute Status](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute)
