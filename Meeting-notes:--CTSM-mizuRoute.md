@@ -1,6 +1,13 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 ***
+# May 4th, 2022
+Reviewed mizuRoute overall procedure and hillslope hydrology for brainstorming the coupling both.
+
+Reviewed coding guidelines (new wiki page)
+
+To-do:  Naoki: Merge #274.  Work on incorporating gauge meta.   Erik: test on Izumi.
+
 # Apr 20th, 2022
 With Sean
 
