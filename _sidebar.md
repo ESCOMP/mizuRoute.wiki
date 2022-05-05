@@ -1,3 +1,3 @@
-* Meeting Notes
+* [ctsm-mizuRoute meeting notes](https://github.com/NCAR/mizuRoute/wiki/Meeting-notes:--ctsm-mizuRoute)
 
-[ctsm-mizuRoute meeting](https://github.com/NCAR/mizuRoute/wiki/Meeting-notes:--ctsm-mizuRoute)
+* [mizuRoute Status](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute)
