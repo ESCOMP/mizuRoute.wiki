@@ -6,7 +6,11 @@ Reviewed mizuRoute overall procedure and hillslope hydrology for brainstorming t
 
 Reviewed coding guidelines (new wiki page)
 
-To-do:  Naoki: Merge #274.  Work on incorporating gauge meta.   Erik: test on Izumi.
+#### To-do:
+
+Naoki: Merge #274. Work on incorporating gauge meta.
+
+Erik: test on Izumi.
 
 # Apr 20th, 2022
 With Sean
