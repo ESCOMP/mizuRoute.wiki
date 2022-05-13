@@ -18,6 +18,7 @@ Does it make sense to output only at those sites?
 
 wish list: Create diagnostic packages. look at examples and replicate this. then build new 
 
+irrigation/lake is first then ocean coupling
 
 # May 4th, 2022
 Reviewed mizuRoute overall procedure and hillslope hydrology (See Apr 20th notes) for brainstorming how to couple both. If the spatial resolutions of mizuRoute and hillslope hydrology are the same, that would be ideal. if not, remapping could still work technically. 
