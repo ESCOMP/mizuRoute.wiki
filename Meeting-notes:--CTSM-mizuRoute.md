@@ -20,6 +20,7 @@ maybe higher priority is tracer to route ice (snow cap in clm). irrigation/lake 
 
 wish list: Create diagnostic packages. look at examples and replicate this. then build new 
 
+send total water mass back to clm.
 
 # May 4th, 2022
 Reviewed mizuRoute overall procedure and hillslope hydrology (See Apr 20th notes) for brainstorming how to couple both. If the spatial resolutions of mizuRoute and hillslope hydrology are the same, that would be ideal. if not, remapping could still work technically. 
