@@ -3,6 +3,18 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 ***
 # May 13th, 2022
 
+### gauge meta.  
+
+Currently mizuRoute outputs discharge (and other variables) at all the river reaches in the network. I have a few global river discharge at gauges. 
+
+* Dai, A. (2017). Dai and Trenberth global river flow and continental discharge dataset. https://doi.org/10.5065/D6V69H1T
+
+* Beck, H. E., de Roo, A., & van Dijk, A. I. J. M. (2015). Global maps of streamflow characteristics based on observations from several thousand catchments. Journal of Hydrometeorology, 16(4), 1478–1501.
+
+D17 data has ~900 sites (large river outlet)
+B15 data has ~21,000 sites (including interiors)
+
+Does it make sense to output only at those sites? 
 
 
 # May 4th, 2022
