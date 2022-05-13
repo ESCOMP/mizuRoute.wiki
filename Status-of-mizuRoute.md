@@ -1,6 +1,6 @@
 **If you edit, please edit the date as well**
 
-##  As of 03-21-2022
+##  As of 05-13-2022
 
 ## what's working
 
@@ -60,6 +60,8 @@
 
 - River-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.
 
+- River-hillslope coupling. 
+
 ## Wish lists (long term)
 
 - Quick visualization for history file (it is in vector format).
@@ -67,3 +69,5 @@
 - Tracer capability.
 
 - stream temperature.
+
+- online regrid.
