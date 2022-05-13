@@ -12,9 +12,11 @@ Currently mizuRoute outputs discharge (and other variables) at all the river rea
 * Beck, H. E., de Roo, A., & van Dijk, A. I. J. M. (2015). Global maps of streamflow characteristics based on observations from several thousand catchments. Journal of Hydrometeorology, 16(4), 1478–1501.
 
 D17 data has ~900 sites (large river outlet)
-B15 data has ~21,000 sites (including interiors)
+B15 data has ~21,000 sites (including inlands)
 
 Does it make sense to output only at those sites? 
+
+wish list: Create diagnostic packages. look at examples and replicate this. then build new 
 
 
 # May 4th, 2022
