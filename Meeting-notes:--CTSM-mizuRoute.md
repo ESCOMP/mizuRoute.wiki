@@ -16,9 +16,10 @@ B15 data has ~21,000 sites (including inlands)
 
 Does it make sense to output only at those sites? 
 
+maybe higher priority is tracer to route ice (snow cap in clm). irrigation/lake is first then ocean coupling
+
 wish list: Create diagnostic packages. look at examples and replicate this. then build new 
 
-irrigation/lake is first then ocean coupling
 
 # May 4th, 2022
 Reviewed mizuRoute overall procedure and hillslope hydrology (See Apr 20th notes) for brainstorming how to couple both. If the spatial resolutions of mizuRoute and hillslope hydrology are the same, that would be ideal. if not, remapping could still work technically. 
