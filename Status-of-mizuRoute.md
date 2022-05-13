@@ -34,6 +34,8 @@
 
 ## Need to address 
 
+- [ ] Need to Handle irrigation demands (more details?)
+
 - [ ] history output aggregation
 
 - [ ] many errors in izumi
@@ -49,8 +51,6 @@
 - [ ] Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
 
 - [ ] Need to pass evaporation/precipitation variable from LND for lake evaporation.
-
-- [ ] Need to Handle irrigation demands (more details?)
 
 - [ ] Pass back QVOLR to CTSM
 
