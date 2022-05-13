@@ -52,6 +52,8 @@
 
 - [ ] Need to Handle irrigation demands (more details?)
 
+- [ ] Pass back QVOLR to CTSM
+
 - [ ] Need to pass QGWL variable (match up with MOSART functioning)
 
 ## One year goal for CESM3 release
