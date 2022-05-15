@@ -14,13 +14,13 @@ Currently mizuRoute outputs discharge (and other variables) at all the river rea
 D17 data has ~900 sites (large river outlet)
 B15 data has ~21,000 sites (including inlands)
 
-Does it make sense to output only at those sites? 
+Does it make sense to output only at those sites? -> would be nice to have user output options - all reaches or selected reaches at gauges.
 
-maybe higher priority is tracer to route ice (snow cap in clm). irrigation/lake is first then ocean coupling
+Wish list: Create diagnostic packages. look at [examples](https://webext.cgd.ucar.edu/I20TR/clm50_r270_1deg_GSWP3V1_iso_newpopd_hist/lnd/clm50_r270_1deg_GSWP3V1_iso_newpopd_hist.1995_2014-clm50sp_clm50dev001_1deg_GSWP3V1_hist.1995_2014/set7/set7.html) and replicate this for mizuRoute ouptu, then build new hydrology specific. This is probably not high priority
 
-wish list: Create diagnostic packages. look at examples and replicate this. then build new 
+higher priority is 1) irrigation, 2)enable lake, 3) tracer to route ice (snow cap in clm).  then ocean coupling
 
-send total water mass back to clm.
+Other important task is to send total water mass back to clm.
 
 # May 4th, 2022
 Reviewed mizuRoute overall procedure and hillslope hydrology (See Apr 20th notes) for brainstorming how to couple both. If the spatial resolutions of mizuRoute and hillslope hydrology are the same, that would be ideal. if not, remapping could still work technically. 
