@@ -3,10 +3,15 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 ***
 # June 1st, 2022
 
-Irrigation:
-1. After irrigation demand is remapped to ROF space, where does mosart take out the water from? at spot? or realistically taking it out elsewhere (large water body or river mainstem)?
+Irrigation: 
 
-2. if irrigation demands are too much, actual water taken out is communicated back to CLM? (MOSART does not seem to do that)
+Looked over irrigation part in MOSART, a few questions came up:
+
+1. After irrigation demand is imported to ROF space from CLM, where does mosart take out the water from? Does it take water at the same location as irrigation demand (crop area)? or realistically taking it out elsewhere (e.g., somewhere upstream large water body or nearest river mainstem)?
+
+2. If irrigation demands are too much (more than water volume in river), actual water taken out is communicated back to CLM? (MOSART does not seem to do that)
+
+Other minor discussion:
 
 In fortran, is it ok to supply a portion of array (i.e., array(lower:upper)) into subroutine or function argument? does compiler make and copy temporary array in memory, which likely slows down.
 
