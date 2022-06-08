@@ -1,6 +1,17 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 ***
+# June 8th, 2022
+
+Make sure if these are turned on, mizuRoute works.
+CLM namelist
+irrigate = T
+irrig_river_volume_threshold
+limit_irrigation_if_rof_enabled
+use_groundwater_irrigation
+
+
+
 # June 1st, 2022
 
 Irrigation: 
