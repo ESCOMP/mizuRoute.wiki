@@ -7,7 +7,7 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 # Agenda:
 - [ ] Talk with Dave about irrigation working now
 - [ ] Talk with Dave about VOLR for headwaters top or bottom of HRU
-- [ ] Talk with Dave about QGWL and how it should be handled
+- [ ] Talk with Dave about QGWL and how it should be handled. See #164
 
 # June 8th, 2022
 
