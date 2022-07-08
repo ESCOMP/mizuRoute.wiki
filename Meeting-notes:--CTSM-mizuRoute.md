@@ -12,7 +12,9 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 # June 8th, 2022
 
 Make sure if these are turned on, mizuRoute works.
+
 CLM namelist
+
 irrigate = T
 
 irrig_river_volume_threshold
