@@ -14,8 +14,11 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Make sure if these are turned on, mizuRoute works.
 CLM namelist
 irrigate = T
+
 irrig_river_volume_threshold
+
 limit_irrigation_if_rof_enabled
+
 use_groundwater_irrigation
 
 
