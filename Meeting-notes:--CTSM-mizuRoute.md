@@ -10,6 +10,8 @@ Notes from weekly meeting
 - [ ] Talk with Dave about VOLR for headwaters top or bottom of HRU
 - [ ] Talk with Dave about QGWL and how it should be handled. See #164
 
+# No meeting during June 12-18 (Erik is not available) and June 19-25 (Naoki traveling), 2022
+
 # June 8th, 2022
 
 Talked about how to turn on irrigation in CLM. Make sure if these are turned on, mizuRoute works.
