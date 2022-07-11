@@ -16,15 +16,15 @@ Talked about how to turn on irrigation in CLM. Make sure if these are turned on,
 
 CLM namelist
 
-irrigate = T
+* irrigate = T
 
 Other related namelist variables:
 
-irrig_river_volume_threshold
+* irrig_river_volume_threshold
 
-limit_irrigation_if_rof_enabled
+* limit_irrigation_if_rof_enabled
 
-use_groundwater_irrigation
+* use_groundwater_irrigation
 
 
 
