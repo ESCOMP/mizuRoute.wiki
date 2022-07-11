@@ -3,7 +3,7 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from weekly meeting
 ***
 
-# July 13th, 2022
+# July 7th, 2022
 
 Discussion item for next meeting:
 - [ ] Talk with Dave about irrigation working now
