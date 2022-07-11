@@ -5,12 +5,14 @@ Notes from weekly meeting
 
 # July 13th, 2022
 
-# Agenda:
+Discussion item for next meeting:
 - [ ] Talk with Dave about irrigation working now
 - [ ] Talk with Dave about VOLR for headwaters top or bottom of HRU
 - [ ] Talk with Dave about QGWL and how it should be handled. See #164
 
-# June 12-18 (Erik is not available) and 19-25 (Naoki traveling), 2022
+# June 12-18 and 19-25, 2022
+
+No meeting due to other priority (Erik) and traveling (Naoki)
 
 # June 8th, 2022
 
