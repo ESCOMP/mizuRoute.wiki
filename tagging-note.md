@@ -1,29 +1,26 @@
 # Version
 
-Name convention: https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions
+Name convention: try following CTSM: https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions
 
 Branch tags can be pushed to the ESCOMP/mizuRoute repo in limited circumstances - e.g., when a given code version is needed for a major set of production runs.
 
 Example
-BRANCHNAME.nXX_vX.X.X
-BRANCHNAME.nXX_BASELINETAG
 
-n00 - first tag in that branch.  How long that tag in branch
+* `BRANCHNAME.nXX_vX.X.X`
+* `BRANCHNAME.nXX_BASELINETAG`
 
 where:
 
-* BRANCHNAME is the name of the branch, or some designator of the purpose of this tag.
+* `BRANCHNAME` is the name of the branch, or some designator of the purpose of this tag.
   * This name should NOT begin with any of these prefixes:
-    * release
-
+    * `release`
 * This name should NOT contain any of these characters (which are used as separators in the full tag name):
-  * .
-  * _
+  * `.`
+  * `_`
+* `nXX` is the tag version number along this branch; this should just be incremented when a new tag is truly necessary (e.g., not for every commit along this branch)
+* `BASELINETAG` is the baseline tag on a release branch or main-dev that this tag is up-to-date with. For example, this could be `release-5.0.15` or use `vX.X.X` format
 
-* nXX is the tag version number along this branch; this should just be incremented when a new tag is truly necessary (e.g., not for every commit along this branch)
-
-* BASELINETAG is the baseline tag on a release branch or main-dev that this tag is up-to-date with. For example, this could be release-5.0.15 or use vX.X.X format
-Example: cesm-coupling.n01_v2.0.1
+Example: `cesm-coupling.n01_v2.0.1`
 
 Normally branch tags do not update the ChangeLog until and unless it comes to CTSM main-dev.
 
