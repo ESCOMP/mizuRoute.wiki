@@ -4,7 +4,7 @@ Name convention: https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions
 
 branch tag
 
-<branchname>.n02_mizuRoute<version>
+BRANCHNAME.nxx_mizuRouteVERSION
  
 Example
 cesm-coupling.n00_v2.0.1
