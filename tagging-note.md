@@ -1,5 +1,18 @@
-git commands to tag the commit 
+# Version
 
+Name convention: https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions
+branch_tags/ctsm5.2.mksurfdata.n02_ctsm5.1.dev099
+
+<branchname>.n02_mizuRoute<version>
+ 
+Example
+cesm-coupling.n00_v2.0.1
+
+n00 - first tag in that branch.  How long that tag in branch
+
+
+
+# git commands to tag the commit with version name (tag_name)
 ```bash
 git checkout <branch_name>
 git tag -a <tag_name>
