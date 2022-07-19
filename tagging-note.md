@@ -1,7 +1,8 @@
 # Version
 
 Name convention: https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions
-branch_tags/ctsm5.2.mksurfdata.n02_ctsm5.1.dev099
+
+branch tag
 
 <branchname>.n02_mizuRoute<version>
  
