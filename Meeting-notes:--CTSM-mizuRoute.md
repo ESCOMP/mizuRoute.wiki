@@ -18,6 +18,11 @@ Discussion item for next meeting:
 - [ ] Talk with Dave about QGWL and how it should be handled. See #164
 * Now `Flrl_rofgwl` is imported into mizuRoute, but not doing anything with it.
 
+- Talk with Dave about priorities:
+# QGRWL
+# Lake work (need to pass Precip and ET through coupler, Erik will help with this)
+# Lake network data (need to talk with Shervan)
+
 
 # July 27th, 2022
 
