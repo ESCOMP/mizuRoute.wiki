@@ -22,6 +22,7 @@ Discussion item for next meeting:
 # QGRWL
 # Lake work (need to pass Precip and ET through coupler, Erik will help with this)
 # Lake network data (need to talk with Shervan)
+# Send back amount of water removed from Lakes? Or is VOLR sufficient see -- #170 (this is longer term issue correct?)
 
 
 # July 27th, 2022
