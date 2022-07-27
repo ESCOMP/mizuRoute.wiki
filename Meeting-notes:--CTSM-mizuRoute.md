@@ -19,10 +19,10 @@ Discussion item for next meeting:
 * Now `Flrl_rofgwl` is imported into mizuRoute, but not doing anything with it.
 
 - Talk with Dave about priorities:
-# QGRWL
-# Lake work (need to pass Precip and ET through coupler, Erik will help with this)
-# Lake network data (need to talk with Shervan)
-# Send back amount of water removed from Lakes? Or is VOLR sufficient see -- #170 (this is longer term issue correct?)
+1.  QGRWL
+1.  Lake work (need to pass Precip and ET through coupler, Erik will help with this)
+1.  Lake network data (need to talk with Shervan)
+1.  Send back amount of water removed from Lakes? Or is VOLR sufficient see -- #170 (this is longer term issue correct?)
 
 
 # July 27th, 2022
