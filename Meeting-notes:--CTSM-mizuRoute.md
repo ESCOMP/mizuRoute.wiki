@@ -1,9 +1,9 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 Notes from (mostly) weekly meeting
+***
 
-# 
-August 1st, 2022
+# August 1st, 2022
 
 Discussion item for next meeting:
 - [ ] Talk with Dave about irrigation working now
@@ -17,7 +17,7 @@ Discussion item for next meeting:
 
 - [ ] Talk with Dave about QGWL and how it should be handled. See #164
 
-***
+
 # July 27th, 2022
 
 
