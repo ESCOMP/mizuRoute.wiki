@@ -9,7 +9,7 @@ Discussion item for next meeting:
 - [ ] Talk with Dave about irrigation working now
 * Run SMS_Lm1.f19_f19_mg17_rHDMA.I2000Clm50SpMizGs with irrigation and no irrigation for a month (1980-01)
 * [ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9201010/ctsm_irrigation.pptx)
-
+* [ctsm_irrigation.pdf](https://github.com/ESCOMP/mizuRoute/files/9201013/ctsm_irrigation.pdf)
 
 - [ ] Talk with Dave about VOLR for headwaters top or bottom of HRU
 
