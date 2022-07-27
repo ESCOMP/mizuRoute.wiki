@@ -7,7 +7,12 @@ Notes from weekly meeting
 
 Discussion item for next meeting:
 - [ ] Talk with Dave about irrigation working now
+* xxxx
+
 - [ ] Talk with Dave about VOLR for headwaters top or bottom of HRU
+
+* mizuRoute puts runoff from CLM at an outlet of HRU (see [overall mizuRoute procedure](https://user-images.githubusercontent.com/5290615/166084159-c4f42759-9540-425e-878b-2c67840a6f12.mp4)). Because of this, reach routing is not performed at headwater HRUs, and no volume is computed.  This needs to be resolved. 
+
 - [ ] Talk with Dave about QGWL and how it should be handled. See #164
 
 # June 12-18 and 19-25, 2022
