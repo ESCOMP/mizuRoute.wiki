@@ -1,7 +1,10 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
-Notes from weekly meeting
+Notes from (mostly) weekly meeting
 ***
+# July 27th, 2022
+
+
 
 # July 7th, 2022
 
