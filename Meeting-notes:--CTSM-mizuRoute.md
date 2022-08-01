@@ -11,7 +11,7 @@ Discussion item for next meeting:
 * [ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9229956/ctsm_irrigation.pptx)
 * [ctsm_irrigation.pdf](https://github.com/ESCOMP/mizuRoute/files/9229957/ctsm_irrigation.pdf)
 
-
+Apply limit??
 
 - [ ] Talk with Dave about VOLR for headwaters top or bottom of HRU
 * mizuRoute puts runoff from CLM at an outlet of HRU (see [overall mizuRoute procedure](https://user-images.githubusercontent.com/5290615/166084159-c4f42759-9540-425e-878b-2c67840a6f12.mp4)). Because of this, reach routing is not performed at headwater HRUs, and no volume is computed.  This needs to be resolved. 
@@ -22,15 +22,15 @@ Sean said, zero volume for headwater would be probably ok, and try testing.
 - [ ] Talk with Dave about QGWL and how it should be handled. See #164
 * Now `Flrl_rofgwl` is imported into mizuRoute, but not doing anything with it.
 
+handling qgwl is essentially the same as irrigation. need to send negative q to ocean. 
 
-
-- [ ] Talk with Dave about priorities:
+- [x] Talk with Dave about priorities:
 1.  QGRWL
 1.  Lake work (need to pass Precip and ET through coupler, Erik will help with this)
 1.  Lake network data (need to talk with Shervan)
 1.  Send back amount of water removed from Lakes? Or is VOLR sufficient see -- #170 (this is longer term issue correct?)
 
-Finish up QGRWL and irrigation are higher priority and make sure that water balance is close.  Implement all direct to ocean option to test all runoff from CLM == water going to ocean
+Finish up QGRWL and irrigation are higher priority and make sure that water balance is close.  Implement all direct to ocean option to test all runoff from CLM == water going to ocean.  For lake, will need to work out details....
 
 - [x] Will asked me if I need LMWG CSL allocation for 2022-2024. if so need some short paragraph for the request by Friday.
 
