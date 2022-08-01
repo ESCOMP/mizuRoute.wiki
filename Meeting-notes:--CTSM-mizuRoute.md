@@ -1,6 +1,6 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
-Notes from (mostly) weekly meeting
+Notes from (rougly) weekly meeting
 ***
 
 # August 1st, 2022
@@ -17,11 +17,13 @@ Discussion item for next meeting:
 - [ ] Talk with Dave about QGWL and how it should be handled. See #164
 * Now `Flrl_rofgwl` is imported into mizuRoute, but not doing anything with it.
 
-- Talk with Dave about priorities:
+- [ ] Talk with Dave about priorities:
 1.  QGRWL
 1.  Lake work (need to pass Precip and ET through coupler, Erik will help with this)
 1.  Lake network data (need to talk with Shervan)
 1.  Send back amount of water removed from Lakes? Or is VOLR sufficient see -- #170 (this is longer term issue correct?)
+
+- [ ] Will asked me if I need LMWG CSL allocation for 2022-2024. if so need some short paragraph for the request by Friday.
 
 
 # July 27th, 2022
