@@ -6,20 +6,20 @@ Notes from (rougly) weekly meeting
 # August 1st, 2022
 
 Discussion item for next meeting:
-- [ ] Talk with Dave about irrigation working now
+- [x] Talk with Dave about irrigation working now
 * Run SMS_Lm1.f19_f19_mg17_rHDMA.I2000Clm50SpMizGs with irrigation and no irrigation for a month (1980-01)
 * [ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9229956/ctsm_irrigation.pptx)
 * [ctsm_irrigation.pdf](https://github.com/ESCOMP/mizuRoute/files/9229957/ctsm_irrigation.pdf)
 
 Apply limit??
 
-- [ ] Talk with Dave about VOLR for headwaters top or bottom of HRU
+- [x] Talk with Dave about VOLR for headwaters top or bottom of HRU
 * mizuRoute puts runoff from CLM at an outlet of HRU (see [overall mizuRoute procedure](https://user-images.githubusercontent.com/5290615/166084159-c4f42759-9540-425e-878b-2c67840a6f12.mp4)). Because of this, reach routing is not performed at headwater HRUs, and no volume is computed.  This needs to be resolved. 
 
 Sean said, zero volume for headwater would be probably ok, and try testing.
 
 
-- [ ] Talk with Dave about QGWL and how it should be handled. See #164
+- [x] Talk with Dave about QGWL and how it should be handled. See #164
 * Now `Flrl_rofgwl` is imported into mizuRoute, but not doing anything with it.
 
 handling qgwl is essentially the same as irrigation. need to send negative q to ocean. 
