@@ -5,6 +5,14 @@ Notes from (rougly) weekly meeting
 ***
 # August 24th, 2022
 
+- Difference in CLM runoff (QDRAI+ QOVER+ QDRAI_PERCH) between irrigation-off and irrigation-on (image below - 2002-06 mean runoff, run w/ irrig minus run w/o irrig). It seems to be odd that CLM runoff with irrigation on increases runoff. Need to turn on threshold in CLM (in last meeting with Dave and Sean, I misunderstood "threshold" (I thought threshold should be on in ROF option not CLM option). 
+![clm5_f09_f09_mg17_rHDMA_ro_irrig_comp_06](https://user-images.githubusercontent.com/5290615/186502564-54f58134-9d70-4854-95d6-19f9a26ed0c7.png)
+
+- Concern about mismatch among mizuRoute HRU polygon, CLM grid along the coast line, especially the case where CLM grid box is not covered by any mizuRoute HRU polygons at all. what will happen to CLM runoff at those grid boxes??  The case where entire mizuRoute polygon is not covered by any grid boxes and the case where mizuRoute polygon is covered partially by CLM grid boxes are probably ok.
+
+- Need Greenland and Antarctica river network for fully-coupled run. Maybe patch MOSART gridded network to HDMA and MERIT-hydro. MERIT-hydro has Greenland river network, not Antarctica.
+
+- What happen to runoff that pours to Endorheic lake (e.g., great basins). For now, I plan to route the runoff to the outlet regardless of whether it's outlet to the ocean or Endorheic lake. Not sure if runoff at Endorheic outlet needs to be sent to the ocean somehow?
 
 
 # August 1st, 2022
