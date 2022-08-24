@@ -14,7 +14,7 @@ Notes from (rougly) weekly meeting
 
 - Need Greenland and Antarctica river network for fully-coupled run. Maybe patch the MOSART gridded network to HDMA and MERIT-hydro. MERIT-hydro has Greenland river network, not Antarctica. 
 
-- What will happen to discharge (routed runoff by mizuRoute) that pours to the Endorheic lake (e.g., great basin). For now, mizuRoute routes the runoff to the outlet regardless of whether it's outlet to the ocean or Endorheic lake. Not sure if runoff at Endorheic outlet needs to be sent to the ocean somehow?
+- What will happen to discharge (routed runoff by mizuRoute) that pours to the [Endorheic basin](https://en.wikipedia.org/wiki/Endorheic_basin) (e.g., great basin). For now, mizuRoute routes the runoff to the outlet regardless of whether it's outlet to the ocean or Endorheic lake. Not sure if runoff at Endorheic outlet needs to be sent to the ocean somehow?
 
 ### Other items:
 
