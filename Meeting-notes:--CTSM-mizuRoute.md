@@ -10,11 +10,11 @@ Notes from (rougly) weekly meeting
 - Difference in CLM runoff (QDRAI+ QOVER+ QDRAI_PERCH) between runs with irrigation-off and irrigation-on (see image below- 2002-06 mean runoff, run w/ irrig minus run w/o irrig). It seems to be odd that CLM runoff with irrigation on increases runoff over CLM runoff with irrigation off. Need to turn on threshold in CLM (in last meeting with Dave and Sean, I misunderstood "threshold" (I thought threshold should be on in ROF option not CLM option). 
 ![clm5_f09_f09_mg17_rHDMA_ro_irrig_comp_06](https://user-images.githubusercontent.com/5290615/186506927-16677cea-8eff-40a0-9217-ed740ec6e438.png)
 
-- Concern about mismatch among mizuRoute HRU polygon, CLM grid along the coast line, especially the case where CLM grid box is not covered by any mizuRoute HRU polygons at all. what will happen to CLM runoff at those grid boxes??  The case where entire mizuRoute polygon is not covered by any grid boxes and the case where mizuRoute polygon is covered partially by CLM grid boxes are probably ok.
+- Concern about mismatch among mizuRoute HRU polygon, CLM grid along the coast line, especially the case where a CLM grid box is not overlapped by any mizuRoute HRU polygons at all. What will happen to the CLM runoff at those grid boxes?? sent to the ocean directly (without passing mizuRoute)? The case where the mizuRoute polygon is not overlapped by any grid boxes and the case where mizuRoute polygon is covered partially by CLM grid boxes are probably ok. But need to check.
 
-- Need Greenland and Antarctica river network for fully-coupled run. Maybe patch MOSART gridded network to HDMA and MERIT-hydro. MERIT-hydro has Greenland river network, not Antarctica.
+- Need Greenland and Antarctica river network for fully-coupled run. Maybe patch the MOSART gridded network to HDMA and MERIT-hydro. MERIT-hydro has Greenland river network, not Antarctica. 
 
-- What happen to runoff that pours to Endorheic lake (e.g., great basins). For now, I plan to route the runoff to the outlet regardless of whether it's outlet to the ocean or Endorheic lake. Not sure if runoff at Endorheic outlet needs to be sent to the ocean somehow?
+- What will happen to discharge (routed runoff by mizuRoute) that pours to the Endorheic lake (e.g., great basin). For now, mizuRoute routes the runoff to the outlet regardless of whether it's outlet to the ocean or Endorheic lake. Not sure if runoff at Endorheic outlet needs to be sent to the ocean somehow?
 
 ### Other items:
 
