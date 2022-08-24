@@ -2,10 +2,10 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (rougly) weekly meeting
 
+***
 # August 24th, 2022
 
 
-***
 
 # August 1st, 2022
 
