@@ -1,6 +1,17 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
-Notes from (rougly) weekly meeting
+Notes from (roughly) weekly meeting
+
+***
+# September 14th, 2022
+
+Initial version of direct_to_outlet option is completed. 
+
+Tested with two LND-ROF grids: `f19_f19_mg17_rHDMA` and `f19_f19_mg17_rMERIT`. 
+
+Need to check the simulations, then will need to speed up this process (checked the timing of direct_to_outlet option. over 90% of total rouitng time is spent on sending fluxes to outlets).
+
+Also, need to turn on clm option: limit_irrigation_if_rof_enabled = .true. and change irrig_threshold_fraction = ?? (check CLM namelist documentation)
 
 ***
 # August 24th, 2022
