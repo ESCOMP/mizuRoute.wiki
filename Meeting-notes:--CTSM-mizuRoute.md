@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # September 14th, 2022
 
-Initial version of direct_to_outlet option is completed. 
+Initial version of direct_to_outlet option is completed. mizuRoute domain decomposition can assign tributaries and their mainstem where outlets of the tributaries are located to different tasks, so MPI communication is used to send negative runoff to the outlet (from one task to another). 
 
 Tested with two LND-ROF grids: `f19_f19_mg17_rHDMA` and `f19_f19_mg17_rMERIT`. 
 
