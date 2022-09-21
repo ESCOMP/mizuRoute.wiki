@@ -34,27 +34,29 @@
 
 ## Need to address 
 
-- [ ] Need to Handle irrigation demands (more details?)
+1. [x] Need to Handle irrigation demands (more details?)
 
-- [ ] history output aggregation
+2. [ ] history output aggregation
 
-- [ ] many errors in izumi
+3. [ ] many errors in izumi
 
-- [x] restart run won't write the existing history file. It will create new history file. [#260](https://github.com/ESCOMP/mizuRoute/pull/260), [#269](https://github.com/ESCOMP/mizuRoute/pull/269)
+4. [x] restart run won't write the existing history file. It will create new history file. [#260](https://github.com/ESCOMP/mizuRoute/pull/260), [#269](https://github.com/ESCOMP/mizuRoute/pull/269)
 
-- [ ] CESM hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
+5. [ ] CESM hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
-- [ ] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
+6. [ ] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
 
-- [ ] Along with above gauge data add scripts to the repository for mizuRoute that allow simple visualization similar to the Land Model diagnostic package which displays river flow of major rivers (top 50), as well as total annual discharge to each major ocean (Global, Atlantic, Pacific, Indian)
+7. [ ] Along with above gauge data add scripts to the repository for mizuRoute that allow simple visualization similar to the Land Model diagnostic package which displays river flow of major rivers (top 50), as well as total annual discharge to each major ocean (Global, Atlantic, Pacific, Indian)
 
-- [ ] Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
+8. [ ] Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
 
-- [ ] Need to pass evaporation/precipitation variable from LND for lake evaporation.
+9. [ ] Need to pass evaporation/precipitation variable from LND for lake evaporation.
 
-- [ ] Pass back QVOLR to CTSM
+10. [x] Pass back QVOLR to CTSM
 
-- [ ] Need to pass QGWL variable (match up with MOSART functioning)
+11. [x] Need to pass QGWL variable (match up with MOSART functioning)
+
+12. [ ] Evaluate negative flow options
 
 ## One year goal for CESM3 release
 
