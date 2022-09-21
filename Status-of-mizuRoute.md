@@ -54,9 +54,11 @@
 
 10. [x] Pass back QVOLR to CTSM
 
-11. [x] Need to pass QGWL variable (match up with MOSART functioning)
+11. [x] Need to pass QGWL variable (match up with MOSART functioning): threshold, all, negative
 
-12. [ ] Evaluate negative flow options
+12. [x] Need to handle negative flow (match up with MOSART functioning): direct_in_place, direct_to_ocean
+
+13. [ ] Evaluate irrigation and negative flow options
 
 ## One year goal for CESM3 release
 
