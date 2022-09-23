@@ -3,6 +3,17 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# September 23th, 2022
+initial code - direct_in_place, direct_to_outlet
+
+Need to evaluate the simulation (what should I look at)
+
+direct_to_outlet is slow.  need to optimize the algorithm
+
+[ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9637024/ctsm_irrigation.pptx)
+
+
+***
 # September 14th, 2022
 
 Initial version of direct_to_outlet option is completed. mizuRoute domain decomposition can assign tributaries and their mainstem where outlets of the tributaries are located to different tasks, so MPI communication is used to send negative runoff to the outlet (from one task to another). 
