@@ -5,9 +5,13 @@ Notes from (roughly) weekly meeting
 ***
 # September 30th, 2022
 
+To-do lists
+
 Setup 0.5 degree gridded network for mizuRoute with various CLM grids. Create alias
 
 Update CTSM branch we are pointing to.
+
+Pass precipitation and evaporation.
 
 Merge pull request
 
