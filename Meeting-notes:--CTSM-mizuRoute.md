@@ -11,9 +11,9 @@ To-do lists
 
 * Update CTSM branch mizuRoute is now pointing to.
 
-* Pass precipitation and evaporation.
-
 * Merge pull request #313
+
+* Pass precipitation and evaporation (a month to few months goal) for lake, and also start looking at new river-lake data.
 
 ***
 # September 23th, 2022
