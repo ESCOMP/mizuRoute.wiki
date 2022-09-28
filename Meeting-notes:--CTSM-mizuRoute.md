@@ -3,6 +3,13 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# September 30th, 2022
+
+Setup 0.5 degree gridded network for mizuRoute.
+
+Merge pull request
+
+***
 # September 23th, 2022
 initial code - direct_in_place, direct_to_outlet
 
