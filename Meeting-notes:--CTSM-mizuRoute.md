@@ -12,6 +12,14 @@ direct_to_outlet is slow.  need to optimize the algorithm
 
 [ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9637024/ctsm_irrigation.pptx)
 
+After meeting with Dave, we decided to do the followings:
+
+* Run mizuRoute and MOSART with 0.5 degree gridded network (both MOSART and mizuRoute gridded network has the same flow direction, and land mask), and compare the simulations w/ and w/o irrigation and w/ and w/o irrigation threshold, and negative flow handling option.
+* Run the results with Sean.  if qualitatively similar, move on to lake implementation. 
+* Then maybe come up with better evaluation strategy for irrigation, and negative flow handling 
+* Implement water budgets in mizuRoute.
+* Implement direct_all_outlet (bypass routing and send all the flow to the outlet). Sean's suggestion a few month ago
+
 
 ***
 # September 14th, 2022
