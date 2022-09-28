@@ -9,7 +9,7 @@ To-do lists
 
 * Setup 0.5 degree gridded network for mizuRoute with various CLM grids. Create alias
 
-* Update CTSM branch we are pointing to.
+* Update CTSM branch mizuRoute is now pointing to.
 
 * Pass precipitation and evaporation.
 
