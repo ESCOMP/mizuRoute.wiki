@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # September 30th, 2022
 
-Setup 0.5 degree gridded network for mizuRoute.
+Setup 0.5 degree gridded network for mizuRoute with various CLM grids.
 
 Merge pull request
 
