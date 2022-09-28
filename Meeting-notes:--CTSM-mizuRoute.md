@@ -5,7 +5,9 @@ Notes from (roughly) weekly meeting
 ***
 # September 30th, 2022
 
-Setup 0.5 degree gridded network for mizuRoute with various CLM grids.
+Setup 0.5 degree gridded network for mizuRoute with various CLM grids. Create alias
+
+Update CTSM branch we are pointing to.
 
 Merge pull request
 
