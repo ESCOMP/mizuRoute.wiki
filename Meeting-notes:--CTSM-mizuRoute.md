@@ -13,7 +13,7 @@ To-do lists
 
 * Merge pull request #313
 
-* Pass precipitation and evaporation (a month to few months goal) for lake, and also start looking at new river-lake data.
+* (a month to few months goal) Pass precipitation and evaporation for lake, and also start looking at new river-lake data.
 
 ***
 # September 23th, 2022
