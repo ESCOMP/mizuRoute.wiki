@@ -14,11 +14,9 @@ When you create a case, specify only clm grid like `f09_f09_mg17` or case name l
 
 * How to create mosart case use compset I2000Clm50Sp e.g., `SMS_Ly3.f09_f09_mg17.I2000Clm50Sp.cheyenne_intel.mosart-default`
 
-* Erik started working precipitation and evaporation in cmep
+* Erik started working precipitation and evaporation import into mizuRoute from CLM in cmeps
 
 * How to evaluate water budget... 
-
-CREATE_ESMF_PET_FILES to 
 
 ***
 # September 30th, 2022
