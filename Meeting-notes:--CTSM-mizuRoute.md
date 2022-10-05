@@ -16,6 +16,8 @@ When you create a case, specify only clm grid like `f09_f09_mg17` or case name l
 
 * How to evaluate water budget... 
 
+CREATE_ESMF_PET_FILES to 
+
 ***
 # September 30th, 2022
 
