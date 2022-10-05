@@ -3,6 +3,20 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# October 5th, 2022
+
+* Setup 0.5 degree gridded network for mizuRoute with various CLM grids. No need to create alias
+When you create a case, specify only clm grid like `f09_f09_mg17` or case name like `./SMS_Ly3.f09_f09_mg17.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-default`
+
+* Update CTSM branch mizuRoute is now pointing to.
+
+* New pull request #315 to finish up direct_to_outlet.
+
+* How to create mosart case??
+
+* How to evaluate water budget... 
+
+***
 # September 30th, 2022
 
 To-do lists
