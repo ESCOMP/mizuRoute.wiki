@@ -10,9 +10,11 @@ When you create a case, specify only clm grid like `f09_f09_mg17` or case name l
 
 * Update CTSM branch mizuRoute is now pointing to.
 
-* New pull request #315 to finish up direct_to_outlet.
+* New pull request #315 to finish up direct_to_outlet. Erik reviewed. 
 
-* How to create mosart case??
+* How to create mosart case use compset I2000Clm50Sp e.g., `SMS_Ly3.f09_f09_mg17.I2000Clm50Sp.cheyenne_intel.mosart-default`
+
+* Erik started working precipitation and evaporation in cmep
 
 * How to evaluate water budget... 
 
