@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # October 12th, 2022
 
-Met with Sean and went through this ppt. [ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9769009/ctsm_irrigation.pptx)
+Met with Sean and went through this ppt (0.5 degree routing with MOSART and mizuRoute). [ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9769009/ctsm_irrigation.pptx)
 
 Sean is setting up HUC12 CTSM over western US (Naoki share NLDAS domain HDMA catchments with Sean to see if he can simplify the HDMA catchments so that online mapping is possible in CTSM).
 
