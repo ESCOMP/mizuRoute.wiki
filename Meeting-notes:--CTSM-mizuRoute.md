@@ -3,6 +3,15 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# October 12th, 2022
+
+Met with Sean and went through this ppt. [ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9769009/ctsm_irrigation.pptx)
+
+Sean is setting up HUC12 CTSM over western US (Naoki share NLDAS domain HDMA catchments with Sean to see if he can simplify the HDMA catchments so that online mapping is possible in CTSM).
+
+Naoki is working on water budget analysis similar to MOSART.
+
+***
 # October 5th, 2022
 
 * Setup 0.5 degree gridded network for mizuRoute with various CLM grids. No need to create alias
