@@ -44,7 +44,7 @@
 
 5. [ ] CESM hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
-6. [ ] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
+6. [x] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
 
 7. [ ] Along with above gauge data add scripts to the repository for mizuRoute that allow simple visualization similar to the Land Model diagnostic package which displays river flow of major rivers (top 50), as well as total annual discharge to each major ocean (Global, Atlantic, Pacific, Indian)
 
@@ -58,7 +58,7 @@
 
 12. [x] Need to handle negative flow (match up with MOSART functioning): direct_in_place, direct_to_ocean
 
-13. [ ] Evaluate irrigation and negative flow options
+13. [x] Evaluate irrigation and negative flow options
 
 ## One year goal for CESM3 release
 
