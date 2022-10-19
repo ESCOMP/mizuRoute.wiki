@@ -5,11 +5,13 @@ Notes from (roughly) weekly meeting
 ***
 # October 19th, 2022
 
-* Budget check: Look at RTM also and compute and print out global error [m3] and abort if it is greater than 10-6.
+Three items for the rest of year.
 
-* Temporal aggregation: higher priority to improve usability especially longer run.
+1. Budget check: Look at RTM also and compute and print out global error [m3] and abort if it is greater than 10-6. Some work is done and finish this up.
 
-* Lake implementation: focus land-only coupling. target date for finishing this is end of Nov. plan to show some results in CTSM science meeting (some time between the end of Nov and beginning of Jan) and winter CESM workshop. The results == comparison of discharges (big river) between mizuroute and MOSART and w/ lake and w/o lake, computing cost. 
+1. Temporal aggregation: higher priority to improve usability especially longer run.
+
+1. Lake implementation: focus land-only coupling. target date for finishing this is end of Nov. plan to show some results in CTSM science meeting (some time between the end of Nov and beginning of Jan) and winter CESM workshop. The results == comparison of discharges (big river) between mizuroute and MOSART and w/ lake and w/o lake, computing cost. 
 
 ***
 # October 12th, 2022
