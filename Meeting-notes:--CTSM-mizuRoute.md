@@ -3,6 +3,15 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# October 19th, 2022
+
+* Budget check: Look at RTM also and compute and print out global error [m3] and abort if it is greater than 10-6.
+
+* Temporal aggregation: higher priority to improve usability especially longer run.
+
+* Lake implementation: focus land-only coupling. target date for finishing this is end of Nov. plan to show some results in CTSM science meeting (some time between the end of Nov and beginning of Jan) and winter CESM workshop. The results == comparison of discharges (big river) between mizuroute and MOSART and w/ lake and w/o lake, computing cost. 
+
+***
 # October 12th, 2022
 
 Met with Sean and went through this ppt (0.5 degree routing with MOSART and mizuRoute). [ctsm_irrigation.pptx](https://github.com/ESCOMP/mizuRoute/files/9769009/ctsm_irrigation.pptx)
