@@ -9,9 +9,9 @@ Met with Dave. Three items to focus on for the rest of year.
 
 1. Budget check: Look at RTM also and compute and print out global error [m3] and abort if it is greater than 10-6. Some work in mizuRoute (PR #319) is done and finish this up.
 
-1. Temporal aggregation: higher priority to improve usability especially for longer run.
-
 1. Lake implementation: focus land-only coupling. This is the highest priority. The target date for finishing this is end of Nov. plan to show some results in CTSM science meeting (some time between the end of Nov and beginning of Jan) and winter CESM workshop. The results == comparison of discharges (big river) between 1) mizuroute and MOSART and 2) mizuRoute w/ lake and w/o lake, computing cost, and so on. 
+
+1. Temporal aggregation: higher priority to improve usability especially for longer run.
 
 1. Diagnostic tool is useful.
 
