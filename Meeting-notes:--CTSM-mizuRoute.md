@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # October 19th, 2022
 
-Three items to focus on for the rest of year.
+Met with Dave. Three items to focus on for the rest of year.
 
 1. Budget check: Look at RTM also and compute and print out global error [m3] and abort if it is greater than 10-6. Some work in mizuRoute (PR #319) is done and finish this up.
 
