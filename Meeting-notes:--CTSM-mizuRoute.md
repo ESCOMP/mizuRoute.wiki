@@ -8,6 +8,7 @@ Notes from (roughly) weekly meeting
 Global water balance error check ([PR #326](https://github.com/ESCOMP/mizuRoute/pull/326)).  Need to test with CTSM
 
 To-Do: create HDMA-HydroLake catchment mesh for CESM.
+       evaporation and precipitation import through NUOPC
 
 ***
 # October 19th, 2022
