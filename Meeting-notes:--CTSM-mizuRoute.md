@@ -3,6 +3,13 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# November 2nd, 2022
+
+Global water balance error check ([PR #326](https://github.com/ESCOMP/mizuRoute/pull/326)).  Need to test with CTSM
+
+To-Do: create HDMA-HydroLake catchment mesh for CESM.
+
+***
 # October 19th, 2022
 
 Met with Dave. Three items to focus on for the rest of year.
