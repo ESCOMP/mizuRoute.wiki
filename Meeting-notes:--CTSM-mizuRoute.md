@@ -3,6 +3,24 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# November 9nd, 2022
+
+Started creating river lake dataset - . 
+
+New grid alias names.
+1. hcru_hcru_mt13_rHDMALake
+1. f09_f09_mg17_rHDMA
+1. 19_f19_mg17_rHDMALake
+
+possible component name: HDMA-LAKEmz
+
+ESMF mesh was created: /glade/work/mizukami/ocgis_conversion/output/ESMF_unstruct_HDMA_hydrolake_global_square.nc
+
+Three ESMF mapping files need to be created - hcru vs HDMA-LAKEmz, fv1.9x2.5 vs HDMA-LAKEmz and fv0.9x1.25 vs HDMA-LAKEmz
+
+Network: Network_topology_HDMA_HydroLake_v1.nc
+
+***
 # November 2nd, 2022
 
 Global water balance error check ([PR #326](https://github.com/ESCOMP/mizuRoute/pull/326)).  Need to test with CTSM
