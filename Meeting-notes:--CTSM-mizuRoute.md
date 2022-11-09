@@ -16,7 +16,7 @@ possible component name: HDMA-LAKEmz
 
 * ESMF mesh was created: /glade/work/mizukami/ocgis_conversion/output/ESMF_unstruct_HDMA_hydrolake_global_square.nc
 
-* Three ESMF mapping files need to be created - hcru vs HDMA-LAKEmz, fv1.9x2.5 vs HDMA-LAKEmz and fv0.9x1.25 vs HDMA-LAKEmz
+* Three ESMF mapping files need to be created - 1) hcru vs HDMA-LAKEmz, 2) fv1.9x2.5 vs HDMA-LAKEmz and 3) fv0.9x1.25 vs HDMA-LAKEmz
 
 * Network: Network_topology_HDMA_HydroLake_v1.nc
 
