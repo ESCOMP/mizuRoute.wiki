@@ -8,11 +8,11 @@ Notes from (roughly) weekly meeting
 Started creating river lake dataset. 
 
 New grid alias names.
-1. hcru_hcru_mt13_rHDMALake
-1. f09_f09_mg17_rHDMA
-1. 19_f19_mg17_rHDMALake
+1. `hcru_hcru_mt13_rHDMALake`
+1. `f09_f09_mg17_rHDMA`
+1. `19_f19_mg17_rHDMALake`
 
-possible component name: HDMA-LAKEmz
+possible component name: `HDMA-LAKEmz`
 
 * ESMF mesh was created: /glade/work/mizukami/ocgis_conversion/output/ESMF_unstruct_HDMA_hydrolake_global_square.nc
 
