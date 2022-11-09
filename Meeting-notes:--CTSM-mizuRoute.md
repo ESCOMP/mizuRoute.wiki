@@ -20,6 +20,8 @@ possible component name: `HDMA-LAKEmz`
 
 * Network: Network_topology_HDMA_HydroLake_v1.nc
 
+If you call lake alias when creating case, will have to adjust control file, so lake mode is on in mizuRoute
+
 ***
 # November 2nd, 2022
 
