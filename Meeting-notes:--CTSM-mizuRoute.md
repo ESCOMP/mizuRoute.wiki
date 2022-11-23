@@ -3,6 +3,17 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# November 23rd, 2022
+
+Talked about grid alias and case name for mizuRoute HDMA with lake configurations for cesm
+We suggest `rHDMAlk` as alias name, and `HDMA_lake_mz` for case name.
+
+After incorporate these names in to cesm, update ctsm (fetch and merge) and run manage external. 
+./manage_externals/checkout_externals ccs_config
+
+Erik give a final instruction
+
+
 # November 9nd, 2022
 
 Started creating river lake dataset. 
