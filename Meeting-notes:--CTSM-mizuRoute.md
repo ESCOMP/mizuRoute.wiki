@@ -9,7 +9,8 @@ Debugging Erik's HDMA-lake runs:
 1. update on river-lake network (hru id order needs to be matched with mesh), and point to correct one (was wrong network)
 2. control file change - need to add is_lake_sim tag to switch on/off the lake.
 
-Looks like mizuRoute with HDMA-lake network is running, and next test is run with lake on.
+Looks like mizuRoute with HDMA-lake network is running. 
+Next step is to update PR #329 (include is_lake_sim tag in control file) and run with lake on.
 
 
 ***
