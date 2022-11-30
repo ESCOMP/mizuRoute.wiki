@@ -3,6 +3,15 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# November 30th, 2022
+
+Debugging Erik's HDMA-lake runs:
+1. update on river-lake network (hru id order needs to be matched with mesh)
+2. control file change - need to add is_lake_sim tag to switch on/off the lake
+
+
+
+***
 # November 23rd, 2022
 
 Talked about grid alias and case name for mizuRoute HDMA with lake configurations for cesm
