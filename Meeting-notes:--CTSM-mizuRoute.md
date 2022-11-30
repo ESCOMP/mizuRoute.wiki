@@ -6,9 +6,10 @@ Notes from (roughly) weekly meeting
 # November 30th, 2022
 
 Debugging Erik's HDMA-lake runs:
-1. update on river-lake network (hru id order needs to be matched with mesh)
-2. control file change - need to add is_lake_sim tag to switch on/off the lake
+1. update on river-lake network (hru id order needs to be matched with mesh), and point to correct one (was wrong network)
+2. control file change - need to add is_lake_sim tag to switch on/off the lake.
 
+Looks like mizuRoute with HDMA-lake network is running, and next test is run with lake on.
 
 
 ***
