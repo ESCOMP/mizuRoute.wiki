@@ -3,6 +3,10 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# December 9th, 2022
+
+
+***
 # November 30th, 2022
 
 Debugging Erik's HDMA-lake runs:
