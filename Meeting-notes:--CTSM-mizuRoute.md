@@ -10,7 +10,8 @@ If different version or resolution (defined by minimum hru area), think about la
 
 Vector river network resolution may use minimum catchment area. 
 
-Erik is updating CTSM branch (it will have new alias name including _rHDMAlk, and new config convention). and let me know. 
+Erik is updating CTSM branch (it will have new alias name including _rHDMAlk, and new config name convention, e.g., f09_f09_rHDMA_mg17
+instead of f09_f09_mg17_rHDMA). and let me know. 
 
  
 
