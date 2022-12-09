@@ -4,7 +4,15 @@ Notes from (roughly) weekly meeting
 
 ***
 # December 9th, 2022
+Alias name finalized:  use full acronym _rHDMA, _rMERIT, _rHDMAlk, _rUSGS.
 
+If different version or resolution (defined by minimum hru area), think about later.
+
+Vector river network resolution may use minimum catchment area. 
+
+Erik is updating CTSM branch (it will have new alias name including _rHDMAlk, and new config convention). and let me know. 
+
+ 
 
 ***
 # November 30th, 2022
