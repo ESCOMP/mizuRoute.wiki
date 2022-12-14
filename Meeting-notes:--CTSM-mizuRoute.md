@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # December 14th, 2022
 
-Issue #330 was not closed by merging PR #329
+Issue #330 was not closed by merging PR #329 (this is because trying to merge into non main branch)
 
 
 
