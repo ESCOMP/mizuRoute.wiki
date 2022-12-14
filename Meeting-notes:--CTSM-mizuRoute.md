@@ -3,6 +3,13 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# December 14th, 2022
+
+Issue #330 was not closed by merging PR #329
+
+
+
+***
 # December 9th, 2022
 Alias name finalized:  use full acronym _rHDMA, _rMERIT, _rHDMAlk, _rUSGS.
 
