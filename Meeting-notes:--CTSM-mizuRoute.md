@@ -9,7 +9,7 @@ Issue #330 was not closed by merging PR #329 (this is because trying to merge in
 
 Now, ctsm-mizuroute with lake works so Naoki will test and look at results.
 
-To get ready for the latest setup, I will have to fetch and merge CTSM update branch (add_mizuroute branch name from Erik repo) including ccs_config and run manage external, and also need to update mizuRoute cesm-coupling. 
+To get ready for the latest setup, I will have to fetch and merge CTSM update branch (add_mizuroute branch name from Erik repo) including ccs_config and run manage external, and also need to update mizuRoute cesm-coupling.  the ccs_config branch is mizuroutelakegrids
 
 I will inform Will that I am interested in updating ctsm mizuroute with lake in winter workshop or maybe CLM meeting (if there is free time)  mid-late January. 
 
