@@ -5,15 +5,15 @@ Notes from (roughly) weekly meeting
 ***
 # December 14th, 2022
 
-[ ] Issue #330 was not closed by merging PR #329 (this is because trying to merge into non main branch).
+1 [ ] Issue #330 was not closed by merging PR #329 (this is because trying to merge into non main branch).
 
 Now, ctsm-mizuroute with lake works so Naoki will test and look at results.
 
-[ ] To get ready for the latest setup, I will have to fetch and merge CTSM update branch (add_mizuroute branch name from Erik repo) including ccs_config and run manage external, and also need to update mizuRoute cesm-coupling.  the ccs_config branch is mizuroutelakegrids
+1 [ ] To get ready for the latest setup, I will have to fetch and merge CTSM update branch (add_mizuroute branch name from Erik repo) including ccs_config and run manage external, and also need to update mizuRoute cesm-coupling.  the ccs_config branch is mizuroutelakegrids
 
-[ ] I will inform Will that I am interested in updating ctsm mizuroute with lake in winter workshop or maybe CLM meeting (if there is free time)  mid-late January. 
+1 [ ] I will inform Will that I am interested in updating ctsm mizuroute with lake in winter workshop or maybe CLM meeting (if there is free time)  mid-late January. 
 
-[ ] Erik continues working on passing Precp and Evap and once these are passed and used for lake water balance, it is ready for merging into CTSM main branch.
+1 [ ] Erik continues working on passing Precp and Evap and once these are passed and used for lake water balance, it is ready for merging into CTSM main branch.
 
  
 ***
