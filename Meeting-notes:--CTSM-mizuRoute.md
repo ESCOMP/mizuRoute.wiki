@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # December 14th, 2022
 
-1 [ ] Issue #330 was not closed by merging PR #329 (this is because trying to merge into non main branch).
+1. [x] Issue #330 was not closed by merging PR #329 (this is because trying to merge into non main branch. so need to close manually).
 
 Now, ctsm-mizuroute with lake works so Naoki will test and look at results.
 
