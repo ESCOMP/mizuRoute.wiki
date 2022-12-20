@@ -3,6 +3,12 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# December 21st, 2022
+
+
+
+
+***
 # December 14th, 2022
 
 1. [x] Issue #330 was not closed by merging PR #329 (this is because trying to merge into non main branch. so need to close manually).
