@@ -17,6 +17,8 @@ Notes from (roughly) weekly meeting
 
   * Using namelist (similar to CTSM) good idea?   how to maintain backward compatibility.
 
+Decided to output one history file with user specified time average (average only for flux and volume, could be instantaneous for volume)
+
 ***
 # December 14th, 2022
 
