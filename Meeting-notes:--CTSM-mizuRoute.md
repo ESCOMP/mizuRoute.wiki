@@ -5,8 +5,13 @@ Notes from (roughly) weekly meeting
 ***
 # December 21st, 2022
 
-- branch protection. is it good to set and what restrictions? https://github.com/ESCOMP/mizuRoute/settings/branches
-- MOSART uses pointer in derived data type member. dose this help reduce memory?
+- branch protection. is it good to set and what restrictions? https://github.com/ESCOMP/mizuRoute/settings/branches.
+
+- Fortran questions: MOSART uses pointer in derived data type member. dose this help reduce memory?
+
+- output time-aggregated variables. 
+Current: specified in control file -> NewFileFrequency (daily, monthly, yearly and single) tag and direct T/F for each variable.
+Using namelist (similar to CTSM) good idea?   how to maintain backward compatibility.
 
 ***
 # December 14th, 2022
