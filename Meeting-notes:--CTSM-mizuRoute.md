@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # December 21st, 2022
 
-
+- branch protection. is it good to set and what restrictions? https://github.com/ESCOMP/mizuRoute/settings/branches
 
 
 ***
