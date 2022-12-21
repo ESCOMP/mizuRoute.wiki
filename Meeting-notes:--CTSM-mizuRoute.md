@@ -11,9 +11,9 @@ Notes from (roughly) weekly meeting
 
 - output time-aggregated variables. 
 
-Current: specified in control file -> NewFileFrequency (daily, monthly, yearly and single) tag and direct T/F for each variable.
+* * Current: specified in control file -> NewFileFrequency (daily, monthly, yearly and single) tag and direct T/F for each variable.
 
-Using namelist (similar to CTSM) good idea?   how to maintain backward compatibility.
+* * Using namelist (similar to CTSM) good idea?   how to maintain backward compatibility.
 
 ***
 # December 14th, 2022
