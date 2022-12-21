@@ -10,7 +10,9 @@ Notes from (roughly) weekly meeting
 - Fortran questions: MOSART uses pointer in derived data type member. dose this help reduce memory?
 
 - output time-aggregated variables. 
+
 Current: specified in control file -> NewFileFrequency (daily, monthly, yearly and single) tag and direct T/F for each variable.
+
 Using namelist (similar to CTSM) good idea?   how to maintain backward compatibility.
 
 ***
