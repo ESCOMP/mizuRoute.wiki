@@ -6,7 +6,7 @@ Notes from (roughly) weekly meeting
 # December 21st, 2022
 
 - branch protection. is it good to set and what restrictions? https://github.com/ESCOMP/mizuRoute/settings/branches
-
+- MOSART uses pointer in derived data type member. dose this help reduce memory?
 
 ***
 # December 14th, 2022
