@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # January 4th, 2022
 
-* LMWG workshop brief abstract check
+* LMWG workshop - short abstract check
 
 * time-average output - does restart information on aggregated field needs to be written always (or continuous run?)
 
