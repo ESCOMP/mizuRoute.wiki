@@ -3,6 +3,13 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# January 4th, 2022
+
+* LMWG workshop brief abstract check
+
+* time-average output - does restart information on aggregated field needs to be written always (or continuous run?)
+
+***
 # December 21st, 2022
 
 * branch protection. is it good to set and what restrictions? https://github.com/ESCOMP/mizuRoute/settings/branches.
