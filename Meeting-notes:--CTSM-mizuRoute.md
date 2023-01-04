@@ -9,6 +9,10 @@ Notes from (roughly) weekly meeting
 
 * time-average output - does restart information on aggregated field needs to be written always (or continuous run?)
 
+rh files for CTSM separated from r file.
+They are only output when needed.
+If h0 is monthly. Then rh0 would be only be output if it wasn't on a month boundary.
+
 ***
 # December 21st, 2022
 
