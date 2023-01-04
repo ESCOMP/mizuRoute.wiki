@@ -14,10 +14,12 @@ Notes from (roughly) weekly meeting
 
 * test data for stand-alone mizuRoute.
 
-check out https://git-lfs.com/
-For Cheyenne, need to load module
+  check out https://git-lfs.com/
+  For Cheyenne, need to load module
 
-CTSM example:  python/ctsm/test/testinputs has some test files that we use lfs to manage
+  CTSM example:  python/ctsm/test/testinputs has some test files that we use lfs to manage.
+  
+  or explore other options (putting mizuRoute git repository etc.)
 
 ***
 # December 21st, 2022
