@@ -13,6 +13,13 @@ rh files for CTSM separated from r file.
 They are only output when needed.
 If h0 is monthly. Then rh0 would be only be output if it wasn't on a month boundary.
 
+* test data for stand-alone mizuRoute.
+
+check out https://git-lfs.com/
+For Cheyenne, need to load module
+
+CTSM example:  python/ctsm/test/testinputs has some test files that we use lfs to manage
+
 ***
 # December 21st, 2022
 
