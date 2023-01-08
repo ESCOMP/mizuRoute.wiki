@@ -3,6 +3,10 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# January 11th, 2022
+
+
+***
 # January 4th, 2022
 
 * LMWG workshop short abstract checked
