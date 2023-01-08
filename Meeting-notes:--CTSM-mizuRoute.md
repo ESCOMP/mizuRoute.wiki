@@ -5,12 +5,16 @@ Notes from (roughly) weekly meeting
 ***
 # January 4th, 2022
 
-* LMWG workshop - short abstract check
+* LMWG workshop short abstract checked
 
-* time-average output - does restart information on aggregated field needs to be written always (or continuous run?)
+* time-average output. 
 
-  CTSM/CESM uses rh files that include aggregated fields and number of time steps, separated from r file. They are only output when needed.
-  If h0 is monthly, then rh0 would be only be output if it wasn't on a month boundary.
+  Almost finished coding and some testing. There are bunch of rules for time averaging associated with simulation step, history file frequency. Restart reading has not been implemented.
+
+  Q: Does restart information on aggregated field needs to be written always or just continuous run?
+
+  A: CTSM/CESM uses _rh_ files that only include aggregated fields and number of time steps, separated from _r_ file. They are only output when needed.
+  If _h0_ is monthly, then _rh0_ would be only be output if it wasn't on a month boundary.
 
 * test data for stand-alone mizuRoute.
 
