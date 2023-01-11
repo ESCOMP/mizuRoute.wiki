@@ -5,6 +5,7 @@ Notes from (roughly) weekly meeting
 ***
 # January 11th, 2022
 
+Merged Shervan's pull request. water abstraction from evaporation may cause water balance error when lake water volume is smaller than evaporation. 
 
 ***
 # January 4th, 2022
