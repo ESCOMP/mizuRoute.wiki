@@ -10,6 +10,8 @@ Joint with Naoki M., Dave L., Erik K.
 - averaging
 - LMWG talk
 - Lake work
+- Budget check
+- Diagnostic tools?
 
 ***
 # January 11th, 2022
