@@ -3,6 +3,14 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# January 25th, 2022
+Joint with Naoki M., Dave L., Erik K.
+
+-averaging
+- LMWG talk
+- Lake work
+
+***
 # January 11th, 2022
 
 Merged Shervan's pull request. water abstraction from evaporation may cause water balance error when lake water volume is smaller than evaporation. 
