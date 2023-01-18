@@ -6,7 +6,8 @@ Notes from (roughly) weekly meeting
 # January 25th, 2022
 Joint with Naoki M., Dave L., Erik K.
 
--averaging
+- alias names including lake
+- averaging
 - LMWG talk
 - Lake work
 
