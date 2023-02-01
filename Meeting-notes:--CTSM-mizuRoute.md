@@ -1,6 +1,14 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 Notes from (roughly) weekly meeting
+***
+# February 1st, 2022
+
+HDMAlk mapping issue not resolved yet.  Need to talk to someone to get advice...
+
+grid name = <atm-grid>_<ocn-grid>_<river-grid>_<ocn-mask>
+e.g., 
+nldas2_nldas2_rHDMA_mnldas2, f09_f09_rHDMA_mg17
 
 ***
 # January 25th, 2022
