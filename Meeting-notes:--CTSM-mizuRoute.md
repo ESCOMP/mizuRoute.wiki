@@ -6,6 +6,8 @@ Notes from (roughly) weekly meeting
 
 HDMAlk mapping issue not resolved yet.  Need to talk to someone to get advice...
 
+create subset domain HDMA-lake grid to test.
+
 grid name = <atm-grid>_<ocn-grid>_<river-grid>_<ocn-mask>
 e.g., 
 nldas2_nldas2_rHDMA_mnldas2, f09_f09_rHDMA_mg17
