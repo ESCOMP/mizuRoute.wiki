@@ -6,14 +6,14 @@
 
 - one way coupling on cheyenne with intel with following river network data. 
 
-| grid name     | domain            | Lake? | Notes                      |
-| ------------- |:-----------------:| -----:|---------------------------:|
-| rMERIT        | global & NLDAS    | No    | MERIT-Hydro, 3M reaches, data exist for Greenland, but not Antarctica |
-| rHDMA         | global & NLDAS    | No    | Hydrologic Derivatives for Modeling and Analysis (HDMA) 300K reaches, No Greenland, No Antarctica |
-| rHDMAlk       | global            | Yes   | HDMA and HydroLake merged. No Greenland, No Antarctica |
-| f05           | global            | No    | gridded network |
+| grid name  | domain         | Lake?| Notes                                                                                            |
+| ---------- |:---------------|:-----|:-------------------------------------------------------------------------------------------------|
+| rMERIT     | global & NLDAS | No   | MERIT-Hydro, 3M reaches, data exist for Greenland, but not Antarctica                            |
+| rHDMA      | global & NLDAS | No   | Hydrologic Derivatives for Modeling and Analysis (HDMA) 300K reaches, No Greenland, No Antarctica |
+| rHDMAlk    | global         | Yes  | HDMA and HydroLake merged. No Greenland, No Antarctica                                           |
+| f05        | global         | No   | gridded network                                                                                  |
 
-
+-- pre-computed ESMF regrid weight file
   Global: 2-degree x MERIT-hydro,  2-degree x HDMA, 1-degree x MERIT-hydro,  1-degree x HDMA, 1/2-degree x MERIT-hydro,  1/2-degree x HDMA
   
   NLDAS: 1/8-degree x MERIT-hydro, 1/8-degree x HDMA
