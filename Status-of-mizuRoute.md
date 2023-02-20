@@ -6,6 +6,12 @@
 
 - one way coupling on cheyenne with intel
 
+| Tables        | domain        | Note     |
+| ------------- |:-------------:| --------:|
+| MERIT-hydro   | global        | no lake  |
+| HDMA          | global        | no lake  |
+| HDMAlk        | global        | lake     |
+
   Global: 2-degree x MERIT-hydro,  2-degree x HDMA, 1-degree x MERIT-hydro,  1-degree x HDMA, 1/2-degree x MERIT-hydro,  1/2-degree x HDMA
   
   NLDAS: 1/8-degree x MERIT-hydro, 1/8-degree x HDMA
