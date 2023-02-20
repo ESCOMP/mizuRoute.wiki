@@ -4,13 +4,15 @@
 
 ## what's working
 
-- one way coupling on cheyenne with intel
+- one way coupling on cheyenne with intel with following river network data. 
 
-| Tables        | domain        | Note     |
-| ------------- |:-------------:| --------:|
-| MERIT-hydro   | global        | no lake  |
-| HDMA          | global        | no lake  |
-| HDMAlk        | global        | lake     |
+| grid name     | domain            | Lake? | 
+| ------------- |:-----------------:| -----:|---------------------------:|
+| rMERIT        | global & NLDAS    | No    | MERIT-Hydro, 3M reaches, data exist for Greenland, but not Antarctica
+| rHDMA         | global & NLDAS    | No    | Hydrologic Derivatives for Modeling and Analysis (HDMA) 300K reaches, No Greenland, No Antarctica
+| rHDMAlk       | global            | Yes   | 
+| f05           | global            | No    |
+
 
   Global: 2-degree x MERIT-hydro,  2-degree x HDMA, 1-degree x MERIT-hydro,  1-degree x HDMA, 1/2-degree x MERIT-hydro,  1/2-degree x HDMA
   
