@@ -22,9 +22,9 @@
 
 ## Limitations
 
-- history files are yearly, monthly, daily (maybe ok)
+- History file frequencies are limited: yearly, monthly, daily, or single netCDF
 
-- history output is identical to routing time step. No aggregation is implemented.
+- history output frequencies are limited: yearly monthly, daily or for sub-daily simulation, _n_ is accepted if aggregated time step is line up 24 hrs (e.g., hourly simulation can be aggregated by n=2, 3, 4, 6, 12, but not 3, 5, etc).
 
 - restart requires the same number of MPI tasks as previous run. Otherwise, reach initialization uses the reach states at wrong reach. This is because the domain decomposition depends on the number of MPI tasks.   see [#228](https://github.com/ESCOMP/mizuRoute/issues/228)
 
@@ -36,9 +36,13 @@
 
 - PIO issue with gnu compiler (random failures). This has been problem for a few years now.
 
-- Lake model takes significantly large memory usage. Potentially problem for MERIT-Hydro network (not implemented yet).
+- Lake model (especially reservoir model) may take significantly large memory usage. Potentially problem for MERIT-Hydro network (not implemented yet).
 
-- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about hill-slope)
+- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about how he is doing for hill-slope).  polygon simplification with topology preserved)
+
+- direct_to_ocean option significantly slow down (maybe not useable for long run). Need to re-evaluate the procedure, if this is really used to alleviate negative flow to ocean.
+
+- Caspian sea is treated as a closed basin lake in mizuRoute, but not in CLM.   
 
 ## Task lists  
 
@@ -48,7 +52,7 @@
 
 3. [ ] many errors in izumi
 
-4. [x] restart run won't write the existing history file. It will create new history file. [#260](https://github.com/ESCOMP/mizuRoute/pull/260), [#269](https://github.com/ESCOMP/mizuRoute/pull/269)
+4. [x] For continuous run, restart run needs to write in the existing history file. [#260](https://github.com/ESCOMP/mizuRoute/pull/260), [#269](https://github.com/ESCOMP/mizuRoute/pull/269)
 
 5. [ ] CESM hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
