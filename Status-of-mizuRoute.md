@@ -22,25 +22,33 @@
 
 ## Limitations
 
+Usability:
+
 - History file frequencies are limited: yearly, monthly, daily, or single netCDF
 
 - history output frequencies are limited: yearly monthly, daily or for sub-daily simulation, _n_ is accepted if aggregated time step is line up 24 hrs (e.g., hourly simulation can be aggregated by n=2, 3, 4, 6, 12, but not 3, 5, etc).
 
 - restart requires the same number of MPI tasks as previous run. Otherwise, reach initialization uses the reach states at wrong reach. This is because the domain decomposition depends on the number of MPI tasks.   see [#228](https://github.com/ESCOMP/mizuRoute/issues/228)
 
-- Hybrid parallel (MPI and openMP) run needs to be tested (maybe working).  mizuRoute speeds up substantially with hybrid parallel.
+- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about how he is doing for hill-slope).  polygon simplification with topology preserved)
 
+Technical issues:
 - Potential memory issue in MPI only run especially for MERIT-Hydro network, if MPI tasks use many cores in each node.  
-
-- coupling is limited to one-way from LND to ROF.
 
 - PIO issue with gnu compiler (random failures). This has been problem for a few years now.
 
+- Hybrid parallel (MPI and openMP) run needs to be tested (maybe working).  mizuRoute speeds up substantially with hybrid parallel.
+
 - Lake model (especially reservoir model) may take significantly large memory usage. Potentially problem for MERIT-Hydro network (not implemented yet).
 
-- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about how he is doing for hill-slope).  polygon simplification with topology preserved)
-
 - direct_to_ocean option significantly slow down (maybe not useable for long run). Need to re-evaluate the procedure, if this is really used to alleviate negative flow to ocean.
+
+More scientific: 
+- River volume and dischrage are passed from ROF to LND; qover, qdrain, qirrig and qgwl from LND to ROF. No river ice is handled. 
+
+- Only natural lake model (storage-discharge relationship) is implemented.  parametric reservoir model is to be implemented. 
+
+- Only lakes that are resolved based river network resolution exist in the river-lake network.
 
 - Caspian sea is treated as a closed basin lake in mizuRoute, but not in CLM.   
 
@@ -54,7 +62,7 @@
 
 4. [x] For continuous run, restart run needs to write in the existing history file. [#260](https://github.com/ESCOMP/mizuRoute/pull/260), [#269](https://github.com/ESCOMP/mizuRoute/pull/269)
 
-5. [ ] CESM hybrid and branch startup types are not implemented yet. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
+5. [ ] Enable CESM hybrid and branch startup run. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
 6. [x] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
 
