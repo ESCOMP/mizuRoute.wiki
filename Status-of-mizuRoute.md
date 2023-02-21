@@ -22,7 +22,7 @@
 
 ## Limitations
 
-Usability:
+**Usability:**
 
 - History file frequencies are limited: yearly, monthly, daily, or single netCDF
 
@@ -32,7 +32,8 @@ Usability:
 
 - Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about how he is doing for hill-slope).  polygon simplification with topology preserved)
 
-Technical issues:
+**Technical issues:**
+
 - Potential memory issue in MPI only run especially for MERIT-Hydro network, if MPI tasks use many cores in each node.  
 
 - PIO issue with gnu compiler (random failures). This has been problem for a few years now.
@@ -43,10 +44,11 @@ Technical issues:
 
 - direct_to_ocean option significantly slow down (maybe not useable for long run). Need to re-evaluate the procedure, if this is really used to alleviate negative flow to ocean.
 
-More scientific: 
+**More scientific:** 
+
 - River volume and dischrage are passed from ROF to LND; qover, qdrain, qirrig and qgwl from LND to ROF. No river ice is handled. 
 
-- Only natural lake model (storage-discharge relationship) is implemented.  parametric reservoir model is to be implemented. 
+- Only natural lake model (storage-discharge relationship) is implemented. 
 
 - Only lakes that are resolved based river network resolution exist in the river-lake network.
 
@@ -70,15 +72,17 @@ More scientific:
 
 8. [x] Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
 
-9. [ ] Need to pass evaporation/precipitation variable from LND for lake evaporation.
+9. [ ] Enable parametric reservoir model. Identify lake types (natural, managed and closed). natural and managed ones drain, but closed one has no outflow from lakes.
 
-10. [x] Pass back QVOLR to CTSM
+10. [ ] Need to pass evaporation/precipitation variable from LND for lake evaporation. or re-evaluate how to handle QGWL (decompose QGWL into QL (lake evapo/precip), QG (glacier discharge), and QW (??) and use QL to adjust lake water volume? 
 
-11. [x] Need to pass QGWL variable (match up with MOSART functioning): threshold, all, negative
+11. [x] Pass back QVOLR to CTSM
 
-12. [x] Need to handle negative flow (match up with MOSART functioning): direct_in_place, direct_to_ocean
+12. [x] Need to pass QGWL variable (match up with MOSART functioning): threshold, all, negative
 
-13. [x] Evaluate irrigation and negative flow options
+13. [x] Need to handle negative flow (match up with MOSART functioning): direct_in_place, direct_to_ocean
+
+14. [x] Evaluate irrigation and negative flow options
 
 ## One year goal for CESM3 release
 
@@ -88,9 +92,11 @@ More scientific:
 
 - River-hillslope coupling. 
 
-## Wish lists (long term)
+## Wish lists (longer term)
 
 - Quick visualization for history file (it is in vector format).
+
+- River network aggregation.  Create several river network data based on one fine resolution river data. 
 
 - Tracer capability.
 
