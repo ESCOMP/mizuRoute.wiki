@@ -15,6 +15,8 @@ To create case for regional setup,
 
 store regional mizuRoute data (network, mesh and mapping file) under `/glade/work/mizukami/mizuRoute_data/ctsm_test/hdma-lake_pnw/`
 
+This regional setup (PNW) is for debugging mapping issue seen in rHDMAlk, but useful for basin hydrologic study.
+
 ***
 # February 1st, 2022
 
