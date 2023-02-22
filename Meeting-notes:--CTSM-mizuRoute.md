@@ -1,6 +1,20 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 Notes from (roughly) weekly meeting
+
+***
+# February 15st, 2022
+
+Worked on regional setup. Here - Pacific Northwest (PNW) case. 
+subsetting river network data, land model surface and domain/mesh data. 
+Creating mizuRoute centroid mesh, weight file
+
+To create case for regional setup, 
+
+./create_newcase --case HDMA-lake_pnw --compset I2000Clm50SpMizGs --res CLM_USRDAT --user-mods-dirs /glade/work/mizukami/mizuRoute_data/ctsm_test/hdma-lake_pnw/user_mods --run-unsupported
+
+store regional mizuRoute data (network, mesh and mapping file) under /glade/work/mizukami/mizuRoute_data/ctsm_test/hdma-lake_pnw/
+
 ***
 # February 1st, 2022
 
