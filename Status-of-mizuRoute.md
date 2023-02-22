@@ -56,9 +56,9 @@
 
 ## Task lists  
 
-1. [x] Need to Handle irrigation demands (more details?)
+1. [x] Need to Handle irrigation demands (water abstraction from river water)
 
-2. [ ] history output aggregation
+2. [ ] history output aggregation. 
 
 3. [ ] many errors in izumi
 
@@ -76,19 +76,19 @@
 
 10. [ ] Need to pass evaporation/precipitation variable from LND for lake evaporation. or re-evaluate how to handle QGWL (decompose QGWL into QL (lake evapo/precip), QG (glacier discharge), and QW (??) and use QL to adjust lake water volume? 
 
-11. [x] Pass back QVOLR to CTSM
+11. [x] Pass back QVOLR to CTSM (used for irrigation limit)
 
 12. [x] Need to pass QGWL variable (match up with MOSART functioning): threshold, all, negative
 
 13. [x] Need to handle negative flow (match up with MOSART functioning): direct_in_place, direct_to_ocean
 
-14. [x] Evaluate irrigation and negative flow options
+14. [x] Evaluate irrigation and negative flow options.
 
-## One year goal for CESM3 release
+## Goal for CESM3 release
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
 
-- River-ocean coupling.  Required for CESM3. Need to assess how difficult it would be to implement this.
+- River-ocean coupling. Need to assess how difficult it would be to implement this.
 
 - River-hillslope coupling. 
 
