@@ -84,7 +84,7 @@
 
 14. [x] Evaluate irrigation and negative flow options.
 
-## Goal for CESM3 release
+## For CESM3 release
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
 
