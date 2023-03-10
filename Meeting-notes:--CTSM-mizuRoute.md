@@ -3,7 +3,14 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
-# February 15st, 2022
+# March 10th, 2023
+
+Go through Erik reviews on pull-request #336 (make simulation time step independent of runoff time step).
+
+Continue discussing how to debug mapping error with Bob. so no real progress on this
+
+***
+# February 15st, 2023
 
 Worked on regional setup. Here - Pacific Northwest (PNW) case. 
 subsetting river network data, land model surface and domain/mesh data. 
@@ -18,7 +25,7 @@ store regional mizuRoute data (network, mesh and mapping file) under `/glade/wor
 This regional setup (PNW) is for debugging mapping issue seen in rHDMAlk, but useful for basin hydrologic study.
 
 ***
-# February 1st, 2022
+# February 1st, 2023
 
 HDMAlk mapping issue not resolved yet.  Need to talk to someone to get advice...
 
@@ -29,7 +36,7 @@ e.g.,
 nldas2_nldas2_rHDMA_mnldas2, f09_f09_rHDMA_mg17
 
 ***
-# January 25th, 2022
+# January 25th, 2023
 Joint with Naoki M., Dave L., Erik K.
 
 - alias names including lake
@@ -40,12 +47,12 @@ Joint with Naoki M., Dave L., Erik K.
 - Diagnostic tools?
 
 ***
-# January 11th, 2022
+# January 11th, 2023
 
 Merged Shervan's pull request. water abstraction from evaporation may cause water balance error when lake water volume is smaller than evaporation. 
 
 ***
-# January 4th, 2022
+# January 4th, 2023
 
 * LMWG workshop short abstract checked
 
