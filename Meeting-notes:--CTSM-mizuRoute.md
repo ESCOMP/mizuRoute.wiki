@@ -7,7 +7,7 @@ Notes from (roughly) weekly meeting
 
 Go through Erik reviews on pull-request #336 (make simulation time step independent of runoff time step).
 
-Continue discussing how to debug mapping error with Bob. so no real progress on this
+Continue discussing how to debug mapping error with Bob. so no real progress on this.  See issue [#339](https://github.com/ESCOMP/mizuRoute/issues/339)
 
 ***
 # February 15st, 2023
