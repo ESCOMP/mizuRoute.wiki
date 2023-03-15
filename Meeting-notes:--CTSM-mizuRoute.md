@@ -4,8 +4,9 @@ Notes from (roughly) weekly meeting
 ***
 # March 15th, 2023
 
-going through cmep to figure out lnd2rof mapping
-component/cmep create new branch called "rofregridtesting" and include esmf print out statement.
+Going through the cmep code to figure out where lnd2rof re-gridding occurs.
+
+In component/cmep, created new branch called "rofregridtesting" and added ESMF_FieldWriteVTK in med_phases_prep_rof_mod.F90 before the med_map_field_packed call (re-gridding is happening there), but got compiling error so need more guidance from Bob.
 
 
 
