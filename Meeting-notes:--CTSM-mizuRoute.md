@@ -1,6 +1,13 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 Notes from (roughly) weekly meeting
+***
+# March 15th, 2023
+
+going through cmep to figure out lnd2rof mapping
+component/cmep create new branch called "rofregridtesting" and include esmf print out statement.
+
+
 
 ***
 # March 10th, 2023
