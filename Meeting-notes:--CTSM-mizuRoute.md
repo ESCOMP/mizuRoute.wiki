@@ -1,6 +1,14 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 Notes from (roughly) weekly meeting
+
+***
+# March 28th, 2023
+
+Erik updated CMEPS so it now reads the mapping files (it is temporary). I tested with updated CMEPS over PNW cases, and confirmed that runoff is mapped properly now.  Erik mentioned new mizuRoute tag is needed to incorporate this into more permanent CTSM/CMEPS changes. 
+
+Erik and I reviewed pull-request #353 - flexible output frequency capability.  Erik approved it and I will merge after addressing the few minor comments (to-do)
+
 ***
 # March 15th, 2023
 
