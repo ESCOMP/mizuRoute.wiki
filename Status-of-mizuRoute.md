@@ -84,6 +84,8 @@
 
 14. [x] Evaluate irrigation and negative flow options.
 
+14. [ ] Allow output data type to be either float or double (for debug purpose).
+
 ## For CESM3 release
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
