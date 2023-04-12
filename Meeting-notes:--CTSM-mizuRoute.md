@@ -7,15 +7,17 @@ Notes from (roughly) weekly meeting
 
 Items to talk about:
 
-* pull-request #361
+* pull-request #361  (separate answer change part from non answer change part)
 
-* how to create case (not test case)?  
+* let's talk about qgwl split into qgw and ql (lake precip and evapo) to see if this is good way to handle lake water balance (with Dave)
+
+* how to create case (not test case)?  Yes, use ./create_newcase --case CASENAME --compset COMPSET --res GRID
 
 * To test longer run w/ and w/o lake and compare with MOSART for global discharge (at discharge sites)
 
 * short-term funding (due on 14th)
 
-* question on CLM - PFT and CFT sum.
+* question on CLM - PFT and CFT sum.  NatVeg has to sum to 100% and CFT has to sum to 100%.   landunit = PFT+CFT+glacier+wetland+urban+lake 100%
  
 # April 5th, 2023
 
