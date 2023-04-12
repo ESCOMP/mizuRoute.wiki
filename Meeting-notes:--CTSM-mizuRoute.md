@@ -3,9 +3,30 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting
 
 ***
+# April 12th, 2023
+
+Items to talk about:
+
+* pull-request #361
+
+* how to create case (not test case)?  
+
+* To test longer run w/ and w/o lake and compare with MOSART for global discharge (at discharge sites)
+
+* short-term funding (due on 14th)
+
+* question on CLM - PFT and CFT sum.
+ 
+# April 5th, 2023
+
+Merged pull-request #360 and #345
+
+***
 # March 28th, 2023
 
 Erik updated CMEPS so it now reads the mapping files (it is temporary). I tested with updated CMEPS over PNW cases, and confirmed that runoff is mapped properly now.  Erik mentioned new mizuRoute tag is needed to incorporate this into more permanent CTSM/CMEPS changes. 
+
+Naoki tested global HDMA case and confirmed mapping is not working.
 
 Erik and I reviewed pull-request #353 - flexible output frequency capability.  Erik approved it and I will merge after addressing the few minor comments (to-do)
 
