@@ -11,7 +11,7 @@ Complete history restart capability (has not pull-requested yet). Need clean-ups
 - need only one pioIOsystem for restart and history writing and reading?
 - type conversion from double to single before writing history variable
 
-Regional ctsm-mizuroute setup for klamath
+Regional ctsm-mizuroute setup (klamath, S. Asia)
 
 ***
 # April 12th, 2023
