@@ -9,7 +9,7 @@ Pull request #363
 Complete history restart capability (has not pull-requested yet). Need clean-ups (maybe separate pull request)
 - using select type to compact the subroutines with different types for module procedures
 - need only one pioIOsystem for restart and history writing and reading?
--
+- type conversion from double to single before writing history variable
 
 Regional ctsm-mizuroute setup for klamath
 
