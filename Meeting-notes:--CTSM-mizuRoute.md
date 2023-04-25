@@ -2,6 +2,17 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# April 26th, 2023
+
+Pull request #363
+
+complete history restart capability. Need clean-up
+- using select type to compact the subroutines with different types for module procedures
+- need only one pioIOsystem for restart and history writing and reading?
+-
+
+Regional ctsm-mizuroute setup for klamath
+
 ***
 # April 12th, 2023
 
