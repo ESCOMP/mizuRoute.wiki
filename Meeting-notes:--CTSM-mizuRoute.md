@@ -6,7 +6,7 @@ Notes from (roughly) weekly meeting
 
 Pull request #363
 
-complete history restart capability. Need clean-up
+Complete history restart capability (has not pull-requested yet). Need clean-ups (maybe separate pull request)
 - using select type to compact the subroutines with different types for module procedures
 - need only one pioIOsystem for restart and history writing and reading?
 -
