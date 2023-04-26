@@ -17,7 +17,7 @@ Items:
 
 # April 26th, 2023
 
-Pull request #363
+Pull request [#363](https://github.com/ESCOMP/mizuRoute/pull/363/files)
 
 Complete history restart capability (has not pull-requested yet). Need clean-ups (maybe separate pull request)
 - using select type to compact the subroutines with different types for module procedures
