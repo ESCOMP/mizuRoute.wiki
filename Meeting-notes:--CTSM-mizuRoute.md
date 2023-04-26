@@ -2,7 +2,7 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
-# May 1st, 2023
+# May 1st, 2023 (with Dave)
 
 Items:
 
