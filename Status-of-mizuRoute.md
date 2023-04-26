@@ -58,7 +58,7 @@
 
 1. [x] Need to Handle irrigation demands (water abstraction from river water)
 
-2. [ ] history output aggregation. 
+2. [x] history output aggregation. 
 
 3. [ ] many errors in izumi
 
