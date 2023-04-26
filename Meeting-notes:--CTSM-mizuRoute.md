@@ -12,7 +12,7 @@ Items:
 
 * Every time mizuRoute is updated, need to run test list (we have setup and revisit this)
 
-* tag mizuRoute and getting mizuRoute branch in CTSM into main CTSM branch. 
+* tag mizuRoute and getting mizuRoute branch in CTSM into main CTSM branch.
  
 
 # April 26th, 2023
@@ -20,9 +20,9 @@ Items:
 Pull request [#363](https://github.com/ESCOMP/mizuRoute/pull/363/files)
 
 Complete history restart capability (has not pull-requested yet). Need clean-ups (maybe separate pull request)
-- using select type to compact the subroutines with different types for module procedures
-- need only one pioIOsystem for restart and history writing and reading?
-- type conversion from double to single before writing history variable
+- using select type to compact the subroutines with different types for module procedures.  
+- need only one pioIOsystem for restart and history writing and reading? -> need only one initialization for PIO reading, writing history and restart
+- type conversion from double to single before writing history variable. -> instead of storing sp in code, everything stored in dp and when writing with PIO, tell which precision is used. 
 
 Regional ctsm-mizuroute setup (klamath, S. Asia)
 
