@@ -2,6 +2,19 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# May 1st, 2023
+
+Items:
+
+* let's talk about qgwl split into qgw and ql (lake precip and evapo) to see if this is good way to handle lake water balance.
+
+* Mapping issue is resolved (caused by coupler (CMEPS) changes)
+
+* Every time mizuRoute is updated, need to run test list (we have setup and revisit this)
+
+* tag mizuRoute and getting mizuRoute branch in CTSM into main CTSM branch. 
+ 
+
 # April 26th, 2023
 
 Pull request #363
