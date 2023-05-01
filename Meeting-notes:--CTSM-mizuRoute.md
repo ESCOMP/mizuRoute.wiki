@@ -13,6 +13,8 @@ Items:
 * Every time mizuRoute is updated, need to run test list (we have setup and revisit this)
 
 * tag mizuRoute and getting mizuRoute branch in CTSM into main CTSM branch.
+
+* global domain test.
  
 
 # April 26th, 2023
