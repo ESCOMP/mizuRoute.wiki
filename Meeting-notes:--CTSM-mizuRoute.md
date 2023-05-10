@@ -2,6 +2,18 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# May 10st, 2023 (with Sean and Bill)
+
+Talked to Sean before the meeting: 
+
+* Connecting CTSM-hillslope to mizuRoute sounds easy. Delayed runoff via hillslope process is stored in qover and qdrai gets zero and both are passed to coupler. Turn off mizuRoute overland routining when hillslope is on
+
+* flood can be done, and feedback to land model (now flood is zero)
+1. create new river parameter-bankfull depth (look at Yamazaki MERIT hydro data for this, and there may be river width data as well)
+2. iterate reach routing. First round gets river height, and if this exceed, compute flood volume, and then adjust river outflow based on  
+
+
+
 # May 1st, 2023 (with Dave)
 
 Items:
