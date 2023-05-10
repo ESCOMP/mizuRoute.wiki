@@ -4,6 +4,18 @@ Notes from (roughly) weekly meeting
 
 # May 10st, 2023 (with Sean and Bill)
 
+* MizuRoute doesn't handle ice-flow. Is it acceptable to pass ice direct to ocean in place?
+
+* Are we handling all the negative flow as well as MOSART?
+
+* Do we need to assess the global river budget for mizuRoute? Including if water is conserved in remapping? Is this done for MOSART or RTM?
+
+* What needs to be done to MizuRoute to enable coupling to Hillslope CTSM?
+
+* Who is the ocean contact we should work with to make sure mizuRoute works coupled to the ocean model? Mike Levy?
+
+
+
 Talked to Sean before the meeting: 
 
 * Connecting CTSM-hillslope to mizuRoute sounds easy. Delayed runoff via hillslope process is stored in qover and qdrai gets zero and both are passed to coupler. Turn off mizuRoute overland routining when hillslope is on
