@@ -4,16 +4,26 @@ Notes from (roughly) weekly meeting
 
 # May 10st, 2023 (with Sean and Bill)
 
-* MizuRoute doesn't handle ice-flow. Is it acceptable to pass ice direct to ocean in place?
 
+* MizuRoute doesn't handle ice-flow. Is it acceptable to pass ice direct to ocean in place?  
+ MOSART does not do anything = no route and all the zero in MOSART variable. Still have to move ice directly to ocean. Use direct-in-place and pass it to coupler. The coupler know which ocean grid based on nearest neighbor. maybe make sense to use direct-to-ocean for ice?
+
+Maybe good to talk to Kate(?) about ice runoff from glacier (maybe only Greenland ice sheet). see https://docs.google.com/document/d/1W_Oq8A7T1kZ5eZtK0wQmrYJVAqWslVxE5BZ2CGjkLZ4/edit
+ 
 * Are we handling all the negative flow as well as MOSART?
+ The same as ice. QGWRL and irrigation flux can be negative and if negative flow is encountered, it use direct-in-place (to send it to ocean) or direct-to-outlet. For irrigation, there is a check to limit irrigation demand (i tried it before in mizuroute)
 
 * Do we need to assess the global river budget for mizuRoute? Including if water is conserved in remapping? Is this done for MOSART or RTM?
 
-* What needs to be done to MizuRoute to enable coupling to Hillslope CTSM?
+Ocean model usually run for long time and see if water is losing or increasing (Keith is usually doing). Can get coupling variable to compared to RO variable.  
 
 * Who is the ocean contact we should work with to make sure mizuRoute works coupled to the ocean model? Mike Levy?
+Gustavo for mapping. Theoretically (technically) unstructured->ocean grid is expected to work. The biggest work is to create mapping between mizuroute grid and ocean grid. Use nearest neighbor mapping? see doc -> https://escomp.github.io/cism-docs/cism-in-cesm/versions/master/html/new-grids.html#generating-glc-ocn-mapping-files and issue https://github.com/ESCOMP/CMEPS/issues/334.
 
+ROF->OCEAN. there is no overlap, so get nearest ocean grid box for each ROF grid.
+
+* What needs to be done to MizuRoute to enable coupling to Hillslope CTSM?    
+No need to do.
 
 
 Talked to Sean before the meeting: 
