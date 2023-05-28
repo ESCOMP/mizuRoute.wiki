@@ -4,7 +4,9 @@ Notes from (roughly) weekly meeting
 
 # May 24st, 2023
 
-Just talked about the status of testing Erik is doing. almost done.
+talked about the status of testing Erik is doing. almost done.
+
+trying creating mapping file between ocean mesh and rof centroid mesh with ESMF nearest neighbor
 
 Talked about creating abstract network routing (abstract class) and extend this abstract class to incorporate specific routing methods. This would reduce number of lines and simplify the codes (irf_route.f90, kwt_route.f90, kwe_route.f90, mc_route.f90, dfw_route.f90)
 
