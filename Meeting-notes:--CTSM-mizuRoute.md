@@ -4,12 +4,26 @@ Notes from (roughly) weekly meeting
 
 # May 31st, 2023
 
-* current test status
+think about configuration file (now non-standard control file, but how the people like this?)
+
+* current test status.
+
+Test summary
+35 Total tests
+31 Tests passed
+0 Tests compare different to baseline
+31 Tests are new where there is no baseline
+0 Tests pending
+4 Tests failed
+
+ERI.nldas2_nldas2_rHDMA_mnldas2.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-default	  COMPARE_base_hybrid COMPARE_base_rest 		EXPECTED
+ERP_D_P1x25.5x5_amazon_r05.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-default	  RUN		EXPECTED
+ERS_D_Mmpi-serial.5x5_amazon_r05.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-default	  COMPARE_base_rest 		EXPECTED
+SMS_D.5x5_amazon_rHDMA.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-5x5_amazon_rHDMA	  RUN		EXPECTED
 
 * pull-request Including t_bound variable in a history file and resulting changes #394
 
 * time management - sub-daily incrementing time variable (especially unit of day) gets slight off from the exact time stamp because of fraction of day
-
 
 
 # May 24st, 2023
