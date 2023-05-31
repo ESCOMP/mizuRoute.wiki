@@ -2,6 +2,16 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# May 31st, 2023
+
+* current test status
+
+* pull-request Including t_bound variable in a history file and resulting changes #394
+
+* time management - sub-daily incrementing time variable (especially unit of day) gets slight off from the exact time stamp because of fraction of day
+
+
+
 # May 24st, 2023
 
 * Talked about the status of testing Erik is doing. almost done.
