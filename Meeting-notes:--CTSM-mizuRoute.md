@@ -2,12 +2,18 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# June 7th, 2023
+
+* time management - sub-daily incrementing time variable (especially unit of day) gets slight off from the exact time stamp because of fraction of day. PR [#398](https://github.com/ESCOMP/mizuRoute/pull/398) fixes this. 
+
+
 # May 31st, 2023
 
-think about configuration file (now non-standard control file, but how the people like this?)
+Think about configuration file (now non-standard control file, but how the people like this?)
 
 * current test status.
 
+```
 Test summary
 35 Total tests
 31 Tests passed
@@ -15,13 +21,16 @@ Test summary
 31 Tests are new where there is no baseline
 0 Tests pending
 4 Tests failed
+```
 
+```
 ERI.nldas2_nldas2_rHDMA_mnldas2.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-default	  COMPARE_base_hybrid COMPARE_base_rest 		EXPECTED
 ERP_D_P1x25.5x5_amazon_r05.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-default	  RUN		EXPECTED
 ERS_D_Mmpi-serial.5x5_amazon_r05.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-default	  COMPARE_base_rest 		EXPECTED
 SMS_D.5x5_amazon_rHDMA.I2000Clm50SpMizGs.cheyenne_intel.mizuroute-5x5_amazon_rHDMA	  RUN		EXPECTED
+```
 
-* pull-request Including t_bound variable in a history file and resulting changes #394
+* pull-request Including t_bound variable in a history file and resulting changes [#394](https://github.com/ESCOMP/mizuRoute/pull/394)
 
 * time management - sub-daily incrementing time variable (especially unit of day) gets slight off from the exact time stamp because of fraction of day
 
