@@ -6,9 +6,14 @@ Notes from (roughly) weekly meeting
 
 * abstract interface.
 
+
+
 * time management - sub-daily incrementing time variable (especially unit of day) gets slight off from the exact time stamp because of fraction of day. PR [#398](https://github.com/ESCOMP/mizuRoute/pull/398) fixes this. 
 
+
 * Create case with latest codes.  regional case work??
+  
+   Right now ./create_new_case works with certain ROF grids. Grids not working are MERIT, cru_cru (will have to point the path to the correct grid)
 
 
 # May 31st, 2023
