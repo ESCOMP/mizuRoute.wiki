@@ -4,7 +4,11 @@ Notes from (roughly) weekly meeting
 
 # June 7th, 2023
 
+* abstract interface.
+
 * time management - sub-daily incrementing time variable (especially unit of day) gets slight off from the exact time stamp because of fraction of day. PR [#398](https://github.com/ESCOMP/mizuRoute/pull/398) fixes this. 
+
+* Create case with latest codes.  regional case work??
 
 
 # May 31st, 2023
