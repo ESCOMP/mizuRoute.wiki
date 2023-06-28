@@ -2,6 +2,17 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# June 28th, 2023
+
+run mizuRoute and mosart for 20 years. /glade/u/home/mizukami/proj/ctsm-mizuRoute/run_case
+f09_f09_mg17_mosart  f09_f09_rHDMA  f09_f09_rHDMAlk_mg17  f09_f09_rMERIT_mg17
+
+Will evaluate the results
+
+- Go through Erik pull request #391, 
+
+- 
+
 # June 7th, 2023
 
 * abstract interface.
