@@ -4,14 +4,33 @@ Notes from (roughly) weekly meeting
 
 # June 28th, 2023
 
-run mizuRoute and mosart for 20 years. /glade/u/home/mizukami/proj/ctsm-mizuRoute/run_case
-f09_f09_mg17_mosart  f09_f09_rHDMA  f09_f09_rHDMAlk_mg17  f09_f09_rMERIT_mg17
+- ran mizuRoute and mosart for 20 years. see /glade/u/home/mizukami/proj/ctsm-mizuRoute/run_case
 
-Will evaluate the results
+  f09_f09_mg17_mosart  
+  f09_f09_rHDMA  
+  f09_f09_rHDMAlk_mg17  
+  f09_f09_rMERIT_mg17
 
-- Go through Erik pull request #391, 
+I will evaluate the results
 
-- 
+- Go through Erik pull request #391 (to be ready to be reviewed)
+
+- Go through abstract routing methods #405
+
+To see testlist ->
+
+1. mizuRoute/cime_config/***.xml
+
+2. cd CTSM/cime/scripts. 
+./query_testlists --xml-category mizu (--xml-compiler intel --xml-machine cheyenne)
+./query_testlists --xml-category mizu --count -> gives you a number of tests
+
+To run testlist ->
+
+cd CTSM
+./run_sys_tests -s mizu --skip-compare --skip-generate (no comparison with base simulation)
+if you compare with baselines, need to provide location, /glade/p/cgd/tss/ctsm_baselines/ctsm5.1.dev114.mizu, can compare with baselines.
+./run_sys_tests -s mizu --c ctsm5.1.dev114.mizu --skip-generate (no generation of baselines.  need a permission to store baselines, but compare tag, ctsm5.1.dev114.mizu)
 
 # June 7th, 2023
 
