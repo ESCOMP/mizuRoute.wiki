@@ -8,7 +8,7 @@ Finished running those 4 cases from 1960-1999 where D19 data has the most valid 
 
 Now working on plots.
 
-will merge [#391](https://github.com/ESCOMP/mizuRoute/pull/391) and [#408](https://github.com/ESCOMP/mizuRoute/issues/411) after Erik do final test. 
+will merge [#391](https://github.com/ESCOMP/mizuRoute/pull/391) and [#408](https://github.com/ESCOMP/mizuRoute/issues/411) after Erik do final test. and tag mizuRoute
 
 
 # June 28th, 2023
