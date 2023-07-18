@@ -60,11 +60,11 @@
 
 2. [x] history output aggregation. 
 
-3. [ ] many errors in izumi
+3. [x] many errors in izumi
 
 4. [x] For continuous run, restart run needs to write in the existing history file. [#260](https://github.com/ESCOMP/mizuRoute/pull/260), [#269](https://github.com/ESCOMP/mizuRoute/pull/269)
 
-5. [ ] Enable CESM hybrid and branch startup run. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
+5. [x] Enable CESM hybrid and branch startup run. See [#238](https://github.com/ESCOMP/mizuRoute/issues/238)
 
 6. [x] Include gauge meta in history file (gauge ID, corresponding reachID, lat lon, etc.). Could require gauge meta file in control file.
 
