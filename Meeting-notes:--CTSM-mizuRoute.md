@@ -2,6 +2,13 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# July 18th, 2023
+
+Finished running those 4 cases from 1960-1999 where D19 data has the most valid flow data across the globe.
+
+Now working on plots.
+
+
 # June 28th, 2023
 
 - Ran mizuRoute and mosart for 20 years. see /glade/u/home/mizukami/proj/ctsm-mizuRoute/run_case
