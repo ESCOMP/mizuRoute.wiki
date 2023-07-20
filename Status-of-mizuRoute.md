@@ -1,13 +1,20 @@
 **If you edit, please edit the date as well**
 
 ## FY24 Plan
-Q1
+Q1 -- Lake coupling fields are passed
 
-Q2
+Q2 -- Enable managed reservoirs
+      when running coupled.
+      Work on coupling to ocean
 
-Q3
+Q3 -- More work on managed reservoirs
+      Continue work on coupling to ocean
+      Work on floodwater when river exceeds
+      it's banks.
 
-Q4
+Q4 -- Start working on heat transfer
+      to model stream temperatures. More work
+      on floodwater.
 
 
 
@@ -100,14 +107,17 @@ Q4
 ## For CESM3 release
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
+  We don't think is actually required.
 
 - River-ocean coupling. Need to assess how difficult it would be to implement this.
 
-- River-hillslope coupling. 
+- River-hillslope coupling. Maybe there is nothing to do?
 
 ## Wish lists (longer term)
 
 - Quick visualization for history file (it is in vector format).
+
+- Flooding? Check with Sean on this.
 
 - River network aggregation.  Create several river network data based on one fine resolution river data. 
 
