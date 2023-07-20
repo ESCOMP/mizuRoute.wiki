@@ -10,8 +10,8 @@ Q3 -- Continue work on managed reservoirs
       Continue work on coupling to ocean
       Start work on floodwater when river water height exceeds river banks
 
-Q4 -- Start working on heat transfer to model stream temperatures.    
-      More work on floodwater.
+Q4 -- Start working on heat transfer to model stream temperatures
+      More work on floodwater
 
 
 
