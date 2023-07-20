@@ -1,20 +1,17 @@
 **If you edit, please edit the date as well**
 
 ## FY24 Plan
-Q1 -- Lake coupling fields are passed
+Q1 -- Lake coupling fields (lake evaporation and precipitation) are passed to lake in mizuRoute.
 
-Q2 -- Enable managed reservoirs
-      when running coupled.
-      Work on coupling to ocean
+Q2 -- Enable managed reservoirs when running coupled.
+      Work on coupling to ocean.
 
-Q3 -- More work on managed reservoirs
-      Continue work on coupling to ocean
-      Work on floodwater when river exceeds
-      it's banks.
+Q3 -- Continue work on managed reservoirs.
+      Continue work on coupling to ocean.
+      Start work on floodwater when river water height exceeds river banks.
 
-Q4 -- Start working on heat transfer
-      to model stream temperatures. More work
-      on floodwater.
+Q4 -- Start working on heat transfer to model stream temperatures. 
+      More work on floodwater.
 
 
 
