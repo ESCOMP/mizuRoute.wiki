@@ -6,11 +6,9 @@ Q1 -- Lake coupling fields (lake evaporation and precipitation) are passed to la
 Q2 -- Enable managed reservoirs when running coupled
       Work on coupling to ocean
 
-Q3 -- Continue work on managed reservoirs.
-      
-      Continue work on coupling to ocean.
-      
-      Start work on floodwater when river water height exceeds river banks.
+Q3 -- Continue work on managed reservoirs
+      Continue work on coupling to ocean
+      Start work on floodwater when river water height exceeds river banks
 
 Q4 -- Start working on heat transfer to model stream temperatures. 
       
