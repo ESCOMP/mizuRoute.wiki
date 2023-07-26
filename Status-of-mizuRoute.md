@@ -15,7 +15,7 @@ Q4 -- Start working on heat transfer to model stream temperatures.
 
 
 
-##  As of 02-20-2022
+##  As of 07-26-2023
 
 ## what's working
 
@@ -35,6 +35,10 @@ Q4 -- Start working on heat transfer to model stream temperatures.
 
   note:  a few cases are failing.  see issue [#226](https://github.com/ESCOMP/mizuRoute/issues/226) and issue [#227](https://github.com/ESCOMP/mizuRoute/issues/227)
 
+  test list on cheyenne and izumi with a few expected fails
+
+  Coming into CESM tags starting with cesm2_3_alpha16b
+
 ## Limitations
 
 **Usability:**
@@ -46,6 +50,8 @@ Q4 -- Start working on heat transfer to model stream temperatures.
 - restart requires the same number of MPI tasks as previous run. Otherwise, reach initialization uses the reach states at wrong reach. This is because the domain decomposition depends on the number of MPI tasks.   see [#228](https://github.com/ESCOMP/mizuRoute/issues/228)
 
 - Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about how he is doing for hill-slope).  polygon simplification with topology preserved)
+
+- Serial restart issue
 
 **Technical issues:**
 
