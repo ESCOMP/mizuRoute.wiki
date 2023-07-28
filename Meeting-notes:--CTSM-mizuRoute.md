@@ -4,14 +4,14 @@ Notes from (roughly) weekly meeting
 
 # July 26th, 2023 (with Dave)
 
-- went through some diagnostic plots in jupyter notebook to evaluate several ROF cases (rHDMA, rHDMAlk, mosart)
+We went through some diagnostic plots in Jupiter notebook to evaluate several ROF cases (rHDMA, rHDMAlk, mosart)
 
-- next steps
+### next steps
 - run with irrigation on
 - evap, and precip coupling
 - setup meeting with ocean group to explain what mizuroute grid looks like, and evaluate what needs to be done for coupling with MOM, and how hard it is
 - improve direct-to-oulet speed (currently too slow)
-- Greenland Antarctica, maybe use direct-to-ocean
+- Greenland Antarctica, maybe use direct-to-ocean (so no need to do anything?)
 - Look at cost estimate (high res, low res network, and with different simulation time step)
 - Decide default option (rHDMAlk)
 - notebook github (or improve usability)
