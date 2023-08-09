@@ -2,6 +2,30 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# Aug 2nd, 2023 (with Sean and Mike L.)
+
+We talked about the two grids that mizuRoute has and the challenges that they both will likely give. We need to make sure the small square one has the correct area's on it, and when we use nearest neighbor regridding that it works correctly. Also the complex grid might not be able to be used in Brian Kauffman's smoothing tool. As Mike explained the smoothing tool does a nearest neighbor remapping to the ocean, and then there is a ocean to ocean smoothing that happens. We also wonder if this can happen online by having CMEPS do a nearest neighbor mapping and then apply the smoothing map.
+
+We thought that islands that mizuRoute has won't be a problem. But, we are concerned about Greenland and Antarctica because these are sensitive areas for the ocean model.
+
+So these are the action items I saw:
+
+- Erik: Get a SCRIP grid to Mike of the simple grid
+- Erik: Test using ESMF nearest neighbor on the complex grid to see if that will work.
+- Mike: Let us know if Brian Kauffman's tool is likely to work for this case.
+- Mike: See if Brian Kauffman's tool will work with the simple grid
+- Mike: Create an issue in CMEPS about doing the smoothing online
+- Erik: Get a PR to CMEPS with the grid alias and the smoothed river to ocean mapping file
+- Erik: Get a PR to CESM with a compset for this configuration with mizuRoute and MOM (we can still test without this by using a long compset name).
+- Naoki: Look into merging the MOSART grid into the mizuRoute HDMA-lake grid over Greenland and Antarctica (Sean will help with this)
+- Sean: Look into creating a mapping over Greenland and Antarctica based on a DEM that he has.
+- Naoki: Look into other options of handling Greenland and Antarctica.
+
+Some of these things may not work out, so we might have to meet with ESMF people or rethink the plan. So we'll meet again when we get to the next step or get stuck.
+
+
+
+
 # July 26th, 2023 (with Dave)
 
 We went through some diagnostic plots in Jupiter notebook to evaluate several ROF cases (rHDMA, rHDMAlk, mosart)
