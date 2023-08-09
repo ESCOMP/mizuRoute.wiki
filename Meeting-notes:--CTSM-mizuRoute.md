@@ -2,7 +2,13 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
-# Aug 2nd, 2023 (with Sean and Mike L.)
+# Aug 9th, 2023
+
+Check how irrigation is on in CTSM.
+
+
+
+# Aug 2nd, 2023 (with Sean and Mike Levy)
 
 We talked about the two grids that mizuRoute has and the challenges that they both will likely give. We need to make sure the small square one has the correct area's on it, and when we use nearest neighbor regridding that it works correctly. Also the complex grid might not be able to be used in Brian Kauffman's smoothing tool. As Mike explained the smoothing tool does a nearest neighbor remapping to the ocean, and then there is a ocean to ocean smoothing that happens. We also wonder if this can happen online by having CMEPS do a nearest neighbor mapping and then apply the smoothing map.
 
