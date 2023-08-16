@@ -2,6 +2,10 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+
+add mpi_barrier after close the file to see if this helps memory.
+
+
 # Aug 9th, 2023
 
 Check how irrigation is on in CTSM.
