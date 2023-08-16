@@ -2,8 +2,16 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# Aug 16th, 2023
 
-add mpi_barrier after close the file to see if this helps memory.
+A few issues identified: 
+
+runoff mapping issue (overall it does correctly but if you zoom in some of areas, some unexpected mapping (hrus completely covered by CLM grid box are not identical). this is seen more in HDMAlk bur seen in HDMA.  This is not severe as the wrong mapping seen in Jan 2022. reopen issue #xxx
+
+creating/writing history file and restart files cause memory increase even after clean decomposition and close file. Will create a pio toy model to demonstrate (use the latest PIO and version used in mizuRoute)
+
+connected lake to the other river routing methods, but will give warning in a case script so this is still experimental.
+
 
 
 # Aug 9th, 2023
