@@ -6,9 +6,9 @@ Notes from (roughly) weekly meeting
 
 A few issues identified: 
 
-runoff mapping issue (overall it does correctly but if you zoom in some of areas, some unexpected mapping (hrus completely covered by CLM grid box are not identical). this is seen more in HDMAlk bur seen in HDMA.  This is not severe as the wrong mapping seen in Jan 2022. reopen issue #xxx
+Runoff mapping issue again! Overall mediator maps runoff correctly but if you zoom in some of areas, some unexpected remapped-runoff spatial pattern (especially for hrus completely covered by CLM box). This is seen more in HDMAlk but also seen in HDMA to less degree.  This is not severe as the wrong mapping seen in Jan 2022. reopen issue #xxx. Maybe turn off coupler history file to output import/export variables between lnd and rof.
 
-creating/writing history file and restart files cause memory increase even after clean decomposition and close file. Will create a pio toy model to demonstrate (use the latest PIO and version used in mizuRoute)
+Potential memory leak. Every time history files and restart files are created, the memory increase, even after cleaning pio decomposition and close file. Will create a pio toy model to demonstrate (use the latest PIO and version used in mizuRoute)
 
 connected lake to the other river routing methods, but will give warning in a case script so this is still experimental.
 
