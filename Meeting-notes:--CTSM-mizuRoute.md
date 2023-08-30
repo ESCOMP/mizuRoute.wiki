@@ -10,7 +10,7 @@ Sean is looking into Greenland and Antarctica river network based on DEM, but ju
 
 For the runoff regridding issue, try without normalizing remapped runoff by land fraction to see if imported runoff spatial pattern is good.
 
-Computing ROF catchment area in radian^2 (divide area in m^2 by earth radius - 6,378.1370 *10^3)
+Computing ROF catchment area in radian^2 (divide area in m^2 by earth radius - 6.37122e6 m)
 
 
 # Aug 16th, 2023
