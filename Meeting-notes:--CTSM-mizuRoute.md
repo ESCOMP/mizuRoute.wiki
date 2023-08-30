@@ -2,6 +2,17 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# Aug 30th, 2023
+
+Talked about TSS website pointing to mizuRoute (need one sentence that link to mizuRoute website, which may need to be created)
+
+Sean is looking into Greenland and Antarctica river network based on DEM, but just can test ocean-river coupling without these landmasses.
+
+For the runoff regridding issue, try without normalizing remapped runoff by land fraction to see if imported runoff spatial pattern is good.
+
+Computing ROF catchment area in radian^2 (divide area in m^2 by earth radius - 6,378.1370 *10^3)
+
+
 # Aug 16th, 2023
 
 A few issues identified: 
