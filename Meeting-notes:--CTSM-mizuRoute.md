@@ -14,10 +14,11 @@ I put the new slide on issue, and I will make runoff difference maps
 
 Erik needs more time to look into this
 
-Bigger question
-is lfrac for runoff normalization needed??
+## Bigger question
+* is lfrac for runoff normalization needed??
+* Creating new network with simplified catchment so we can do ESMF mapping.
 
-Creating new network with simplified catchment so we can do ESMF mapping.
+Change cpl code to incorporate different simulation time step.  now simulation step is set to coupling time step. 
 
 
 # Sep 6th, 2023
