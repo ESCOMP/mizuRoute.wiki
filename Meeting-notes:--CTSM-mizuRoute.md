@@ -2,6 +2,12 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# Sep 13th, 2023
+
+Naoki:  Make two runs with hcru_hcru_mt13 grid and I2000Clm50SpMizGs compset. One is use online mapping, and another one is to use mapping file input (need to convert stand-alone mapping netCDF to SCRIP format).
+
+Erik: is modifying CMEP and outputting land fraction (med_frac_rof_lfrac). Naoki needs to visualize the results.
+
 # Sep 6th, 2023
 
 Naoki:  Make two runs with hcru_hcru_mt13 grid and I2000Clm50SpMizGs compset. One is use online mapping, and another one is to use mapping file input (need to convert stand-alone mapping netCDF to SCRIP format).
