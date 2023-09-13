@@ -14,7 +14,8 @@ I put the new slide on issue, and I will make runoff difference maps
 
 Erik needs more time to look into this
 
-## Bigger question
+**Bigger question**
+
 * is lfrac for runoff normalization needed??
 * Creating new network with simplified catchment so we can do ESMF mapping.
 
