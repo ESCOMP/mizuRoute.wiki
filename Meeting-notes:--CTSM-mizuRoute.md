@@ -2,6 +2,25 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# Sep 19th, 2023 with Bill
+
+Talked about the remapping issue. Erik/Naoki tested with modified CMEPS code (maptype = mapconsd -> maptype = mapconsf in med_fraction_mod.F90, only for ROF), and it appears that lfrac as well as runoff is mapped to ROF hru correctly. 
+
+Naoki will re-run with this modified code and update all the CTSM-mizuRoute runs, and these are a set of the cases
+
+| case name                             | lake | irrigation                                         |
+| --------------------------------------| ---- | ---------------------------------------------------|
+| f09_f09_mg17_mosart                   | no   | no                                                 |
+| f09_f09_rMERIT_mg17                   | no   | no                                                 | 
+| f09_f09_rHDMA_mg17                    | no   | no                                                 | 
+| f09_f09_rHDMAlk_mg17                  | yes  | no                                                 | 
+| f09_f09_rHDMAlk_mg17_irrig            | yes  | yes, limit by river volume                         | 
+| f09_f09_rHDMAlk_mg17_irrig_groundwater| yes  | yes, limit by river volume, taken from groundwater |
+| f09_f09_rHDMAlk_mg17_irrig_unlimited| yes | yes, unlimited source | 
+            
+Enable mizuRoute to run at a specified time step independent of coupling frequency (PR #429). so far mizuRoute runs at the same as coupling frequency.  
+
+
 # Sep 13th, 2023
 
 From last week
