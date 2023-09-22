@@ -2,7 +2,15 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
-# Sep 19th, 2023 with Bill
+# Sep 29th, 2023 with Dave. L
+
+xxx
+
+# Sep 27th, 2023
+
+xxxx
+
+# Sep 19th, 2023 with Bill. S
 
 Talked about the remapping issue. Erik/Naoki tested with modified CMEPS code (maptype = mapconsd -> maptype = mapconsf in med_fraction_mod.F90, only for ROF), and it appears that lfrac as well as runoff is mapped to ROF hru correctly. 
 
