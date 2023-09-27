@@ -4,7 +4,10 @@ Notes from (roughly) weekly meeting
 
 # Sep 29th, 2023 with Dave. L
 
-xxx
+- Talk about mapping problem, reasons for it, things to change, help from Bill/Mariana
+- Ocean coupling, had meeting have list of things to work on, Sean is getting us one thing
+- Lake coupling, Erik hasn't gotten to it
+- Updating to latest to bring into CTSM
 
 # Sep 27th, 2023
 
