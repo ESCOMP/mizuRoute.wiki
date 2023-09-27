@@ -8,6 +8,7 @@ Notes from (roughly) weekly meeting
 - Ocean coupling, had meeting have list of things to work on, Sean is getting us one thing
 - Lake coupling, Erik hasn't gotten to it
 - Updating to latest to bring into CTSM
+- For Erik's time, plan to fix current problem, and then delay work until Decemberish time-frame...
 
 # Sep 27th, 2023
 
