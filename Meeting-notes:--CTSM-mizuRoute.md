@@ -5,11 +5,11 @@ Notes from (roughly) weekly meeting
 # Sep 29th, 2023 with Dave. L
 
 - Talk about new mapping problem we ran into.
--- help from Bill/Mariana was critical, would still be working on it otherwise
--- reasons for it: lack of error checking (including error checking that was in MCT driver),
+- help from Bill/Mariana was critical, would still be working on it otherwise
+- reasons for it: lack of error checking (including error checking that was in MCT driver),
 lfrac field in ROF was wrong (inland varied outside of ==1, up to 1.9 where 1.+small is max
 expected)
--- things to change. This points to problems in our SE for CESM and even more issues with making
+- things to change. This points to problems in our SE for CESM and even more issues with making
 CESM an even bigger effort. unit-testing, failure-testing, and breaking up code to make it understandable
 are going to be more important. We came from an environment where we expected people to be familiar with
 the entire body of code that they worked on (Naoki for example can do anything with mizuRoute and quickly
