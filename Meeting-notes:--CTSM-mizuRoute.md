@@ -16,6 +16,7 @@ Notes from (roughly) weekly meeting
 > > find problems inside of mizuRoute, but when coupled to the complex CESM system with code he's not familiar
 > > with (and which I'm more familiar, but not expert in) we struggle.
 > > - https://docs.google.com/presentation/d/1PCrTxui7ENsnHoYdBN7DiiY1gZziL1PchMAssGER8Fw
+- Naoki re-run ctsm-mizuroute with HDMA network and HDMA-lake, w/ irrigation (unlimited and limited by rive volume) and w/o irrigation. Look at the results with Sean (feedback looks reasonable) 
 - Ocean coupling, had meeting have list of things to work on (See Aug 2nd list below), Sean is getting us one thing
 - Lake coupling, Erik hasn't gotten to it, the mapping problem needed to be solved first
 - Things to do: bring changes into CMEPS, update tag in CESM, update to latest for CTSM
