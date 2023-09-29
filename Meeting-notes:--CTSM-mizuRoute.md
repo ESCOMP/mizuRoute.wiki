@@ -4,11 +4,23 @@ Notes from (roughly) weekly meeting
 
 # Sep 29th, 2023 with Dave. L
 
-- Talk about mapping problem, reasons for it, things to change, help from Bill/Mariana
-- Ocean coupling, had meeting have list of things to work on, Sean is getting us one thing
-- Lake coupling, Erik hasn't gotten to it
-- Updating to latest to bring into CTSM
-- For Erik's time, plan to fix current problem, and then delay work until Decemberish time-frame...
+- Talk about new mapping problem we ran into.
+-- help from Bill/Mariana was critical, would still be working on it otherwise
+-- reasons for it: lack of error checking (including error checking that was in MCT driver),
+lfrac field in ROF was wrong (inland varied outside of ==1, up to 1.9 where 1.+small is max
+expected)
+-- things to change. This points to problems in our SE for CESM and even more issues with making
+CESM an even bigger effort. unit-testing, failure-testing, and breaking up code to make it understandable
+are going to be more important. We came from an environment where we expected people to be familiar with
+the entire body of code that they worked on (Naoki for example can do anything with mizuRoute and quickly
+find problems inside of mizuRoute, but when coupled to the complex CESM system with code he's not familiar
+with (and which I'm more familiar, but not expert in) we struggle.
+- Ocean coupling, had meeting have list of things to work on (See Aug 2nd list below), Sean is getting us one thing
+- Lake coupling, Erik hasn't gotten to it, the mapping problem needed to be solved first
+- Things to do: bring changes into CMEPS, update tag in CESM, update to latest for CTSM
+to bring it in there
+- For Erik's time, plan to fix current problem, and then delay work until Decemberish time-frame. Need
+to work on SLIM in October (and finish it), Dust in November, mizuRoute next month...
 
 # Sep 27th, 2023
 
