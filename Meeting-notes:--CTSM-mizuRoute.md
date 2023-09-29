@@ -12,7 +12,7 @@ Notes from (roughly) weekly meeting
 
 # Sep 27th, 2023
 
-xxxx
+Erik was able to produce correct mapped lfrac and remapped runoff in coupler history file with hist test case (including modified med_fraction_mod.F90). 
 
 # Sep 19th, 2023 with Bill. S
 
