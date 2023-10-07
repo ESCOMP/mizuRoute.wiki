@@ -2,6 +2,16 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
+# Oct 11th, 2023
+
+website using github page (any expert?) 
+
+Update on Externals.cfg (and cime) for pio version.
+
+Every time PIO writes restart files, memory seems to increase
+
+ 
+
 # Sep 29th, 2023 with Dave. L
 
 - Talk about new mapping problem we ran into.
