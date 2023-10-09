@@ -2,7 +2,7 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting
 
-# Oct 11th, 2023
+# Oct 12th, 2023
 
 Update on Externals.cfg (and cime) for pio version.
 
