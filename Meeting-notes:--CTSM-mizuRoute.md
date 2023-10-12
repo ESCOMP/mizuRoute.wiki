@@ -10,7 +10,7 @@ updated to cime6.0.156 and pio2_6_2 in mizuRoute/Externals.cfg (no need to updat
 
 1. How to deal with pioSystem (if using cesm-coupling, it is pointer, but if using standalone, it is variable)
 
-
+try making pioSystem as pointer and pioSystem input argument used in subroutine (mostly pio_utils) needs to be pointer too. 
 
 1. Every time PIO writes restart files, memory seems to increase
 
