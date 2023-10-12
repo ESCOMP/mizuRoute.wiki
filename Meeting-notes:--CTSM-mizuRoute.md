@@ -12,16 +12,19 @@ Notes from (roughly) weekly meeting
 
   Try making pioSystem as pointer and pioSystem input argument used in subroutine (mostly pio_utils) needs to be pointer too. 
 
-* Every time PIO writes restart files, memory seems to increase
+* Every time PIO writes restart files, memory seems to increase.
 
   run ctsm-mizuroute with various restart and history write option so med.log file writes memory usage. and then maybe talk to Jim
 
 * Derecho setup
 
   See for some information for ctsm: https://github.com/ESCOMP/CTSM/issues/1995
-  mizuRoute can be compiled with intel and cray-mpich. used thes modules
+  mizuRoute can be compiled with intel and cray-mpich. used thes modules.
+
+  ```
   1) ncarenv/23.06 (S)   3) intel/2023.0.0        5) cray-mpich/8.1.25   11) proj/8.2.1  15) netcdf/4.9.2  17) cmake/3.26.3
   2) craype/2.7.20       4) ncarcompilers/1.0.0   8) udunits/2.2.28  10) fftw/3.3.10  14) hdf5/1.12.2   16) parallel-netcdf/1.12.3
+  ```
 
   For debug mode (MODE=debug), need to turned off MODEARGS := #--enable-debug in lib/Makefile. cmake does not like --enable-debug. This will compile pio without debug mode, while mizuRoute is compiled with debug mode
 
