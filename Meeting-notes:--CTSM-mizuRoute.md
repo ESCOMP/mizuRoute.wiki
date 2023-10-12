@@ -6,7 +6,7 @@ Notes from (roughly) weekly meeting
 
 * Update on Externals.cfg (and cime) for pio version.
 
-Updated to cime6.0.156 and pio2_6_2 in mizuRoute/Externals.cfg (no need to update mizuRoute/cime/Externals.cfg)
+  Updated to cime6.0.156 and pio2_6_2 in mizuRoute/Externals.cfg (no need to update mizuRoute/cime/Externals.cfg)
 
 * How to deal with pioSystem (if using cesm-coupling, it is pointer, but if using standalone, it is variable)
 Try making pioSystem as pointer and pioSystem input argument used in subroutine (mostly pio_utils) needs to be pointer too. 
