@@ -5,6 +5,7 @@ Notes from (roughly) weekly meeting
 # Oct 12th, 2023
 
 1. Update on Externals.cfg (and cime) for pio version.
+
 Updated to cime6.0.156 and pio2_6_2 in mizuRoute/Externals.cfg (no need to update mizuRoute/cime/Externals.cfg)
 
 1. How to deal with pioSystem (if using cesm-coupling, it is pointer, but if using standalone, it is variable)
