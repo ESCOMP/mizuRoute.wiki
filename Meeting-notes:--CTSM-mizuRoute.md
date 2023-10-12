@@ -4,15 +4,15 @@ Notes from (roughly) weekly meeting
 
 # Oct 12th, 2023
 
-* Update on Externals.cfg (and cime) for pio version.
+1. Update on Externals.cfg (and cime) for pio version.
 
-* How to deal with pioSystem (if using cesm-coupling, it is pointer, but if using standalone, it is variable)
+1. How to deal with pioSystem (if using cesm-coupling, it is pointer, but if using standalone, it is variable)
 
-* Every time PIO writes restart files, memory seems to increase
+1. Every time PIO writes restart files, memory seems to increase
 
-* Derecho setup
+1. Derecho setup
 
-* website using github page (any expert?) 
+1. website using github page (any expert?) 
 
 
 # Sep 29th, 2023 with Dave. L
