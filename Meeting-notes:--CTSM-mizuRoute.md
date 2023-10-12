@@ -16,6 +16,12 @@ Try making pioSystem as pointer and pioSystem input argument used in subroutine 
 1. Derecho setup
 
 see for some information for ctsm: https://github.com/ESCOMP/CTSM/issues/1995
+mizuRoute can be compiled with intel and cray-mpich. used this module 
+Currently Loaded Modules:
+  1) ncarenv/23.06 (S)   3) intel/2023.0.0        5) cray-mpich/8.1.25   7) nccmp/1.9.0.1    9) nco/5.1.4    11) proj/8.2.1  13) ncview/2.1.8  15) netcdf/4.9.2            17) cmake/3.26.3
+  2) craype/2.7.20       4) ncarcompilers/1.0.0   6) conda/latest        8) udunits/2.2.28  10) fftw/3.3.10  12) cdo/2.1.1   14) hdf5/1.12.2   16) parallel-netcdf/1.12.3
+
+For debug mode (MODE=debug), need to turned off MODEARGS := #--enable-debug in lib/Makefile. cmake does not like --enable-debug. This will compile pio without debug mode, while mizuRoute is compiled with debug mode
 
 1. website using github page (any expert?) 
 
