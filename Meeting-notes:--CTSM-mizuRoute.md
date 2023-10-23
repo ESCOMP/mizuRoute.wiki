@@ -4,6 +4,7 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+
 # Nov 8th, 2023
 
 
