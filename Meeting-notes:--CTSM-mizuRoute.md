@@ -10,6 +10,13 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # Oct 25th, 2023
 
+Will make another tag on mizuRoute.  Erik will perform a suite of test without current PR [#431](https://github.com/ESCOMP/mizuRoute/pull/431)
+I will also run a few tests.
+
+Then, merge PR [#431](https://github.com/ESCOMP/mizuRoute/pull/431). We left note on pioSystem definition in issue #438
+
+
+
 
 # Oct 12th, 2023
 
