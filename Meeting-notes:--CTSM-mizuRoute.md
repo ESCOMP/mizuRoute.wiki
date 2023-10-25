@@ -11,7 +11,9 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 # Oct 25th, 2023
 
 Will make another tag on mizuRoute.  Erik will perform a suite of test without current PR [#431](https://github.com/ESCOMP/mizuRoute/pull/431)
-I will also run a few tests.
+I will also run a few tests.  
+
+Current cesm-coupling branch (as of Oct 25th 2023) should be identical to [cesm-coupling.n02_v2.1.1](https://github.com/ESCOMP/mizuRoute/releases/tag/cesm-coupling.n02_v2.1.1) if irrigation in CTSM is off
 
 Then, merge PR [#431](https://github.com/ESCOMP/mizuRoute/pull/431). We left note on pioSystem definition in issue #438
 
