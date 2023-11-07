@@ -7,6 +7,14 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # Nov 8th, 2023
 
+- ctsm-mizuRoute (nag compiled) on izumi with the updated PR431 (remove pointers for io_desc_t data). 
+
+- Naoki will need to be able to setup ctsm and run on izumi
+
+- mizuRoute build instruction for novice. 
+
+- Docker?
+
 
 # Oct 25th, 2023
 
