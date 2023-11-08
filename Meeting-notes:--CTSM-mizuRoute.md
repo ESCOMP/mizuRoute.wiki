@@ -13,7 +13,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 - is CTSM running on Derecho?  mizuRoute compilation on Derecho too.
 
-  For CTSM, see CTSM issue #1995. For mizuRoute, it need to wait till CTSM is figured out.  issue #417
+  For CTSM, see CTSM issue #1995. For mizuRoute, see issue #417.
 
 - Naoki will need to be able to setup ctsm and run on izumi
 
@@ -22,6 +22,9 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 
 - Docker (standalone)?
+
+  
+cesm-coupling branch default?? think about it.
 
 
 # Oct 25th, 2023
