@@ -23,7 +23,8 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 - Docker (standalone)?
 
-  look at CTSM docker for NEON site configuration in youtube.
+  look at CTSM docker for NEON site configuration in youtube. Brian Dobbins did for this.
+  https://www.youtube.com/watch?v=xl73eC0VnMU&t=120s
 
 - Naoki will need to be able to setup ctsm and run on izumi
 
