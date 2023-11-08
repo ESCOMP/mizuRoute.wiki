@@ -15,6 +15,8 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
   For CTSM, see CTSM issue #1995. For mizuRoute, see issue #417.
 
+  For stand-alone mizuRoute, need to update manage_externals. instruction : https://github.com/ESMCI/manage_externals/wiki#including-manage_externals-in-other-repositories
+
 - Naoki will need to be able to setup ctsm and run on izumi
 
 
