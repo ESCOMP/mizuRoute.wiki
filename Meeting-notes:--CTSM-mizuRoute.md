@@ -8,10 +8,12 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 # Nov 8th, 2023
 
 - ctsm-mizuRoute (nag compiled) on izumi with the updated PR431 (remove pointers for io_desc_t data). 
-Erik tested it and test passed, so merge it and tag it.
+
+  Erik tested it and test passed, so merge it and tag it. Erik is running test on Cheyenne.
 
 - is CTSM running on Derecho?  mizuRoute compilation on Derecho too.
 
+  For CTSM, see CTSM issue #1995. For mizuRoute, it need to wait till CTSM is figured out.  issue #417
 
 - Naoki will need to be able to setup ctsm and run on izumi
 
