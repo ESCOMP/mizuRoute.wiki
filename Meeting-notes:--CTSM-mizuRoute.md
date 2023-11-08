@@ -15,15 +15,16 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
   For CTSM, see CTSM issue #1995. For mizuRoute, see issue #417.
 
-  For stand-alone mizuRoute, need to update manage_externals. instruction : https://github.com/ESMCI/manage_externals/wiki#including-manage_externals-in-other-repositories.  use manic-1.2.23 (for manic-v1.0.0)
-
-- Naoki will need to be able to setup ctsm and run on izumi
+  For stand-alone mizuRoute, need to update manage_externals. instruction : https://github.com/ESMCI/manage_externals/wiki#including-manage_externals-in-other-repositories.  use manic-1.2.23 (instead of manic-v1.0.0 in the instruction)
 
 
 - mizuRoute build instruction for novice (standalone). 
 
 
 - Docker (standalone)?
+
+
+- Naoki will need to be able to setup ctsm and run on izumi
 
   
 cesm-coupling branch default?? think about it.
