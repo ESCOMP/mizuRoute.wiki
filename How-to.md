@@ -1,4 +1,4 @@
-# Version
+# tag version
 
 Name convention: try following CTSM: https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions
 
@@ -25,7 +25,7 @@ Example: `cesm-coupling.n01_v2.0.1`
 Normally branch tags do not update the ChangeLog until and unless it comes to CTSM main-dev.
 
 
-# git commands to tag the commit with version name (tag_name)
+# git commands to tag the commit with version name (tag_name) and annotation (-a option)
 ```bash
 git checkout <branch_name>
 git tag -a <tag_name>
@@ -40,6 +40,8 @@ git push ESCOMP v1.2.2
 ```
 
 The "-a" means an annotated tag that has you add the description of what you are doing. This is recommended for tags. Without -a flag, tag will be "unannotated" or "lightweight" tags. Annotated tags are better because they also do a commit for them. So you see a hash for the specific commit in the commit log for the tag, and not just a pointer to the commit the tag points to. Doing a "git describe" also shows the annotated tag that it's closest to by default. You can add arguments to see it for lightweight tags, but you have to add it.
+
+Use [this](https://docs.google.com/document/d/17Mmad31zFXYg7pZ-i2DrNKAuVVGF82A_n4pwSvtiQh8/edit?usp=sharing) to keep track of what has been done from the previous tag
 
 Then you push it to the upstream remote repository(so here there is a remote setup for ESCOMP to goto ESCOMP/mizuroute.git.
 
