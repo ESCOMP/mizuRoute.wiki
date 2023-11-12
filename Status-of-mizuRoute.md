@@ -124,8 +124,8 @@ Q4 -- Start working on heat transfer to model stream temperatures.
 
 - River network aggregation.  Create several river network data based on one fine resolution river data. 
 
-- Tracer capability.
+- Tracer capability. isotope, sediment, enthalpy, carbon/nitrogen. coupled with euler routing methods
 
-- stream temperature.
+- stream and lake temperature.
 
 - online regrid.
