@@ -1,4 +1,9 @@
-# tag version
+# Technical instructions
+* git. there are many git instruction online e.g., https://www.atlassian.com/git/glossary#commands
+
+
+## how to tag
+### version name convention
 
 Name convention: try following CTSM: https://github.com/ESCOMP/CTSM/wiki/Tag-naming-conventions
 
@@ -25,7 +30,7 @@ Example: `cesm-coupling.n01_v2.0.1`
 Normally branch tags do not update the ChangeLog until and unless it comes to CTSM main-dev.
 
 
-# git commands to tag the commit with version name (tag_name) and annotation (-a option)
+### git commands to tag the commit with version name (tag_name) and annotation (-a option)
 ```bash
 git checkout <branch_name>
 git tag -a <tag_name>
