@@ -4,6 +4,11 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Dec 6th, 2023
+
+can docker image work within some model workflow?
+How do you do docker on Derecho?
+
 # Nov 22th, 2023
 
 - new tag: [cesm-coupling.n02_v2.1.2](https://github.com/ESCOMP/mizuRoute/releases/tag/cesm-coupling.n02_v2.1.2)
