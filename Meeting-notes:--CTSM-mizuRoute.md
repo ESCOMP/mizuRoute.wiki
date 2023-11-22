@@ -9,7 +9,8 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 - new tag: [cesm-coupling.n02_v2.1.2](https://github.com/ESCOMP/mizuRoute/releases/tag/cesm-coupling.n02_v2.1.2)
 
 
-Talk about Docker for Brian on Dec 6th (I gave him a testCast case).
+- Talk about Docker for Brian on Dec 6th (I gave him a testCast case).
+
 can docker image work within some model workflow? 
 
 # Nov 8th, 2023
