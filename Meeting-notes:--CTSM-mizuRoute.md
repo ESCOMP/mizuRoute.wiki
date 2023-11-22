@@ -17,7 +17,6 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 - Talk about Docker for Brian on Dec 6th (I gave him a testCast case).
 
-can docker image work within some model workflow? 
 
 # Nov 8th, 2023
 
