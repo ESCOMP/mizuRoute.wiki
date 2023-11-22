@@ -6,8 +6,9 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # Dec 6th, 2023
 
-- can docker image work within some model workflow?
+- How do you use CESM-Lab to run an I compset with mizuRoute?
 - How do you do docker on Derecho?
+- can docker image work within some model workflow (standalone mizuRoute, maybe coupled with other models)?
 
 # Nov 22th, 2023
 
