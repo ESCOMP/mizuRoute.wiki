@@ -6,11 +6,13 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # Jan 3rd, 2024
 
-- replacing manage_external with git submodule soon. both cesm-coupling and standalone.  look at #450. no action needed 
+- Replacing manage_external with git submodule soon. both cesm-coupling and standalone. Look at #450. no action needed 
 
-- mosart refactor happening (Mariana is doing) and may want to look at new code structure.  
+- MOSART refactor happening (Mariana is doing) and may want to look at new code structure. Look at.  No immediate action needed
 
-- Erik is working on CTSM branch add_mizuRoute (Erik folk) so that it works on derecho after tagged.  Have to be aware of all (CTSM CMEP CDEP) updates so need to check the simulations (make sure no mapping error, etc.)
+- Erik is working on CTSM branch add_mizuRoute (Erik folk) so that it works on derecho after tagged.  Have to be aware of all (CTSM CMEP CDEP) updates so need to check the simulations (make sure no mapping error, etc.).  Waite for Erik to work this out. 
+
+- Need to check with Brian Dobbins about Docker.
 
 - two PRs
 
