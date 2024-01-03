@@ -4,6 +4,20 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Jan 3rd, 2024
+
+- replacing manage_external with git submodule soon. both cesm-coupling and standalone.  look at #450. no action needed 
+
+- mosart refactor happening (Mariana is doing) and may want to look at new code structure.  
+
+- Erik is working on CTSM branch add_mizuRoute (Erik folk) so that it works on derecho after tagged.  Have to be aware of all (CTSM CMEP CDEP) updates so need to check the simulations (make sure no mapping error, etc.)
+
+- two PRs
+
+- mesh area. does it need to be in mesh or converted from sq-meter to sq-radian inside the code
+
+
+
 # Dec 6th, 2023
 
 - How do you use CESM-Lab to run an I compset with mizuRoute?
