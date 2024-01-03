@@ -16,7 +16,9 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 - two PRs  #448(Erik add comments and then merge after the fix) #449(in progress)
 
-- mesh area. does it need to be in mesh or converted from sq-meter to sq-radian inside the code
+- Mesh area. does it need to be in mesh or converted from sq-meter to sq-radian inside the code.  Put area in sq-radian in mesh and used this instead of area (sq-meter) from river network data.  Need to look into how the area in mesh is read in (now it is not read)
+
+- I will keep mizuRoute input data (network and mesh) in my personal directory. and put them in cseg directory after tested to avoid many (incorrect) data there
 
 
 
