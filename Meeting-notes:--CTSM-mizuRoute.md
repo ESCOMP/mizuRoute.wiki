@@ -14,7 +14,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 - Need to check with Brian Dobbins about Docker.
 
-- two PRs
+- two PRs  #448(Erik add comments and then merge after the fix) #449(in progress)
 
 - mesh area. does it need to be in mesh or converted from sq-meter to sq-radian inside the code
 
