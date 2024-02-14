@@ -14,11 +14,15 @@ Path to update mizuRoute in CTSM and CESM
 1. Add the new mesh files into the ccs_config branch. 
 1. make a PR for ccs_config
 1. make a PR for cmeps
-1. Make a PR in cime to fix testing.  -> Those PR's come into CESM
+1. Make a PR in cime to fix testing.
+1. Those PR's come into CESM
 1. I'll test a candidate version of mizuRoute on izumi and Derecho
 1. make a mizuroute tag (Naoki needs to do)
 1. the mizuroute tag goes into CESM tags
 1. bring the mizuRoute branch into CTSM
+
+During this process Naoki will be making other mizuRoute tags, and they will be brought into CESM when they are done
+as well as CTSM after we get to the last step.
 
 
 
