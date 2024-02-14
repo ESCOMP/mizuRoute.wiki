@@ -24,6 +24,38 @@ Path to update mizuRoute in CTSM and CESM
 During this process Naoki will be making other mizuRoute tags, and they will be brought into CESM when they are done
 as well as CTSM after we get to the last step.
 
+PIO writing bug 
+
+change PIO bufffer
+
+Results in group build_macros
+	PIO_CONFIG_OPTS: 
+	PIO_VERSION: 2
+
+Results in group case_last
+	PIO_SPEC_FILE: /glade/work/erik/ctsm_worktrees/zendersource/ccs_config/machines/config_pio.xml
+
+Results in group run_pio
+	PIO_ASYNCIO_NTASKS: 0
+	PIO_ASYNCIO_ROOTPE: 1
+	PIO_ASYNCIO_STRIDE: 0
+	PIO_ASYNC_INTERFACE: ['CPL:FALSE', 'ATM:FALSE', 'LND:FALSE', 'ICE:FALSE', 'OCN:FALSE', 'ROF:FALSE', 'GLC:FALSE', 'WAV:FALSE', 'ESP:FALSE']
+	PIO_BLOCKSIZE: -1
+	PIO_BUFFER_SIZE_LIMIT: -1
+	PIO_DEBUG_LEVEL: 0
+	PIO_NETC
+PIO_BLOCKSIZE: -1
+	PIO_BUFFER_SIZE_LIMIT: -1
+Erik Kluzek he-him-his
+2:40 PM
+<entry id="PIO_BLOCKSIZE" value="-1">
+      <type>integer</type>
+      <desc>pio blocksize for box decompositions</desc>
+    </entry>
+    <entry id="PIO_BUFFER_SIZE_LIMIT" value="-1">
+      <type>integer</type>
+      <desc>pio buffer size limit for pnetcdf output</desc>
+    </entry>
 
 
 
