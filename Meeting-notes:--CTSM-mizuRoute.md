@@ -24,7 +24,9 @@ Path to update mizuRoute in CTSM and CESM
 During this process Naoki will be making other mizuRoute tags, and they will be brought into CESM when they are done
 as well as CTSM after we get to the last step.
 
-PIO writing bug 
+**PIO writing bug **
+
+Try PIO with regular netcdf (set pio_type to netcdf, currently hard-coded to pnetcdf in globaldata.f90)
 
 when pio initialization, set some of these parameters
 
