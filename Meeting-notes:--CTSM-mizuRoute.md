@@ -7,7 +7,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # Feb 14th, 2024
 
-Path to update mizuRoute in CTSM
+Path to update mizuRoute in CTSM and CESM
 
 1. Update ctsm add_mizuroute branch on izumi make sure works with the 5x5_amazon
 1. Then you'll be able to use that when mesh files are replaced by hand for a case (on izumi and derecho)
@@ -16,7 +16,7 @@ Path to update mizuRoute in CTSM
 1. make a PR for cmeps
 1. Make a PR in cime to fix testing.  -> Those PR's come into CESM
 1. I'll test a candidate version of mizuRoute on izumi and Derecho
-1. make a mizuroute tag
+1. make a mizuroute tag (Naoki needs to do)
 1. the mizuroute tag goes into CESM tags
 1. bring the mizuRoute branch into CTSM
 
