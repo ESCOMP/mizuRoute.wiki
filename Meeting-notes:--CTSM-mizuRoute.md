@@ -26,11 +26,9 @@ as well as CTSM after we get to the last step.
 
 PIO writing bug 
 
-change PIO bufffer
+when pio initialization, set some of these parameters
 
-Results in group build_macros
-	PIO_CONFIG_OPTS: 
-	PIO_VERSION: 2
+change PIO bufffer
 
 Results in group case_last
 	PIO_SPEC_FILE: /glade/work/erik/ctsm_worktrees/zendersource/ccs_config/machines/config_pio.xml
@@ -46,8 +44,7 @@ Results in group run_pio
 	PIO_NETC
 PIO_BLOCKSIZE: -1
 	PIO_BUFFER_SIZE_LIMIT: -1
-Erik Kluzek he-him-his
-2:40 PM
+
 <entry id="PIO_BLOCKSIZE" value="-1">
       <type>integer</type>
       <desc>pio blocksize for box decompositions</desc>
