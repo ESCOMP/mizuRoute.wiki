@@ -4,6 +4,12 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Mar 13th, 2024
+
+1. talked to Shervan about building model using existing libraries. Makefile change needed.
+2. manage_external will be replaced with git submodule and be prepare for this.  maybe no need for cime anymore, need only pio
+3. work on finishing flooding, and managed reservoir turn on/off for lake.
+
 
 # Feb 14th, 2024
 
