@@ -4,6 +4,24 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Mar 27th, 2024
+
+simulation start and end time stamps are end or start of time step? this is where they are defined 
+in nuopc/rof_comp_nuopc.F90 
+ 456     ! Always have simulation start at current time
+ 457     call shr_timeStr( currTime, simStart )
+ 458 
+ 459     call ESMF_TimeGet( stopTime, yy=yy, mm=mm, dd=dd, s=stop_tod, rc=rc )
+ 460     if (ChkErr(rc,__LINE__,u_FILE_u)) return
+ 461     ! adjust stopTime for mizuRoute clock
+ 462     stopTime = stopTime - timeStep
+ 463     call shr_cal_ymd2date(yy,mm,dd,stop_ymd)
+ 464     call shr_timeStr( stopTime, simEnd )
+
+
+Does cime need to be downloaded??
+
+
 # Mar 13th, 2024
 
 1. talked to Shervan about building model using existing libraries. Makefile change needed.
