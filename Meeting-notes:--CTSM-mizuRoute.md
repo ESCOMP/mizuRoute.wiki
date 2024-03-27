@@ -6,22 +6,59 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # Mar 27th, 2024
 
-simulation start and end time stamps are end or start of time step? this is where they are defined 
+Q1: Do CESM use _end_ or _start_ of time step (e.g., currTime, startTime, stopTime etc.)? this is where they are defined 
 in nuopc/rof_comp_nuopc.F90 
 
+currTime: current time (for initialization phase, it is equal to startTime for start up run or restart time for restart run)
+startTime: simulation start time (it is the same for start up run or restart run)
+stopTime: simulation end time
+
 ```
-456     ! Always have simulation start at current time
-457     call shr_timeStr( currTime, simStart )
-458
-459     call ESMF_TimeGet( stopTime, yy=yy, mm=mm, dd=dd, s=stop_tod, rc=rc )
-460     if (ChkErr(rc,__LINE__,u_FILE_u)) return
-461     ! adjust stopTime for mizuRoute clock
-462     stopTime = stopTime - timeStep
-463     call shr_cal_ymd2date(yy,mm,dd,stop_ymd)
-464     call shr_timeStr( stopTime, simEnd )
+ 432     !----------------------
+ 433     ! Initialize time managers in mizuRoute
+ 434     !----------------------
+ 435 
+ 436     ! Get clock properties
+ 437     call ESMF_ClockGet( clock, &
+ 438          currTime=currTime, startTime=startTime, stopTime=stopTime, refTime=RefTime, &
+ 439          timeStep=timeStep, rc=rc)
+ 440     if (ChkErr(rc,__LINE__,u_FILE_u)) return
+ 441 
+ 442     ! Get coupling interval in day
+ 443     call ESMF_TimeIntervalGet( timeStep, d=coupling_period, rc=rc)
+ 444     if (ChkErr(rc,__LINE__,u_FILE_u)) return
+ 445 
+ 446     ! get ymd integer and string for start time, end time and reference time
+ 447     ! for continuous run, start time == current time
+ 448     call ESMF_TimeGet( currTime, yy=yy, mm=mm, dd=dd, s=curr_tod, rc=rc )
+ 449     if (ChkErr(rc,__LINE__,u_FILE_u)) return
+ 450     call shr_cal_ymd2date(yy,mm,dd,curr_ymd)
+ 451 
+ 452     call ESMF_TimeGet( startTime, yy=yy, mm=mm, dd=dd, s=start_tod, rc=rc )
+ 453     if (ChkErr(rc,__LINE__,u_FILE_u)) return
+ 454     call shr_cal_ymd2date(yy,mm,dd,start_ymd)
+ 455 
+ 456     ! Always have simulation start at current time
+ 457     call shr_timeStr( currTime, simStart )
+ 458 
+ 459     call ESMF_TimeGet( stopTime, yy=yy, mm=mm, dd=dd, s=stop_tod, rc=rc )
+ 460     if (ChkErr(rc,__LINE__,u_FILE_u)) return
+ 461     ! adjust stopTime for mizuRoute clock
+ 462     stopTime = stopTime - timeStep
+ 463     call shr_cal_ymd2date(yy,mm,dd,stop_ymd)
+ 464     call shr_timeStr( stopTime, simEnd )
+ 465 
+ 466     call ESMF_TimeGet( refTime, yy=yy, mm=mm, dd=dd, s=ref_tod, rc=rc )
+ 467     call shr_cal_ymd2date(yy,mm,dd,ref_ymd)
+ 468     if (ChkErr(rc,__LINE__,u_FILE_u)) return
+ 469     call shr_timeStr( refTime, simRef )
 ```
 
-Does cime need to be downloaded??
+A1: currTime and startTime use the beginning of time step, but stopTime use end of time step. simStart and simEnd (mizuRoute variable) use the beginning of time step (and for restart, simStart is restart time)
+
+Q2: Does cime need to be downloaded?? 
+
+A2: No need any more. Externals.cfg can be modified to exclude cime and mct and mpi-serial is not needed for stand-alone.
 
 
 # Mar 13th, 2024
