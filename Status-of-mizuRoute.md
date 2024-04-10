@@ -15,7 +15,7 @@ Q4 -- Start working on heat transfer to model stream temperatures.
 
 
 
-##  As of 07-26-2023
+##  As of 07-26-2023 (some updates since then that are marked)
 
 ## what's working
 
@@ -110,7 +110,7 @@ Q4 -- Start working on heat transfer to model stream temperatures.
 ## For CESM3 release
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
-  We don't think is actually required.
+  We don't think is actually required. (EBK 4/11/2024 this is NOT required)
 
 - River-ocean coupling. Need to assess how difficult it would be to implement this.
 
@@ -120,7 +120,7 @@ Q4 -- Start working on heat transfer to model stream temperatures.
 
 - Quick visualization for history file (it is in vector format).
 
-- Flooding? Check with Sean on this.
+- Flooding? Check with Sean on this. (EBK 4/11/2024 this is NOT required)
 
 - River network aggregation.  Create several river network data based on one fine resolution river data. 
 
