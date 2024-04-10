@@ -4,6 +4,26 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Apr 17th, 2024 (with Dave L.)
+
+Updates:
+* Naoki is working on a floodplain implementation currently. 
+* Naoki may start working on tracers
+* Naoki is also looking at future prediction of lakes as a project (especially endorheic lakes)
+* After dust, Erik should be able to get back to mizuRoute.
+* First priority for Erik is to get mizuRoute working again/tested in CESM tags
+* And also to have mizuRoute as part of CTSM checkouts
+* Next priority for Erik is passing lake fields
+
+Priorties evaluation:
+1. floodplain
+1. tracers
+1. lakes in CTSM
+1. LGM work for Paleo studies?
+1. Coupling to MOM
+
+
+
 # Mar 27th, 2024
 
 Q1: Do CESM use _end_ or _start_ of time step (e.g., currTime, startTime, stopTime etc.)? this is where they are defined 
