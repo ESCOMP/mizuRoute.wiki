@@ -22,7 +22,7 @@ Priorties evaluation:
 1. Visualization of top 50 rivers and output to each ocean?
 1. lakes in CTSM
 1. Dataset creation for Paleo work?
-1. Coupling to MOM
+1. Coupling to MOM See [Aug-2-2023](#aug-2nd-2023-with-sean-and-mike-levy)
 1. Coupling to hillslope model in CTSM?
 
 
