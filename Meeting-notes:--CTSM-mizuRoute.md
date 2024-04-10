@@ -21,7 +21,7 @@ Priorties evaluation:
 1. managed reservoirs?
 1. Visualization of top 50 rivers and output to each ocean?
 1. lakes in CTSM
-1. LGM work for Paleo studies?
+1. Dataset creation for Paleo work?
 1. Coupling to MOM
 1. Coupling to hillslope model in CTSM?
 
