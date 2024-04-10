@@ -10,7 +10,7 @@ Updates:
 * Naoki is working on a floodplain implementation currently. 
 * Naoki may start working on tracers
 * Naoki is also looking at future prediction of lakes as a project (especially endorheic lakes)
-* After dust, Erik should be able to get back to mizuRoute.
+* After dust emissions, Erik should be able to get back to mizuRoute.
 * First priority for Erik is to get mizuRoute working again/tested in CESM tags
 * And also to have mizuRoute as part of CTSM checkouts
 * Next priority for Erik is passing lake fields
@@ -18,10 +18,12 @@ Updates:
 Priorties evaluation:
 1. floodplain
 1. tracers
+1. managed reservoirs?
+1. Visualization of top 50 rivers and output to each ocean?
 1. lakes in CTSM
 1. LGM work for Paleo studies?
 1. Coupling to MOM
-
+1. Coupling to hillslope model in CTSM?
 
 
 # Mar 27th, 2024
