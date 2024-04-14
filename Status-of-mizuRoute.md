@@ -1,18 +1,17 @@
 **If you edit, please edit the date as well**
 
 ## FY24 Plan
-Q1 -- Lake coupling fields (lake evaporation and precipitation) are passed to lake in mizuRoute.
+Q1 -- Lake coupling fields (lake evaporation and precipitation) are passed to lake in mizuRoute.  delayed
 
-Q2 -- Enable managed reservoirs when running coupled.
-      Work on coupling to ocean.
+Q2 -- Start work on floodwater feedback when river water height exceeds river banks.
+      Start Greenland and Antarctica river network (for coupling to ocean). Sean helped
 
-Q3 -- Continue work on managed reservoirs.
-      Continue work on coupling to ocean.
-      Start work on floodwater when river water height exceeds river banks.
-
-Q4 -- Start working on heat transfer to model stream temperatures.
-      More work on floodwater.
-
+Q3 -- Finish floodwater feedback.
+      Start working on tracer (data structure and physics).
+      Start working managed reservoirs when running coupled.
+      Continue work on coupling to ocean (Finish Greenland and Antarctica river network)
+      
+Q4 -- managed reservoirs when running coupled.
 
 
 ##  As of 07-26-2023 (some updates since then that are marked)
@@ -51,7 +50,7 @@ Q4 -- Start working on heat transfer to model stream temperatures.
 
 - Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about how he is doing for hill-slope).  polygon simplification with topology preserved)
 
-- Serial restart issue
+- Serial restart issue. Fixed??
 
 **Technical issues:**
 
