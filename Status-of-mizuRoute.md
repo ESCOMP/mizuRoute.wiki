@@ -2,7 +2,7 @@
 
 ##  As of 04-17-2024 (some updates since then that are marked)
 
-## FY24 Plan
+## FY24 Plan (science enhancement)
 Q1
 * Lake coupling fields (lake evaporation and precipitation) are passed to lake in mizuRoute.  **delayed** 
 * Visualization and diagnostic. **active** 
