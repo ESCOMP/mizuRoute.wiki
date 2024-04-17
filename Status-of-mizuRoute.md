@@ -14,7 +14,7 @@ Q3 -- Finish floodwater feedback.
 Q4 -- managed reservoirs when running coupled.
 
 
-##  As of 07-26-2023 (some updates since then that are marked)
+##  As of 04-17-2024 (some updates since then that are marked)
 
 ## what's working
 
@@ -92,7 +92,7 @@ Q4 -- managed reservoirs when running coupled.
 
 8. [x] Enable lake routing.  River-lake network data needs to be made available in addition to river-only network to run mizuRoute with lake.
 
-9. [ ] Enable parametric reservoir model. Identify lake types (natural, managed and closed). natural and managed ones drain, but closed one has no outflow from lakes.
+9. [ ] Enable parametric reservoir model. Identify lake types (natural, managed and endorheic). Natural and managed lakes discharge to downstream reach, but endorheic lakes have no outflow.
 
 10. [ ] Need to pass evaporation/precipitation variable from LND for lake evaporation. or re-evaluate how to handle QGWL (decompose QGWL into QL (lake evapo/precip), QG (glacier discharge), and QW (??) and use QL to adjust lake water volume? 
 
@@ -106,6 +106,8 @@ Q4 -- managed reservoirs when running coupled.
 
 14. [ ] Allow output data type to be either float or double (for debug purpose).
 
+15. [ ] Floodplain implementation. There is a switch to turn on/off floodplain (off-> so water not go out of channel) 
+
 ## For CESM3 release
 
 - Need to transport ice separately (match up with MOSART capability). Need to assess this is actually required?
@@ -118,8 +120,6 @@ Q4 -- managed reservoirs when running coupled.
 ## Wish lists (longer term)
 
 - Quick visualization for history file (it is in vector format).
-
-- Flooding? Check with Sean on this. (EBK 4/11/2024 this is NOT required)
 
 - River network aggregation.  Create several river network data based on one fine resolution river data. 
 
