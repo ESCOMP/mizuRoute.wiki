@@ -1,25 +1,28 @@
 **If you edit, please edit the date as well**
 
-## FY24 Plan
-Q1 -- Lake coupling fields (lake evaporation and precipitation) are passed to lake in mizuRoute.  **delayed**
-      Visualization and diagnostic. **active**
-
-Q2 -- Start work on floodwater feedback when river water height exceeds river banks. **active**
-      Start Greenland and Antarctica river network (for coupling to ocean). with Sean's help (also ultimately create simplified global network so online mapping is possible). **active**
-
-Q3 -- Finish floodwater feedback
-      Start working on tracer (data structure and physics).  **next goal**
-      Start working managed reservoirs when running coupled.
-      Continue work on coupling to ocean (Finish Greenland and Antarctica river network)
-      
-Q4 -- managed reservoirs when running coupled.
-
-
 ##  As of 04-17-2024 (some updates since then that are marked)
+
+## FY24 Plan
+Q1
+* Lake coupling fields (lake evaporation and precipitation) are passed to lake in mizuRoute.  **delayed** 
+* Visualization and diagnostic. **active** 
+
+Q2
+* Start work on floodwater feedback when river water height exceeds river banks. **active**
+* Start Greenland and Antarctica river network (for coupling to ocean). with Sean's help (also ultimately create simplified global network so online mapping is possible). **active**
+
+Q3
+* Finish floodwater feedback
+* Start working on tracer (data structure and physics).  **next goal**
+* Start working managed reservoirs when running coupled.
+* Continue work on coupling to ocean (Finish Greenland and Antarctica river network)
+      
+Q4
+* managed reservoirs when running coupled.
 
 ## what's working
 
-- one way coupling on cheyenne with intel with following river network data. 
+- one way coupling on Derecho with intel classic and gnu with following river network data. 
 
 | grid name  | domain         | Lake?| Notes                                                                                            |
 | ---------- |:---------------|:-----|:-------------------------------------------------------------------------------------------------|
