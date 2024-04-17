@@ -13,12 +13,13 @@ Q2
 
 Q3
 * Finish floodwater feedback
-* Start working managed reservoirs when running coupled. **next goal**
+* Finish managed reservoirs when running coupled. **next goal**
 * Start working on tracer (data structure and physics). 
 * Continue work on coupling to ocean (Finish Greenland and Antarctica river network)
       
 Q4
-* managed reservoirs when running coupled.
+* Start working on tracer (data structure and physics). 
+* Continue work on coupling to ocean (Finish Greenland and Antarctica river network)
 
 ## what's working
 
