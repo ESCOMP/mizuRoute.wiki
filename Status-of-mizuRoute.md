@@ -1,13 +1,14 @@
 **If you edit, please edit the date as well**
 
 ## FY24 Plan
-Q1 -- Lake coupling fields (lake evaporation and precipitation) are passed to lake in mizuRoute.  delayed
+Q1 -- Lake coupling fields (lake evaporation and precipitation) are passed to lake in mizuRoute.  **delayed**
+      Visualization and diagnostic. **active**
 
-Q2 -- Start work on floodwater feedback when river water height exceeds river banks.
-      Start Greenland and Antarctica river network (for coupling to ocean). Sean helped
+Q2 -- Start work on floodwater feedback when river water height exceeds river banks. **active**
+      Start Greenland and Antarctica river network (for coupling to ocean). with Sean's help (also ultimately create simplified global network so online mapping is possible). **active**
 
-Q3 -- Finish floodwater feedback.
-      Start working on tracer (data structure and physics).
+Q3 -- Finish floodwater feedback
+      Start working on tracer (data structure and physics).  **next goal**
       Start working managed reservoirs when running coupled.
       Continue work on coupling to ocean (Finish Greenland and Antarctica river network)
       
@@ -48,7 +49,7 @@ Q4 -- managed reservoirs when running coupled.
 
 - restart requires the same number of MPI tasks as previous run. Otherwise, reach initialization uses the reach states at wrong reach. This is because the domain decomposition depends on the number of MPI tasks.   see [#228](https://github.com/ESCOMP/mizuRoute/issues/228)
 
-- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids (ask Sean about how he is doing for hill-slope).  polygon simplification with topology preserved)
+- Need to pre-compute LND-ROF remapping because of high complexity of ROF grids.  polygon simplification with topology preserved
 
 - Serial restart issue. Fixed??
 
@@ -56,9 +57,11 @@ Q4 -- managed reservoirs when running coupled.
 
 - Potential memory issue in MPI only run especially for MERIT-Hydro network, if MPI tasks use many cores in each node.  
 
-- PIO issue with gnu compiler (random failures). This has been problem for a few years now.
+- PIO issue with gnu compiler with cray-mpich (openmpi/5.0.0 looks fine). 
 
-- Hybrid parallel (MPI and openMP) run needs to be tested (maybe working).  mizuRoute speeds up substantially with hybrid parallel.
+- intel oenapi compilation issue (urgent to fix). 
+
+- Hybrid parallel (MPI and openMP) run needs to be tested (maybe working?).  mizuRoute speeds up substantially with hybrid parallel.
 
 - Lake model (especially reservoir model) may take significantly large memory usage. Potentially problem for MERIT-Hydro network (not implemented yet).
 
@@ -66,13 +69,13 @@ Q4 -- managed reservoirs when running coupled.
 
 **More scientific:** 
 
-- River volume and dischrage are passed from ROF to LND; qover, qdrain, qirrig and qgwl from LND to ROF. No river ice is handled. 
+- River volume and discharge are passed from ROF to LND; qover, qdrain, qirrig and qgwl from LND to ROF. No river ice is handled. 
 
 - Only natural lake model (storage-discharge relationship) is implemented. 
 
 - Only lakes that are resolved based river network resolution exist in the river-lake network.
 
-- Caspian sea is treated as a closed basin lake in mizuRoute, but not in CLM.   
+- Caspian sea is treated as a endoheic lake in mizuRoute so track water balance, but not in CTSM.   
 
 ## Task lists  
 
@@ -106,7 +109,9 @@ Q4 -- managed reservoirs when running coupled.
 
 14. [ ] Allow output data type to be either float or double (for debug purpose).
 
-15. [ ] Floodplain implementation. There is a switch to turn on/off floodplain (off-> so water not go out of channel) 
+15. [ ] Floodplain implementation. There is a switch to turn on/off floodplain (off-> so water not go out of channel)
+
+16. [ ] Greenland and Antarctica river network (Sean is helping with this), it is closer to be fixed. 
 
 ## For CESM3 release
 
