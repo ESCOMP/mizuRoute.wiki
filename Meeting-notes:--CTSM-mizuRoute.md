@@ -4,6 +4,54 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+
+# May 8th, 2024
+### Diagnostic metrics for ROF
+
+I am willing to contribute for MOSART (and mizuRoute) diagnostics. I have some notebooks to building on 
+
+### PE layout for CTSM-ROF coupling
+
+First, to get PE layout, type `./pelayout` under case directory. To change PE layout, consider hybrid PE layout for ROF component (using MPI tasks and threads). Make sure that total processors = NTASKS * NTHRDS \
+e.g., if we have 10 nodes, meaning that 1280 cores are available, these are acceptable
+10 MPI tasks (NTASKS=10) and 128 threads (NTHRDS=128) \
+40 MPI tasks (NTASKS=40) and 32 threads (NTHRDS=10) \
+128 MPI tasks (NTASKS=128) and 10 threads (NTHRDS=10) \
+
+You will have to turn on `ESMF_AWARE_THREADING`\
+`./xmlchange ESMF_AWARE_THREADING=True`
+
+Reminder to change PE layout.\
+to change NTASKS for ROF, \
+`./xmlchange ROF_NTASKS=10` \
+to change NTHRDS for ROF,\
+`./xmlchange ROF_NTHRDS=10` \
+
+
+**sequential vs. concurrent**\
+You can change `ROOTPE` (starting core ID) for each component. For example, to change ROOTPE for ROF,\
+`./xmlchange ROOTPE=3968` \
+
+In the PE layout below, ATM and ROF have their own task sets. ATM use 0-127 cores (128 tasks) and CPL/LND/ICE/OCN/GLC/WAV have 128-3967 cores (3840) and ROF use 3968-5247 cores (1280 tasks)
+```
+Comp  NTASKS  NTHRDS  ROOTPE PSTRIDE
+CPL :   3840/     1;    128      1
+ATM :    128/     1;      0      1
+LND :   3840/     1;    128      1
+ICE :   3840/     1;    128      1
+OCN :   3840/     1;    128      1
+ROF :   1280/     1;   3968      1
+GLC :   3840/     1;    128      1
+WAV :   3840/     1;    128      1
+ESP :      1/     1;      0      1
+```
+
+To performance test, use `./create_test` under `cime/scripts` directory
+
+e.g., \
+./create_test PFS.f09_mg17,I2000Clm60Sp.derecho_intel.clm-default
+
+
 # Apr 17th, 2024 (with Dave L.)
 
 Updates:
