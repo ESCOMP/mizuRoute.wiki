@@ -27,8 +27,6 @@ where:
 
 Example: `cesm-coupling.n01_v2.0.1`
 
-Normally branch tags do not update the ChangeLog until and unless it comes to CTSM main-dev.
-
 
 ### git commands to tag the commit with version name (tag_name) and annotation (-a option)
 ```bash
@@ -37,9 +35,13 @@ git tag -a <tag_name>
 git push <remote_name> <tag_name>
 ```
 
-e.g.,
+e.g., for serial code (main branch)
+
+At local git repository (in terminal), 
 ```bash
+git fetch ESCOMP
 git checkout main
+git rebase ESCOMP/main 
 git tag -a v1.2.2
 git push ESCOMP v1.2.2
 ```
