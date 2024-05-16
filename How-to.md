@@ -27,6 +27,7 @@ where:
 
 Example: `cesm-coupling.n01_v2.0.1`
 
+release is for more stable more highly tested configurations. For CTSM we only release public versions that we tag as "release-*". You can also tag a release as "pre-release" which we do for release tags that aren't in a CESM release version.
 
 ### git commands to tag the commit with version name (tag_name) and annotation (-a option)
 ```bash
@@ -55,5 +56,3 @@ The "-a" means an annotated tag that has you add the description of what you are
 ### Tracking the changes
 
 Use [this](https://docs.google.com/document/d/17Mmad31zFXYg7pZ-i2DrNKAuVVGF82A_n4pwSvtiQh8/edit?usp=sharing) to keep track of what has been done from the previous tag.
-
-release is for more stable more highly tested configurations. For CTSM we only release public versions that we tag as "release-*". You can also tag a release as "pre-release" which we do for release tags that aren't in a CESM release version.
