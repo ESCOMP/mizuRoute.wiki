@@ -46,6 +46,8 @@ git tag -a v1.2.2
 git push ESCOMP v1.2.2
 ```
 
+### Note on annotated tag
+
 The "-a" means an annotated tag that has you add the description of what you are doing. This is recommended for tags. Without -a flag, tag will be "unannotated" or "lightweight" tags. Annotated tags are better because they also do a commit for them. So you see a hash for the specific commit in the commit log for the tag, and not just a pointer to the commit the tag points to. Doing a "git describe" also shows the annotated tag that it's closest to by default. You can add arguments to see it for lightweight tags, but you have to add it.
 
 Use [this](https://docs.google.com/document/d/17Mmad31zFXYg7pZ-i2DrNKAuVVGF82A_n4pwSvtiQh8/edit?usp=sharing) to keep track of what has been done from the previous tag
