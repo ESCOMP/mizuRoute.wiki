@@ -4,6 +4,11 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# July 10th, 2024
+
+Tried running ESMF_AWARE_THREADING on and then running, but hang in the beginning of the run. 
+CMEPS has some bug for enabling hybrid parallel run (with ESMF_AWARE_THREADING on) for ROF. Added two issues so they are aware of this.
+
 
 # May 8th, 2024
 ### Diagnostic metrics for ROF
