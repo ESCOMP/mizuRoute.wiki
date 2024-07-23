@@ -4,7 +4,7 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
-# July 23th, 2024
+# July 24th, 2024
 
 Going through issues that is still open. Some of them are not valid any longer. Some of the open issues to be looked at: #218, #212, #296, #301, #382, #452.
 
