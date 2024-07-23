@@ -4,6 +4,11 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# July 23th, 2024
+
+Going through issues that is still open. Some of them are not valid any longer. Some of the open issues to be looked at: #218, #212, #296, #301, #382, #452.
+
+
 # July 10th, 2024
 
 Tried running ESMF_AWARE_THREADING on and then running, but hang in the beginning of the run. 
