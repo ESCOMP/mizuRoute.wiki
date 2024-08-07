@@ -4,6 +4,11 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Aug 7th, 2024
+Planning work till meeting with Dave (see milestone cesm3.0.0)
+
+I can soon switch cesm-coupling to main.  maybe main to serial, and maybe check develop is the same as main. if so, remove develop.  
+
 # July 24th, 2024
 
 Going through issues that is still open. Some of them are not valid any longer. Some of the open issues to be looked at: #218, #212, #296, #301, #382, #452.
