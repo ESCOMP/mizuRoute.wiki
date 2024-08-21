@@ -4,6 +4,40 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Aug 21st, 2024
+1. Reservoir model implementation (including [Inne's](https://gmd.copernicus.org/articles/15/4163/2022/) and [Shervan's](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022WR032400) work)
+   
+    New HDMA-Hydrolake network data including parameters used for Hanasaki reservoir model (H06)
+/glade/campaign/cgd/tss/people/mizukami/mizuRoute_data/cesm_mizuRoute/ancillary_data/Network_topology_HDMA_HydroLake_v4_cdf5.nc <br />
+
+1. Tested simulation including lake with H06 model.
+
+    see [diagnosis notebook](https://github.com/nmizukami/rof_postprocess-analysis/tree/for_cupid/notebook) or /glade/u/home/mizukami/proj/ctsm-mizuRoute/postprocess+analysis/ 
+
+1. ROF diagnostic notebook in CUPiD
+
+   See above. use NB1 (month, annual, and seasonality), NB2 (ocean discharge), NB3 (daily analysis)
+   A few changes may be needed before adding these NBs in CUPiD are 1) change toml to yaml and 2) shapefile read using geopandas not fiona package
+
+1. Frozen land (Antarctica and Greenland) river network
+
+    Sean occasionally working on this. 
+    Antarctica network looks good. can run with cesm coupling framework  
+![Antarctica_streamorder](https://github.com/user-attachments/assets/e9428373-1ba6-402b-b149-23e9a24add4b)
+
+1. floodplain implementation
+
+    The channel geometry similar to the one in [Yamazaki et al. 2011](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2010WR009726) (but different routing method)
+    https://github.com/ESCOMP/mizuRoute/pull/470
+    Would like to take an another look at the simulations before merging. 
+
+1. Tracer work
+
+    Working with Michael Rawlins for a contractor setup so he can send me $50k to implement tracer. His focus is Alaska North Slope.
+    Routed runoff simulation example with mizuRoute (standalone) in one of the basins
+
+
+
 # Aug 7th, 2024
 Planning work till meeting with Dave (see milestone cesm3.0.0)
 
