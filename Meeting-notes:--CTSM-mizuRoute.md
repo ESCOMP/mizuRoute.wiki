@@ -16,7 +16,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 1. ROF diagnostic notebook in CUPiD
 
-   Use the same NBs in item 2. use NB1 (month, annual, and seasonality), NB2 (ocean discharge), NB3 (daily analysis)
+   Use the same NBs in item 2. Add NB1 (month, annual, and seasonality), NB2 (ocean discharge), NB3 (daily analysis)
    A few changes may be needed before adding these NBs in CUPiD are 1) change toml to yaml and 2) shapefile read using geopandas not fiona package
 
 1. Frozen land (Antarctica and Greenland) river network
