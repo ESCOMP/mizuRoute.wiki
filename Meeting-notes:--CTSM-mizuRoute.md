@@ -25,15 +25,15 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
     Antarctica network looks good. can run with cesm coupling framework  
 ![Antarctica_streamorder](https://github.com/user-attachments/assets/e9428373-1ba6-402b-b149-23e9a24add4b)
 
-1. floodplain implementation
+1. Floodplain implementation
 
-    The channel geometry similar to the one in [Yamazaki et al. 2011](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2010WR009726) (but different routing method)
-    https://github.com/ESCOMP/mizuRoute/pull/470
+    The channel geometry similar to the one in [Yamazaki et al. 2011](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2010WR009726) (but different routing method) <br />
+    https://github.com/ESCOMP/mizuRoute/pull/470 <br />
     Would like to take an another look at the simulations before merging. 
 
 1. Tracer work
 
-    Working with Michael Rawlins for a contractor setup so he can send me $50k FY25 (work needs to be done by end of March 2025) to implement tracer in mizuRoute and test this at his study basins. His focus is Alaska North Slope.
+    Working with Michael Rawlins for a contractor setup so he can send me $50k FY25 (work needs to be done by end of March 2025) to implement tracer in mizuRoute and test this at his study basins. His focus is Alaska North Slope. <br />
     Routed runoff simulation example with mizuRoute (standalone) in one of the basins
 
 
