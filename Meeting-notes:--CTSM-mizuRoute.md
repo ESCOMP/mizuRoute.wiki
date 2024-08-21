@@ -37,6 +37,8 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
     Working with Michael Rawlins for a contractor setup so he can send me $50k FY25 (work needs to be done by end of March 2025) to implement tracer in mizuRoute and test this at his study basins. His focus is Alaska North Slope. <br />
     Routed runoff simulation example with mizuRoute (standalone) in one of the basins
 
+1. Erik will start doing more work on mizuRoute for it to be part of CESM3.0 now that dust emissions are in.
+
 
 
 # Aug 7th, 2024
