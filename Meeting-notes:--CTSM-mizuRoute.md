@@ -5,6 +5,10 @@ Notes from (roughly) weekly meeting.
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # Aug 21st, 2024
+
+Dave's comments: For hydrology standpoint, daily analysis is useful. Daily analysis would be useful for hillslope hydrology. Create a set of river flow metrics, particularly, metrics to characterize river flow difference between Hillslope hydrology option on and off. Also metrics to characterize flushiness of flow. CLM tends to be flushy river flow (at daily scale) due to low baseflow ratio to total runoff. 
+
+
 1. Reservoir model implementation (including [Inne's](https://gmd.copernicus.org/articles/15/4163/2022/) and [Shervan's](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022WR032400) work)
    
     New HDMA-Hydrolake network data including parameters used for Hanasaki reservoir model (H06)
