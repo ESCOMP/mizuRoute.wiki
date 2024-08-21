@@ -33,7 +33,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 1. Tracer work
 
-    Working with Michael Rawlins for a contractor setup so he can send me $50k to implement tracer. His focus is Alaska North Slope.
+    Working with Michael Rawlins for a contractor setup so he can send me $50k FY25 (work needs to be done by end of March 2025) to implement tracer in mizuRoute and test this at his study basins. His focus is Alaska North Slope.
     Routed runoff simulation example with mizuRoute (standalone) in one of the basins
 
 
