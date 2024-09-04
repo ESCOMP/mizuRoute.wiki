@@ -4,6 +4,14 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Sep 4th, 2024
+
+Erik started working on mizuRoute and found hybrid run failed on nldas merit cases (BLAS memory allocation error), potentially error is from regional CTSM run (CTSM uses BLAS, but mizuRoute does not). Need to test running CTSM over NLDAS domain without mizuRoute to confirm this.
+
+Erik will look into issue# 417 (testing on derecho), 452 (ESMF) and 465 (test list).
+
+Naoki will look into issue# 455 (continue run for standalone), 481 (variable name improvement) and #396 (floodplain)
+
 # Aug 21st, 2024
 
 Dave's comments: For hydrology standpoint, daily analysis is useful. Daily analysis would be useful for hillslope hydrology. Create a set of river flow metrics, particularly, metrics to characterize river flow difference between Hillslope hydrology option on and off. Also metrics to characterize flushiness of flow. CLM tends to be flushy river flow (at daily scale) due to low baseflow ratio to total runoff. 
