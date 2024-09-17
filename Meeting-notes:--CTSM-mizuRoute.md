@@ -4,6 +4,20 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Sep 18th, 2024
+
+**Branch changes: **
+
+Goal is to make cesm-coupling default.
+
+1. Branch name change: develop -> develop_serial
+1. Default branch change: make cesm-coupling default
+1. Branch name change: main -> main_serial
+1. Branch name change: cesm-coupling -> main
+
+What are the consequences of doing this
+
+
 # Sep 4th, 2024
 
 Erik started working on mizuRoute and found hybrid run failed on nldas merit cases (BLAS memory allocation error), potentially error is from regional CTSM run (CTSM uses BLAS, but mizuRoute does not). Need to test running CTSM over NLDAS domain without mizuRoute to confirm this.
