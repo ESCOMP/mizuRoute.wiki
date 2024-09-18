@@ -6,7 +6,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # Sep 18th, 2024
 
-**Branch changes:**
+**Default Branch changes:**
 
 Goal is to make cesm-coupling default.
 
