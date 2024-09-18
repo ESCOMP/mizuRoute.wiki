@@ -10,10 +10,10 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 Goal is to make cesm-coupling default.
 
-1. Branch name change: develop -> develop_serial
-1. Default branch change: make cesm-coupling default
-1. Branch name change: main -> main_serial
-1. Branch name change: cesm-coupling -> main
+1. Branch name change: develop -> develop_serial (not done yet)
+1. Default branch change: make cesm-coupling default (done)
+1. Branch name change: main -> main_serial (not done)
+1. Branch name change: cesm-coupling -> main (not done)
 
 What are the consequences of doing this
 
