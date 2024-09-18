@@ -15,7 +15,9 @@ Goal is to make cesm-coupling default.
 1. Branch name change: main -> main_serial (not done)
 1. Branch name change: cesm-coupling -> main (not done)
 
-What are the consequences of doing this
+What are the consequences of doing this -> seems to be no side-effect by just changing default
+
+[PR #482](https://github.com/ESCOMP/mizuRoute/pull/482): generic variable names in history files
 
 
 # Sep 4th, 2024
