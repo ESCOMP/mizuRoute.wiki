@@ -4,6 +4,13 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Oct 1st, 2024
+
+Went over new issue for rpointer file and PR's as well as planning for next CESM tag.
+Changed project board to include next planned tag:
+
+https://github.com/orgs/ESCOMP/projects/14/views/1?layout=board
+
 # Sep 18th, 2024
 
 **Default Branch changes:**
