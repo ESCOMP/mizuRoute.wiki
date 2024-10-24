@@ -4,7 +4,7 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
-# Oct 30th, 2024
+# Nov 20th, 2024
 Meet with Dave, Erik, Naoki
 
 - funding for Naoki (TSS funding used for mizuRoute correct?)
