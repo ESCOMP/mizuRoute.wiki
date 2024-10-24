@@ -4,6 +4,13 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Oct 30th, 2024
+Meet with Dave, Erik, Naoki
+
+- funding for Naoki (TSS funding used for mizuRoute correct?)
+- Tracer funding won't come because of a financial policy disagreement between university and NCAR (they wanted to do a contract which NCAR couldn't do)
+- Talk about ROF CUPiD notebooks
+
 # Oct 1st, 2024
 
 Went over new issue for rpointer file and PR's as well as planning for next CESM tag.
