@@ -11,6 +11,12 @@ Meet with Dave, Erik, Naoki
 - Tracer funding won't come because of a financial policy disagreement between university and NCAR (they wanted to do a contract which NCAR couldn't do)
 - Talk about ROF CUPiD notebooks
 
+
+# Oct 30th, 2024
+
+Merged three open PRs (git_freximod, removing manage_externals, and rpointer file name change)
+
+
 # Oct 1st, 2024
 
 Went over new issue for rpointer file and PR's as well as planning for next CESM tag.
