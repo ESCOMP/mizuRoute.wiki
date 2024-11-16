@@ -11,6 +11,10 @@ Meet with Dave, Erik, Naoki
 - Tracer funding won't come because of a financial policy disagreement between university and NCAR (they wanted to do a contract which NCAR couldn't do)
 - Talk about ROF CUPiD notebooks
 
+# Nov 15th, 2024
+
+- merged two open PRs ([removing mpir_barrier #494](https://github.com/ESCOMP/mizuRoute/pull/494), [clean up #491](https://github.com/ESCOMP/mizuRoute/pull/491))
+
 
 # Oct 30th, 2024
 
