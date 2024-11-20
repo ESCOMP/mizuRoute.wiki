@@ -15,6 +15,8 @@ Meet with Dave, Erik, Naoki
 
 - merged two open PRs ([removing mpir_barrier #494](https://github.com/ESCOMP/mizuRoute/pull/494), [clean up #491](https://github.com/ESCOMP/mizuRoute/pull/491))
 
+- also [floodplain #470](https://github.com/ESCOMP/mizuRoute/pull/470) is merged
+
 
 # Oct 30th, 2024
 
