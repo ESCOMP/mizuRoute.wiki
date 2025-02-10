@@ -4,6 +4,11 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Feb 10th, 2025
+
+- Went through a few outstanding PRs - one is discharge direct insertion code (not much to do with ctsm-coupling), and constituent transport draft. Erik will take a quick look at both PRs. Direct-insertion codes are more ready to be merged (to just clean PR list). 
+
+
 # Nov 20th, 2024
 Meet with Dave, Erik, Naoki
 
