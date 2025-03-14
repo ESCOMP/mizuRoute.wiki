@@ -13,7 +13,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 1. More with lakes?
 - I2000Clm60SpMiz with f09_rHDMAlk will be the scientifically supported simulation? How many years will I2000Clm60Sp be run for?
 - Erik: Updating mizuRoute to latest, so that Naoki can run a preview of the scientifically supported resolution with latest CTSM
-- FYI: We need to change the license from GPL to Apache 2.0. Will mean contacting all 8 of the contributors
+- FYI: We need to change the license from GPL to Apache 2.0. Will mean contacting all 8 of the contributors (only 4 are outside)
 - FYI: For the release we'll use the POP high resolution mask mt13, but after ctsm6.0 we should update to use one of the MOM high resolution masks that's being used
 
 
