@@ -9,9 +9,9 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 - Short meeting
 - Naoki already presented on his concentration flow work, so won't repeat that here
 - Things Naoki is working on:
-1. Finish concentration flow
+1. Finish concentration flow (restarting need to be implemented)
 1. Coupling with MOM
-1. More with lakes?
+1. More with lakes? 
 - I2000Clm60SpMiz with f09_rHDMAlk will be the scientifically supported simulation? How many years will I2000Clm60Sp be run for?
 (mizuRoute can be compared to MOSART for the base case, and papers could be written about impact of things like lake on and off, and irrigation and the like...)
 - Erik: Updating mizuRoute to latest, so that Naoki can run a preview of the scientifically supported resolution with latest CTSM
