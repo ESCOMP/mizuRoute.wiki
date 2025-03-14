@@ -7,6 +7,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 # Mar 14, 2025 (with Dave)
 
 - Short meeting
+- Naoki already presented on his concentration flow work, so won't repeat that here
 - Things Naoki is working on:
 1. Finish concentration flow
 1. Coupling with MOM
