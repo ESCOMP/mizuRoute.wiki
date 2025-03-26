@@ -9,6 +9,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
  - Status on Erik's PR (MERIT with gnu has problem in ESMF part now)
  - mizuRoute input data (need to update on HDMA-lake data again)
  - VS code (fortran syntax highlight)
+    See https://github.com/ESCOMP/CTSM/discussions/2139
 
 # Mar 14, 2025 (with Dave)
 
