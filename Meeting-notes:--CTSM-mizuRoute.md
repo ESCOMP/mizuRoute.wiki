@@ -4,6 +4,12 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# Mar 26, 2025 
+ - Shervan's PR
+ - Status on Erik's PR
+ - mizuRoute input data (need to update on HDMA-lake data again)
+ - VS code (fortran syntax highlight)
+
 # Mar 14, 2025 (with Dave)
 
 - Short meeting
