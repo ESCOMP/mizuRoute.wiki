@@ -4,6 +4,13 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# April 16, 2025
+ - Naoki's merge conflicts in his tracer PR
+ - We merge Jim's st_archive PR in
+ - Authorized Erik to make a tag after he runs testing, as needed for CESM/CTSM
+ - Tagging process is to make a tag on the local, push to ESCOMP, edit the release notes, using the autogenerate release notes process
+ - Erik will reach out to Brian/Mike about License process
+
 # Mar 26, 2025 
  - Shervan's PR 
  - Status on Erik's PR (MERIT with gnu has problem in ESMF part now)
