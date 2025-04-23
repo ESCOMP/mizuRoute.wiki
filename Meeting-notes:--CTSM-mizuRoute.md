@@ -4,6 +4,11 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# April 23, 2025
+ - Talked about license issue a bit
+ - Talked about the DART issue and ask Kevin to make a PR (and he did while we were talking!)
+ - Went over the constituent PR again, and talked about a few last changes to make
+
 # April 16, 2025
  - Naoki's merge conflicts in his tracer PR
  - We merge Jim's st_archive PR in
