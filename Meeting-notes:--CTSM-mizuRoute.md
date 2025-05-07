@@ -7,7 +7,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 # May 7th, 2025
  - Went over the DART PR and added some comments to it
  - Went over the ENS PR and worked on another check to make sure it's complete
- - Talked about nvhpc compiler
+ - Talked about nvhpc compiler, Naoki having a problem with an OpenMP case. Will try without it.
 
 # April 23, 2025
  - Talked about license issue a bit
