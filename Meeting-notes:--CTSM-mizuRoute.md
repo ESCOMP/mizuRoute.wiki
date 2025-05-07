@@ -8,7 +8,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
  - Went over the DART PR and added some comments to it
  - Went over the ENS PR and worked on another check to make sure it's complete
  - Talked about nvhpc compiler, Naoki having a problem with an OpenMP case. Will try without it.
- - Naoki updated his local version to the ctsm5.3.031 version on the CTSM branch. 
+ - Naoki updated his local version to the ctsm5.3.031 version on the CTSM branch and will play with this. 
 
 # April 23, 2025
  - Talked about license issue a bit
