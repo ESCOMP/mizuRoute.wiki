@@ -10,6 +10,7 @@ From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
  - Talked about nvhpc compiler, Naoki having a problem with an OpenMP case. Will try without it.
  - Naoki updated his local version to the ctsm5.3.031 version on the CTSM branch and will play with this. 
  - documentation (separate github repo? like ctsm - https://github.com/ESCOMP/ctsm-docs/tree/gh-pages)
+   READTHEDOCS has some nice functionality for building that looks useful. The github.io workflow seems to be more custom built. But, after the CTSM documentation is updated we should talk to Sam Rabin about this and decide how it should be done in mizuRoute. But, no reason to abandon readthedocs right now.
 
 # April 23, 2025
  - Talked about license issue a bit
