@@ -5,7 +5,7 @@ Notes from (roughly) weekly meeting.
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
 # May 23th, 2025
-Looks like I updated my local ctsm to ctsm5.3.031 version, but I have not got chance to test this with the latest mizuRoute yet.
+ - Looks like I updated my local ctsm to ctsm5.3.031 version, but I have not got chance to test this with the latest mizuRoute yet.
 
 
 # May 7th, 2025
