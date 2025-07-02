@@ -4,6 +4,9 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# July 23rd, 2025
+ - Need to discuss plans until end of September
+
 # July 2nd, 2025
  - Set a date to talk with lawyer
  - Planning for change of branches (cesm-coupling copied to main), and version names and tags v3.0.0 will be the license change (will lock cesm-coupling after this)
