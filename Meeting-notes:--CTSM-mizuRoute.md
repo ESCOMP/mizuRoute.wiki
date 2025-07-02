@@ -4,6 +4,15 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
 
+# July 2nd, 2025
+ - Set a date to talk with lawyer
+ - Planning for change of branches (cesm-coupling copied to main), and version names and tags v3.0.0 will be the license change (will lock cesm-coupling after this)
+ - Set branch rules, locked the serial branch
+
+# June 18th, 2025
+ - Talked about mizuRoute documentation
+ - Talked about the license as well
+
 # May 23th, 2025
  - Looks like I have updated my local ctsm to ctsm5.3.031 version, but I have not got chance to test this with the latest mizuRoute yet.
  - ENS PR (#539) has been merged
