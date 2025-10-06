@@ -2,7 +2,17 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 
 Notes from (roughly) weekly meeting.   
 
-From Oct 1st 2023 till the end of 2023, meeting is bi-weekly.
+From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
+
+# October 7th, 2025
+ - how to output mediator output. The purpose is to perform ROF water balance check between mediator and ROF, i.e., total runoff from mediator match with discharge to oceans and endorheic (terminal) lakes and water volume in river reaches and lakes. 
+
+ - Outstanding issues - Shervan's build question.
+
+ - Next plan for CESM-mizuRoute (Naoki will make up some time I did not work for this)
+
+ - synergy between this and iCESM project - river multi-tracer capability
+
 
 # July 23rd, 2025
  - Need to discuss plans until end of September
