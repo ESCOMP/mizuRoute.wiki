@@ -7,7 +7,31 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 # October 7th, 2025
  - how to output mediator output. The purpose is to perform ROF water balance check between mediator and ROF, i.e., total runoff from mediator match with discharge to oceans and endorheic (terminal) lakes and water volume in river reaches and lakes. 
 
- - Outstanding issues - Shervan's build question.
+Add to user_nl_cpl:
+``` fortran
+     histaux_rof2med_file1_auxname = rof.24h.avrg
+     histaux_rof2med_file1_doavg = .true.
+     histaux_rof2med_file1_enabled = .true.
+     histaux_rof2med_file1_flds = all
+     histaux_rof2med_file1_history_n = 24
+     histaux_rof2med_file1_history_option = nhours
+     histaux_rof2med_file1_ntperfile = 2
+     history_n_rof_avg = 1
+     history_n_rof_inst = -999
+     history_option_rof_avg = ndays
+     history_option_rof_inst = never
+     histaux_lnd2med_file1_auxname = lnd.ncpl.inst
+     histaux_lnd2med_file1_doavg = .true.
+     histaux_lnd2med_file1_enabled = .enabled.
+     histaux_lnd2med_file1_flds = all
+     histaux_lnd2med_file1_history_n = 1
+     histaux_lnd2med_file1_history_option = ndays
+     histaux_lnd2med_file1_ntperfile = 1
+```
+
+And you'll probably want to edit the list for histaux_lnd2med_file1_flds
+
+ - Outstanding issues - Shervan's build question. Went through the issue and came up with a definition of done for it.
 
  - Next plan for CESM-mizuRoute (Naoki will make up some time I did not work for this)
 
