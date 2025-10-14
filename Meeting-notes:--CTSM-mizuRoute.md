@@ -8,6 +8,9 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 - Things for Naoki to work on
 - Work on coupling to ocean for the water isotope work
+   - Start with the MOSART grid for mizuRoute
+   - Replicate what MOSART does in mizuRoute
+   - A difference is mizuRoute doesn't have HRU's over ocean. We think this might be OK, because MOSART probably only sends to ocean over land.
 - What else needs to be done for water isotopes?
 - mizuRoute will need the capability of having multiple tracers (of any number) to support this work
 
