@@ -4,6 +4,13 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# October 15th 2025 meeting with Dave
+
+- Things for Naoki to work on
+- Work on coupling to ocean for the water isotope work
+- What else needs to be done for water isotopes?
+- mizuRoute will need the capability of having multiple tracers (of any number) to support this work
+
 # October 7th, 2025
  - how to output mediator output. The purpose is to perform ROF water balance check between mediator and ROF, i.e., total runoff from mediator match with discharge to oceans and endorheic (terminal) lakes and water volume in river reaches and lakes. 
 
