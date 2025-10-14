@@ -9,8 +9,43 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 - Things for Naoki to work on
 - Work on coupling to ocean for the water isotope work
    - Start with the MOSART grid for mizuRoute
-   - Replicate what MOSART does in mizuRoute
+   - Replicate what MOSART does in mizuRoute: f09_t232.I2000Clm60SpMizGs.derecho_intel vs f09_t232.I2000Clm60Sp.derecho_intel
    - A difference is mizuRoute doesn't have HRU's over ocean. We think this might be OK, because MOSART probably only sends to ocean over land.
+   - Test B compset to run with longname: 2000_DATM%CLMGSWP3v1_CLM60%SP_CICE_MOM6_MIZUROUTE_DGLC%NOEVOLVE_SWAV (stub wave model)
+   - 2000_DATM%CLMGSWP3v1_CLM60%SP_CICE_MOM6_MOSART_DGLC%NOEVOLVE_SWAV
+   - This will need work on setting up a PE layout
+``` xml
+	<ntasks>
+	  <ntasks_atm>448</ntasks_atm>
+	  <ntasks_lnd>208</ntasks_lnd>
+	  <ntasks_rof>16</ntasks_rof>
+	  <ntasks_ice>224</ntasks_ice>
+	  <ntasks_ocn>64</ntasks_ocn>
+	  <ntasks_glc>16</ntasks_glc>
+	  <ntasks_wav>16</ntasks_wav>
+	  <ntasks_cpl>448</ntasks_cpl>
+	</ntasks>
+	<nthrds>
+	  <nthrds_atm>1</nthrds_atm>
+	  <nthrds_lnd>1</nthrds_lnd>
+	  <nthrds_rof>1</nthrds_rof>
+	  <nthrds_ice>1</nthrds_ice>
+	  <nthrds_ocn>1</nthrds_ocn>
+	  <nthrds_glc>1</nthrds_glc>
+	  <nthrds_wav>1</nthrds_wav>
+	  <nthrds_cpl>1</nthrds_cpl>
+	</nthrds>
+	<rootpe>
+	  <rootpe_atm>0</rootpe_atm>
+	  <rootpe_lnd>16</rootpe_lnd>
+	  <rootpe_rof>0</rootpe_rof>
+	  <rootpe_ice>224</rootpe_ice>
+	  <rootpe_ocn>448</rootpe_ocn>
+	  <rootpe_glc>0</rootpe_glc>
+	  <rootpe_wav>0</rootpe_wav>
+	  <rootpe_cpl>0</rootpe_cpl>
+	</rootpe>
+```
 - What else needs to be done for water isotopes?
 - mizuRoute will need the capability of having multiple tracers (of any number) to support this work
 
