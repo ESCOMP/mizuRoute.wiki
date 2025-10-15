@@ -8,6 +8,7 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 - Things for Naoki to work on
 - Work on coupling to ocean for the water isotope work
+   - See this Discussion: https://github.com/ESCOMP/mizuRoute/discussions/574
    - Start with the MOSART grid for mizuRoute
    - Replicate what MOSART does in mizuRoute: f09_t232.I2000Clm60SpMizGs.derecho_intel vs f09_t232.I2000Clm60Sp.derecho_intel
    - A difference is mizuRoute doesn't have HRU's over ocean. We think this might be OK, because MOSART probably only sends to ocean over land.
