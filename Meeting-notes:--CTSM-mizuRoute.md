@@ -7,6 +7,7 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 # October 15th 2025 meeting with Dave
 
 - Things for Naoki to work on
+- There is a proposal for mizuRoute Ifhan, next FY 2027
 - Work on coupling to ocean for the water isotope work
    - See this Discussion: https://github.com/ESCOMP/mizuRoute/discussions/574
    - Start with the MOSART grid for mizuRoute
@@ -49,6 +50,9 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 ```
 - What else needs to be done for water isotopes?
 - mizuRoute will need the capability of having multiple tracers (of any number) to support this work
+- Add some estimates and dates to some of this -- request from Dave, also send to water isotope project
+- Water isotopes 5 year project, 1.5 to be able to run, Naoki 0.5 FTE for 1 year
+- cesm3.0 release: Naoki do scientific simulation, documentation is already there
 
 # October 7th, 2025
  - how to output mediator output. The purpose is to perform ROF water balance check between mediator and ROF, i.e., total runoff from mediator match with discharge to oceans and endorheic (terminal) lakes and water volume in river reaches and lakes. 
