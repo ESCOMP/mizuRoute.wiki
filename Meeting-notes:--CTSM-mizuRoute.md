@@ -6,9 +6,13 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # November 19th 2025 meeting
 Looked at error in previous run for `ne30pg3_t232.HISTC_CAM70%LT_CLM60%BGC-CROP_CICE_MOM6_MIZUROUTE_DGLC%NOEVOLVE_WW3` (mizuRoute case)
-Setup higher ROF frequency (1day -> 3hr) and output cpler history file at 1 hour 
 
-Also change the setup for `ne30pg3_t232.BHISTC_LTso` (mosart case). change ROF frequency to 1day and  output cpler history file at 1 hour
+Looks like one day run, but ROF frequency was one day and cpler history output is also one day, it is difficult to see what is going on.
+
+To further test, 
+For `ne30pg3_t232.HISTC_CAM70%LT_CLM60%BGC-CROP_CICE_MOM6_MIZUROUTE_DGLC%NOEVOLVE_WW3`, Set higher ROF frequency (1day -> 3hr) and output cpler history file to 1 hour
+
+For `ne30pg3_t232.BHISTC_LTso` (mosart case). Set ROF frequency to 1day and output cpler history file to 1 hour
 
 Submitted two jobs. 
 
