@@ -4,6 +4,12 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# December 17th 2025 meeting
+
+tracer module (maybe along with RCHFLX data structure ) refactoring. hoping to get some suggestion. 
+
+
+
 # November 19th 2025 meeting
 Looked at error in previous run for `ne30pg3_t232.HISTC_CAM70%LT_CLM60%BGC-CROP_CICE_MOM6_MIZUROUTE_DGLC%NOEVOLVE_WW3` (mizuRoute case)
 
