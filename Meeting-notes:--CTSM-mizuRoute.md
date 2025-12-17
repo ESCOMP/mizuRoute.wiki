@@ -8,7 +8,7 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 Tracer module (maybe along with RCHFLX data structure ) refactoring. hoping to get some suggestion. 
 
-CESM with mizuRoute (MOSART 0.5degree) now runs. 
+CESM with mizuRoute (MOSART 0.5degree) now runs (after fixed units of discharge exported to coupler). 
 A few puzzling things: got wall-clock limit error it does look the run completed. coupler output does include rof import/export variables.
 
 
