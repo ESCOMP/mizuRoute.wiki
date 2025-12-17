@@ -6,8 +6,10 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # December 17th 2025 meeting
 
-tracer module (maybe along with RCHFLX data structure ) refactoring. hoping to get some suggestion. 
+Tracer module (maybe along with RCHFLX data structure ) refactoring. hoping to get some suggestion. 
 
+CESM with mizuRoute (MOSART 0.5degree) now runs. 
+A few puzzling things: got wall-clock limit error it does look the run completed. coupler output does include rof import/export variables.
 
 
 # November 19th 2025 meeting
