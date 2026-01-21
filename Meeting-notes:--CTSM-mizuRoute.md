@@ -13,17 +13,17 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 **Things to do:**
 
-Figure out why mizuRoute pass discharge from small islands (where CTSM does not have lands) to the ocean. Check if mizuRoute generate discharge somehow.
+- Figure out why mizuRoute pass discharge from small islands (where CTSM does not have lands) to the ocean. Check if mizuRoute generate discharge somehow.
 
-Activate area correction for mizuRoute. This is expected to have small impact on discharge, but for fully-coupled run (chaotic system), impacts on atm/ocean may be greater than expected.
+- Activate area correction for mizuRoute. This is expected to have small impact on discharge, but for fully-coupled run (chaotic system), impacts on atm/ocean may be greater than expected.
 
-Check how MOSART handle snowcap (tracer or directly sent to the ocean)
+- Check how MOSART handle snowcap (tracer or directly sent to the ocean)
 
-Make sure to pass snowcapped runoff to mizuRoute and handled in the same as MOSART. 
+- Make sure to pass snowcapped runoff to mizuRoute and handled in the same as MOSART. 
 
-Check PE layouts and make some changes so that the simulation runs for a few years.
+- Check PE layouts and make some changes so that the simulation runs for a few years.
 
-Scatter plots of discharge at outlet of some of river basins between MOSAR vs mizuRoute. 
+- Scatter plots of discharge at outlet of some of river basins between MOSAR vs mizuRoute, to check there is no systematic bias between MOSART vs mizuRoute
 
 
 # December 17th 2025 meeting
