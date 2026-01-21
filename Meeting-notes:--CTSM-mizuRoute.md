@@ -13,7 +13,15 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 **Things to do:**
 
-- Update cesm version to beta07 
+- Create a new branch of CTSM mizuRoute_ctsm5.4.003 (Erik will do)
+
+- Update cesm branch version to cesm3_0_alpha08a, pointing to above ctsm branch (Erik will do)
+
+- Replicate a CESM case. Erik suggests: https://github.com/NCAR/cesm_dev/issues/252
+  Case on Derecho under: /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha08a.B1850C_LTso.ne30_t232_wgx3.283
+  compset: B1850C_LTso resolution: ne30pg3_t232_wg37 has user_nl_* file changes and SourceMods
+  use it's PE layout
+  Run at least 5 years
 
 - Figure out why mizuRoute pass discharge from small islands (where CTSM does not have lands) to the ocean. Check if mizuRoute generate discharge somehow.
 
@@ -27,7 +35,11 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 - Scatter plots of discharge at outlet of some of river basins between MOSART vs mizuRoute, to check there is no systematic bias between MOSART vs mizuRoute
 
-- turn on CISM. 
+- turn on CISM.
+
+- Meet with Bill Sacks and Sean Swenson about the snowcapping aspects
+
+- Meet with Dave and Mike, when we think we have something solid, check with steps to do
 
 
 # December 17th 2025 meeting
