@@ -13,6 +13,8 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 **Things to do:**
 
+- Update cesm version to beta07 
+
 - Figure out why mizuRoute pass discharge from small islands (where CTSM does not have lands) to the ocean. Check if mizuRoute generate discharge somehow.
 
 - Activate area correction for mizuRoute. This is expected to have small impact on discharge, but for fully-coupled run (chaotic system), impacts on atm/ocean may be greater than expected.
@@ -23,7 +25,9 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 - Check PE layouts and make some changes so that the simulation runs for a few years.
 
-- Scatter plots of discharge at outlet of some of river basins between MOSAR vs mizuRoute, to check there is no systematic bias between MOSART vs mizuRoute
+- Scatter plots of discharge at outlet of some of river basins between MOSART vs mizuRoute, to check there is no systematic bias between MOSART vs mizuRoute
+
+- turn on CISM. 
 
 
 # December 17th 2025 meeting
