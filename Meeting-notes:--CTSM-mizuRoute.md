@@ -11,7 +11,7 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 - [ ] What do we do next, who do we involve in Ocean?
 - [ ] Adding tracers is something Naoki is working on
 
-Things to do:
+**Things to do:**
 
 Figure out why mizuRoute pass discharge from small islands (where CTSM does not have lands) to the ocean. Check if mizuRoute generate discharge somehow.
 
