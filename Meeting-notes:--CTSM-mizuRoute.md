@@ -4,6 +4,12 @@ Notes from (roughly) weekly meeting.
 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# January 21st 2026 meeting with Dave
+
+- [ ] 5 month results with B cases
+- [ ] What do we do next, who do we involve in Ocean?
+- [ ] Adding tracers is something Naoki is working on
+
 # December 17th 2025 meeting
 
 Tracer module (maybe along with RCHFLX data structure ) refactoring. hoping to get some suggestion. 
