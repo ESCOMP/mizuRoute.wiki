@@ -6,6 +6,7 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # January 21st 2026 meeting with Dave
 
+- [ ] https://docs.google.com/presentation/d/1fCx4Q0NWM0StSbEd7QZTmznQLbXUr4wM
 - [ ] 5 month results with B cases
 - [ ] What do we do next, who do we involve in Ocean?
 - [ ] Adding tracers is something Naoki is working on
