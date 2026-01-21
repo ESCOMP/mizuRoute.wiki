@@ -19,7 +19,7 @@ Activate area correction for mizuRoute. This is expected to have small impact on
 
 Check how MOSART handle snowcap (tracer or directly sent to the ocean)
 
-Check snowcap is passed to mizuRoute and handled in the same as MOSART. 
+Make sure to pass snowcapped runoff to mizuRoute and handled in the same as MOSART. 
 
 Check PE layouts and make some changes so that the simulation runs for a few years.
 
