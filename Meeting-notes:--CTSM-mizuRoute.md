@@ -13,7 +13,7 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 **Things to do:**
 
-- [ ] Create a new branch of CTSM mizuRoute_ctsm5.4.003 (Erik will do) (add_mizuRoute_4_cesm)
+- [x] Create a new branch of CTSM mizuRoute_ctsm5.4.003 (Erik will do) (add_mizuRoute_4_cesm)
 
 - [ ] Update cesm branch version to cesm3_0_alpha08a, pointing to above ctsm branch (add_mizuRoute_4_cesm)
 
