@@ -13,33 +13,33 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 **Things to do:**
 
-- Create a new branch of CTSM mizuRoute_ctsm5.4.003 (Erik will do)
+- [ ] Create a new branch of CTSM mizuRoute_ctsm5.4.003 (Erik will do) (add_mizuRoute_4_cesm)
 
-- Update cesm branch version to cesm3_0_alpha08a, pointing to above ctsm branch (Erik will do)
+- [ ] Update cesm branch version to cesm3_0_alpha08a, pointing to above ctsm branch (add_mizuRoute_4_cesm)
 
-- Replicate a CESM case. Erik suggests: https://github.com/NCAR/cesm_dev/issues/252
+- [ ] Replicate a CESM case. Erik suggests: https://github.com/NCAR/cesm_dev/issues/252
   Case on Derecho under: /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha08a.B1850C_LTso.ne30_t232_wgx3.283
   compset: B1850C_LTso resolution: ne30pg3_t232_wg37 has user_nl_* file changes and SourceMods
   use it's PE layout
   Run at least 5 years
 
-- Figure out why mizuRoute pass discharge from small islands (where CTSM does not have lands) to the ocean. Check if mizuRoute generate discharge somehow.
+- [ ] Figure out why mizuRoute pass discharge from small islands (where CTSM does not have lands) to the ocean. Check if mizuRoute generate discharge somehow.
 
-- Activate area correction for mizuRoute. This is expected to have small impact on discharge, but for fully-coupled run (chaotic system), impacts on atm/ocean may be greater than expected.
+- [ ] Activate area correction for mizuRoute. This is expected to have small impact on discharge, but for fully-coupled run (chaotic system), impacts on atm/ocean may be greater than expected.
 
-- Check how MOSART handle snowcap (tracer or directly sent to the ocean)
+- [ ] Check how MOSART handle snowcap (tracer or directly sent to the ocean)
 
-- Make sure to pass snowcapped runoff to mizuRoute and handled in the same as MOSART. 
+- [ ] Make sure to pass snowcapped runoff to mizuRoute and handled in the same as MOSART. 
 
-- Check PE layouts and make some changes so that the simulation runs for a few years.
+- [ ] Check PE layouts and make some changes so that the simulation runs for a few years.
 
-- Scatter plots of discharge at outlet of some of river basins between MOSART vs mizuRoute, to check there is no systematic bias between MOSART vs mizuRoute
+- [ ] Scatter plots of discharge at outlet of some of river basins between MOSART vs mizuRoute, to check there is no systematic bias between MOSART vs mizuRoute
 
-- turn on CISM.
+- [ ] turn on CISM.
 
-- Meet with Bill Sacks and Sean Swenson about the snowcapping aspects
+- [ ] Meet with Bill Sacks and Sean Swenson about the snowcapping aspects
 
-- Meet with Dave and Mike, when we think we have something solid, check with steps to do
+- [ ] Meet with Dave and Mike, when we think we have something solid, check with steps to do
 
 
 # December 17th 2025 meeting
