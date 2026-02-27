@@ -8,7 +8,8 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 Talked about how to run longer cesm3.
 
-Reference case: 
+Reference case:
+
 Go to https://github.com/NCAR/cesm_dev
 
 Each run is stored in issue. Use the latest B1850C_LTso  
@@ -22,8 +23,9 @@ e.g.,
 Make sure to turn off DEBUG (to FALSE)
 
 I created scripts to create cases and setup. /glade/u/home/mizukami/proj/cesm-mizuRoute
-1_create_new_case.sh  
-2_case_setup.sh
+
+- 1_create_new_case.sh  
+- 2_case_setup.sh
 
 We want to replicate the CESM_dev case (283): b.e30_alpha08a.B1850C_LTso.ne30_t232_wgx3.283
   Which is here: /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha08a.B1850C_LTso.ne30_t232_wgx3.283
