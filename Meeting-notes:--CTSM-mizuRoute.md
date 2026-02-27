@@ -1,6 +1,8 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
 Notes from (roughly) weekly meeting. 
+From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
+
 
 # Feb 27st 2026 meeting
 
@@ -20,8 +22,6 @@ e.g.,
 Make sure to turn off DEBUG (to FALSE)
 
 
-
-From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
 # January 21st 2026 meeting with Dave
 
