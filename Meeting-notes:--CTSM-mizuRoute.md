@@ -36,6 +36,10 @@ There's a source mod and some user_nl_* files to copy from
 #### CESM wide move to ifx compiler:
 
 We've found problems with if statement short-circuiting and NaN's, especially NaN's in fill values.
+
+There's a CTSM PR with the updates to submodules needed here:
+  https://github.com/ESCOMP/CTSM/pull/3786
+
 # January 21st 2026 meeting with Dave
 
 - https://docs.google.com/presentation/d/1fCx4Q0NWM0StSbEd7QZTmznQLbXUr4wM
