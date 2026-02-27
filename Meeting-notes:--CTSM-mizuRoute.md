@@ -1,6 +1,25 @@
 Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute) 
 
-Notes from (roughly) weekly meeting.   
+Notes from (roughly) weekly meeting. 
+
+# Feb 27st 2026 meeting
+
+Talked about how to run longer cesm3.
+
+Reference case: 
+Go to https://github.com/NCAR/cesm_dev
+
+Each run is stored in issue. Use the latest B1850C_LTso  
+
+e.g., 
+
+/glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha08b.B1850C_LTso.ne30_t232_wgx3.299/timing
+
+11yr for 24hrs 27 nodes
+
+Make sure to turn off DEBUG (to FALSE)
+
+
 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
