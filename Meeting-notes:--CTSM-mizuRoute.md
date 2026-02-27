@@ -21,6 +21,10 @@ e.g.,
 
 Make sure to turn off DEBUG (to FALSE)
 
+I created scripts to create cases and setup. /glade/u/home/mizukami/proj/cesm-mizuRoute
+1_create_new_case.sh  
+2_case_setup.sh
+
 We want to replicate the CESM_dev case (283): b.e30_alpha08a.B1850C_LTso.ne30_t232_wgx3.283
   Which is here: /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha08a.B1850C_LTso.ne30_t232_wgx3.283
     There's a source mod and some user_nl_* files to copy from
