@@ -51,7 +51,7 @@ There's a CTSM PR with the updates to submodules needed here:
 
 - [x] Create a new branch of CTSM mizuRoute_ctsm5.4.003 (Erik will do) (add_mizuRoute_4_cesm)
 
-- [ ] Update cesm branch version to cesm3_0_alpha08a, pointing to above ctsm branch (add_mizuRoute_4_cesm)
+- [x] Update cesm branch version to cesm3_0_alpha08a, pointing to above ctsm branch (add_mizuRoute_4_cesm)
 
 - [ ] Replicate a CESM case. Erik suggests: https://github.com/NCAR/cesm_dev/issues/252
   Case on Derecho under: /glade/campaign/cesm/cesmdata/cseg/runs/cesm2_0/b.e30_alpha08a.B1850C_LTso.ne30_t232_wgx3.283
@@ -67,7 +67,7 @@ There's a CTSM PR with the updates to submodules needed here:
 
 - [ ] Make sure to pass snowcapped runoff to mizuRoute and handled in the same as MOSART. 
 
-- [ ] Check PE layouts and make some changes so that the simulation runs for a few years.
+- [x] Check PE layouts and make some changes so that the simulation runs for a few years.
 
 - [ ] Scatter plots of discharge at outlet of some of river basins between MOSART vs mizuRoute, to check there is no systematic bias between MOSART vs mizuRoute
 
