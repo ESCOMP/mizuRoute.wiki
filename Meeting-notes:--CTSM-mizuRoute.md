@@ -5,11 +5,16 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # Apr 7th 2026
 
-PR #617 (small fix) and #598 (multiple tracer).  tag v3.1.1 after #617.  #598 is large PR.
+PR #617 (small fix) and #598 (multiple tracer).  
+
+tag v3.1.1 after #617.  #598 is large PR.
 
 Compiling on izumi (no response). 
 
-The next step.  
+The next step: 
+
+* 
+*   
 
 
 # Feb 27st 2026 meeting
