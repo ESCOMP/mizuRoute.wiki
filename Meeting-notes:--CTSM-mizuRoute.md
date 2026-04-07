@@ -15,6 +15,7 @@ The next step:
 
 * Run longer CESM with the latest mizuRoute 
 * CESM mizuRoute data
+* test multiple tracers
 
 
 # Feb 27st 2026 meeting
