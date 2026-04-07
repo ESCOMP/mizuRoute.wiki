@@ -13,8 +13,8 @@ Compiling on izumi (no response).
 
 The next step: 
 
-* 
-*   
+* Run longer CESM with the latest mizuRoute 
+* CESM mizuRoute data
 
 
 # Feb 27st 2026 meeting
