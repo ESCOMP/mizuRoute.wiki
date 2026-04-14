@@ -5,11 +5,17 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # Apr 14th 2026
 
-PR #617 (small fix) and #598 (multiple tracer).  
+* PR #617 (small fix) and #598 (multiple tracer).  
 
-tag v3.1.1 after #617.  #598 (tracers) is large PR.
+Erik and me reviewed PR #617 together and ready to merge
 
-Compiling on izumi:  it is compiled with gnu, but very slow for some reason.  Try compiling nag. 
+* tag v3.1.1 after #617.  #598 (tracers) is large PR.
+
+I will tag after PR#617 merged
+
+* talked about hybrid restart issue #621.  We decided what to do (change buidnml)
+
+* Compiling on izumi:  it is compiled with gnu, but very slow for some reason.  Try compiling nag. 
 
 The next step: 
 
