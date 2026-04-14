@@ -7,11 +7,11 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 * PR #617 (small fix) and #598 (multiple tracer).  
 
-Erik and me reviewed PR #617 together and ready to merge
+  Erik and me reviewed PR #617 together and ready to merge
 
 * tag v3.1.1 after #617.  #598 (tracers) is large PR.
 
-I will tag after PR#617 merged
+  I will tag after PR#617 merged
 
 * talked about hybrid restart issue #621.  We decided what to do (change buidnml)
 
