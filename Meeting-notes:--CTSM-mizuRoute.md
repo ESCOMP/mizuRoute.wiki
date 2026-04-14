@@ -3,18 +3,18 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting. 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
-# Apr 7th 2026
+# Apr 14th 2026
 
 PR #617 (small fix) and #598 (multiple tracer).  
 
-tag v3.1.1 after #617.  #598 is large PR.
+tag v3.1.1 after #617.  #598 (tracers) is large PR.
 
-Compiling on izumi (no response). 
+Compiling on izumi:  it is compiled with gnu, but very slow for some reason.  Try compiling nag. 
 
 The next step: 
 
-* Run longer CESM with the latest mizuRoute 
-* CESM mizuRoute data
+* Run longer CESM with the latest mizuRoute (issue #621)
+* CESM mizuRoute data (mesh and ocean-river mapping generation)
 * test multiple tracers
 
 
