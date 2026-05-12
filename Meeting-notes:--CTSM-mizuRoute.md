@@ -3,6 +3,33 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting. 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# May 12th 2026
+
+Erik and Naoki
+
+## Runoff map:
+Naoki ran the runoff_map tool for the mizuRoute r05 grid and it worked! So we just need to try it out in a CESM simulation
+
+## Simulation:
+Naoki will run a simulation as the code is now with the new ROF to OCN smoothed mapping file.
+
+## Coupled to Ocean Issues
+We went through the top level caps to figure out how runoff is handled. A problem we have with mizuRoute for coupled to ocean is gridcells that CTSM think are land -- but mizuRoute thinks are ocean. MOSART handles this by handling runoff over the ocean points. We went through the code and a design that would handle the ocean points -- only in the cap. So this wouldn't touch the main mizuRoute code. The half degree grid from MOSART would go over ocean cells (so coastal points need to fit with the mizuRoute mesh there).
+
+### Things to do:
+* Code changes in cap
+* Recreate mesh with r05 ocean points added to the end
+* Recreate mapping files
+* Recreate runoff map file from ROF to ocean
+* Leave ntopo file alone
+
+## Tracers:
+Working on this. Looking better. Had tracers moving faster than water. Included advection within the river reach based on discharge.
+
+
+
+We also decided to move our meeting with Dave to next month on the 24th.
+
 # Apr 14th 2026
 
 * PR #617 (small fix) and #598 (multiple tracer).  
