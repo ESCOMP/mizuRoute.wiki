@@ -23,4 +23,6 @@ Just pull-request a working branch in personal git repository to main branch.
 
 **Previous practice:**
 
-Use develop branch. Pull-request a working branch in personal git repository to develop branch, and when develop branch is ready to be tagged, pull-request ESCOMP/develop to ESCOMP/main at remote git repository, add adequate notes (see example of previous pull-request). The title of pull-request is version name. Then perform merge (no squash, no rebase, so include merge commit). 
+Used `develop` branch. Pull-request a working branch in personal git repository to develop branch, and when `develop` branch is ready to be tagged, execute pull request ESCOMP/develop to ESCOMP/main at remote git repository, add adequate notes (see example of previous pull-request). The title of pull-request is version name. Then perform merge (no squash, no rebase, so include merge commit). 
+
+As more developer wants to PR to main branch, we consider restoring `develop` branch and this practice again. 
