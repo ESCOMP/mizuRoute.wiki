@@ -9,9 +9,8 @@
 | input file stream  | no | yes |  |
 
 
-| coding style  | main | main
+| coding style  | serial | main
 | ------------- | ------------- |------------- |
-|   | no  | yes |
 | abstract routing method  | no | yes |
 
 Update on May 21st 2026
