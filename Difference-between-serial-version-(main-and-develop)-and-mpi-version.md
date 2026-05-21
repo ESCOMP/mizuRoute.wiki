@@ -1,5 +1,5 @@
 
-| capability  | main | cesm-coupling | note |
+| capability  | serial | main | note |
 | ------------- | ------------- |------------- |------------- |
 | gauge point only output  | no  | yes |  |
 | Direct insertion  | yes | no |  |
