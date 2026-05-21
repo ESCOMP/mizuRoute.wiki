@@ -61,7 +61,7 @@ These usually help in the robustness of the code (by checking interface compatib
 * When writing new code, adhere to the style standards within your own coding style. When modifying an old code, adhere to the style of the existing code to keep consistency.
 * Use the same indentation for comments as for the rest of the code.
 * Functions, procedures, data that are naturally linked should be grouped in modules.
-* Limit to 80 the number of characters per line (maximum allowed under ISO is 132)
+* Limit to 132 the number of characters per line (maximum allowed under ISO is 132)
 * Use of operators `<, >, <=, >=, ==, /=` is encouraged (for readability) instead of `.lt., .gt., .le., .ge., .eq., .ne.`
 * Modules should be named the same name as the files they reside in: To simplify the makefiles that compile them. Consequently, multiple modules in a single file are to be avoided where possible.
 * Use blanks to improve the appearance of the code, to separate syntactic elements (on either side of equal signs, etc) in type declaration statements
