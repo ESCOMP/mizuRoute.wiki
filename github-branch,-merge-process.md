@@ -6,7 +6,7 @@ MPI parallel version. pull request from other branches for merging and tagged as
 `cesm-coupling` branch was copied to this in July 2 2025, for further development.
 
 ## serial branch (inactive)
-Pprevious main branch was renamed to this on July 2nd 2025, and locked since then. 
+Pprevious `main` branch was renamed to this on July 2nd 2025, and locked since then. 
 
 ## cesm-coupling branch (inactive)
 This branch was copied to main on July 2nd 2025, and cesm-coupling has been locked (no more changes allowed).
