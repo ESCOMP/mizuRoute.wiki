@@ -15,5 +15,5 @@ Some of mizuRoute online documentations:
 
 ## Instructions
 
-* [github instruction](https://github.com/ESCOMP/mizuRoute/wiki/github-branch,-merge-process)
+* [github information](https://github.com/ESCOMP/mizuRoute/wiki/github-branch,-merge-process) - mizuRoute specific branch and merge processes
 * [Fortran code convention](https://github.com/ESCOMP/mizuRoute/wiki/Fortran-coding-convention)
