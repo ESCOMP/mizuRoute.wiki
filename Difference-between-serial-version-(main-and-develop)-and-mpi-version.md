@@ -1,3 +1,4 @@
+Though serial is locked, and not updated, serial is expected to be compiled and run (NOTE it is not tested with later compiler version). here are differences between main branch and serial branch (for tagging, v1.x.x)
 
 | capability  | serial | main | note |
 | ------------- | ------------- |------------- |------------- |
