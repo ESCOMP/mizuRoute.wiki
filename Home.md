@@ -1,8 +1,8 @@
 # Welcome to the mizuRoute wiki!
 
-Some of mizuRoute online documentations:
+This is information and notes for code development. 
 
-[Technical descriptions](https://mizuroute.readthedocs.io/en/latest/)
+For mizuRoute online user-guide and technical documentations, please go to [Technical descriptions](https://mizuroute.readthedocs.io/en/latest/)
 
 ## Meeting Notes
 
