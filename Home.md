@@ -11,7 +11,8 @@ Some of mizuRoute online documentations:
 
 ## Status notes
 
-* [Status of cesm coupling](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute)
+* [cesm coupling](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute)
+* [serial vs. main](https://github.com/ESCOMP/mizuRoute/wiki/Difference-between-serial-version-(main-and-develop)-and-mpi-version)
 
 ## Instructions
 
