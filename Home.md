@@ -11,7 +11,7 @@ Some of mizuRoute online documentations:
 
 ## Status notes
 
-* [Status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute)
+* [Status of cesm coupling](https://github.com/ESCOMP/mizuRoute/wiki/Status-of-mizuRoute)
 
 ## Instructions
 
