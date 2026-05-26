@@ -24,7 +24,7 @@ You will see 5 branches in ESCOMP/mizuRoute repository:
 
   * The code used for Mizukami et al., 2021 JAME (locked)
 
-Pleas see [how to rename a branch in git](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch)
+Pleas see [how to rename a branch in git](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch) to understand how the branches were renamed and the consequences
 
 Please see [discussion #540](https://github.com/ESCOMP/mizuRoute/discussions/540)
 
