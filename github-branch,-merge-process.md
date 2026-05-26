@@ -2,18 +2,29 @@
 
 You will see 5 branches in ESCOMP/mizuRoute repository: 
 
-### main branch
-MPI parallel version. Pull request from other branches for merging and tagged as version from this branch. 
+**1. main branch**
+       
+  * MPI parallel version. Pull request from other branches for merging and tagged as version from this branch.
 
-`cesm-coupling` branch was copied to this in July 2 2025, for further development.
+  * `cesm-coupling` branch was copied to this in July 2 2025, for further development.
 
-### serial branch (inactive)
-Pprevious `main` branch was renamed to this on July 2nd 2025, and locked since then. 
+**2. serial branch (inactive)**
 
-### cesm-coupling branch (inactive)
-This branch was copied to main on July 2nd 2025, and cesm-coupling has been locked (no more changes allowed).
+  * Pprevious `main` branch was renamed to this on July 2nd 2025, and locked since then. 
 
-see [how to rename a branch in git](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch)
+**3. cesm-coupling branch (inactive)**
+
+  * This branch was copied to main on July 2nd 2025, and cesm-coupling has been locked (no more changes allowed).
+
+4. gh-pages
+
+  * github page for webpage (not very active)
+
+5. JAMS2021_mizukame_et_al
+
+  * The code used for Mizukami et al., 2021 JAME (locked)
+
+Pleas see [how to rename a branch in git](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch)
 
 Please see [discussion #540](https://github.com/ESCOMP/mizuRoute/discussions/540)
 
