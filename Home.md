@@ -16,6 +16,7 @@ For mizuRoute online user-guide and technical documentations, please go to [Tech
 
 ## Instructions
 
+* [testing codes](https://github.com/ESCOMP/mizuRoute/wiki/Testing-codes)
 * [github information](https://github.com/ESCOMP/mizuRoute/wiki/github-branch,-merge-process) - mizuRoute specific branch and merge processes
 * [tagging](https://github.com/ESCOMP/mizuRoute/wiki/Tagging-for-version)
 * [Fortran code convention](https://github.com/ESCOMP/mizuRoute/wiki/Fortran-coding-convention)
