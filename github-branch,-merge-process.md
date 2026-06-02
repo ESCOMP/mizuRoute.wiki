@@ -16,11 +16,11 @@ You will see 5 branches in ESCOMP/mizuRoute repository:
 
   * This branch was copied to main on July 2nd 2025, and cesm-coupling has been locked (no more changes allowed).
 
-4. gh-pages
+**4. gh-pages**
 
   * github page for webpage (not very active)
 
-5. JAMS2021_mizukame_et_al
+**5. JAMS2021_mizukame_et_al**
 
   * The code used for Mizukami et al., 2021 JAME (locked)
 
