@@ -119,7 +119,6 @@ xxxx
 
 ## Functions/Procedures <a name="procedures"></a>
 #### Required
-* The `SAVE` statement is discouraged; use module variables for state saving.
 * Do not use an entry in a function subprogram.
 * Functions must not have pointer results.
 * The names of intrinsic functions (e.g., `SUM`) should not be used for user-defined functions.
@@ -127,6 +126,7 @@ xxxx
 * All communication with the module should be through the argument list or it should access its module variables.
 
 #### Recommended
+* The `SAVE` statement is in general discouraged; use module variables for state saving.
 * All dummy arguments, except pointers, should include the `INTENT` clause in their declaration
 * Limit use of type specific intrinsic functions (e.g., `AMAX`, `DMAX` - use `MAX` in all cases).
 * Avoid statically dimensioned array arguments in a function/subroutine.
