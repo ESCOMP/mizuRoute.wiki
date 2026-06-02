@@ -34,7 +34,7 @@ Merging branches in ESCOMP require pull-request.  No direct merge by git push is
 
 **Current practice:**
 
-Just pull-request a working branch in personal git repository to main branch.
+Pull-request a working branch in personal git repository to main branch under ESCOMP/mizuRoute.
 
 **Previous practice:**
 
