@@ -9,7 +9,7 @@ Talked about CESM (cesm2_0_beta10-1350-g3c5a71a) runs with mizuRoute.
  
 Hybrid run using restart file for mizuRoute created by other run failed after the 1st time step if using ROF-OCEN nearest neighbor mapping file, but the error message is unclear. Indicating CLUBB failed, but we suspect the ocean model failed. It runs without ROF-OCEN mapping input for 3yrs without error. Confirm  CESM (cesm2_0_beta10-1350-g3c5a71a) runs with MOSART for hybrid run for 5 years.
 
-Use $CESMROOT/cime/tools/mapping/map_field to check the remapped discharge field with the ROF-OCEN mapping file (tool under cime6.1.146), Remapped discharge at the ocean filed looks ok, but not sure if the magnitude of remapped field are ok, and need to compare to MOSART case. I used this tool to remap the 1st time step discharge from failed cesm mizuRoute run (there is history output netcdf including the 1st time step result).
+Use `$CESMROOT/cime/tools/mapping/map_field` to check the remapped discharge field with the ROF-OCEN mapping file (tool under cime6.1.146), Remapped discharge at the ocean filed looks ok, but not sure if the magnitude of remapped field are ok, and need to compare to MOSART case. I used this tool to remap the 1st time step discharge from failed cesm mizuRoute run (there is history output netcdf including the 1st time step result).
 
 
 # May 12th 2026
