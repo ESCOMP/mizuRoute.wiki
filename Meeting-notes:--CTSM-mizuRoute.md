@@ -5,8 +5,11 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # July 21st 2026
 
-# July 11th 2026
+We figured out that the smoothed mapping files had the wrong units for area. And Naoki found that we needed to divide by R^2 to convert units of area from the m^2 in the topo file to steradian on the mesh/mapping files, rather than just R.
 
+# July 7th 2026
+
+Working on getting a case to work. Naoki sent a case to isolate if the problem was from adding the mapping file between ROF and OCN. That case failed so indicated that it was a problem with that mapping.
 
 # June 9th 2026
 
