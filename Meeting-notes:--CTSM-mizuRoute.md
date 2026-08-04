@@ -5,6 +5,11 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # August, 4th, 2026 Meeting with Dave L.
 
+Action items
+Look at budget (need to turn on). 
+Try creating hru based rof-ocen mapping. 
+
+
 ## Agenda:
 - Coupled simulation progress
    - Based on cesm3_0_alpha08a
