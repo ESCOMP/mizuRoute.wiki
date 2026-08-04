@@ -7,11 +7,16 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 ## Agenda:
 - Coupled simulation progress
+   - Based on cesm3_0_alpha08a
+   - Trying to match an older simulation, most important is comparing to MOSART
+   - Plots to show
    - Got smoothing for ROF to OCN working
    - Fixed various problems for area
-   - Matching defaults that MOSART uses
+   - Matching defaults that MOSART uses: 
    - area correction in place
-- Still need to handle ocean data
+- Still need to handle:
+   - Direct to ocean data for coasts/islands where land_frac > 0.0 but ROF is ocean
+   - GLC to ROF direct
 - Tracer work
 - FYI: SUMMA will be coupling to mizuRoute
 
