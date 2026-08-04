@@ -3,6 +3,18 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting. 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# August, 4th, 2026 Meeting with Dave L.
+
+## Agenda:
+- Coupled simulation progress
+   - Got smoothing for ROF to OCN working
+   - Fixed various problems for area
+   - Matching defaults that MOSART uses
+   - area correction in place
+- Still need to handle ocean data
+- Tracer work
+- FYI: SUMMA will be coupling to mizuRoute
+
 # July 21st 2026
 
 We figured out that the smoothed mapping files had the wrong units for area. And Naoki found that we needed to divide by R^2 to convert units of area from the m^2 in the topo file to steradian on the mesh/mapping files, rather than just R.
