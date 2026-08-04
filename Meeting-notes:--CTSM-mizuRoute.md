@@ -18,6 +18,8 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
    - Direct to ocean data for coasts/islands where land_frac > 0.0 but ROF is ocean
    - GLC to ROF direct
 - Tracer work
+   - Need to test with something
+   - Are water isotopes possible to pass
 - FYI: SUMMA will be coupling to mizuRoute
 
 # July 21st 2026
