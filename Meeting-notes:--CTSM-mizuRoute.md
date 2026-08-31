@@ -5,9 +5,9 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # September, 1st, 2026
 
-after including glc_runoff and expanding r05mz grid to cover land model land grid, there is still "big" water balance error (~0.01 kg/m2/s) compared to MOSART (~0.0003 kg/m2/s), 30 times larger. 
+After including glc_runoff and expanding r05mz grid to cover land model land grid, there is still "big" water balance error (~0.01 kg/m2/s) compared to MOSART (~0.0003 kg/m2/s), 30 times larger. 
 
-Things to check. model area, mesh area, area used rof_to_ocen mapping. direct_to_outlet routing check. 
+Things to check: model area, mesh area, area used rof_to_ocen mapping (0.5-deg area in nns mapping is different between MOSART and mizuRoute). Direct_to_outlet routing check. 
 
 maybe good to have unit-test for direct_to_outlet routines
 relevant lines:
