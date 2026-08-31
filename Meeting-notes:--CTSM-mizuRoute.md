@@ -3,6 +3,22 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting. 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# September, 1st, 2026
+
+after including glc_runoff and expanding r05mz grid to cover land model land grid, there is still "big" water balance error (~0.01 kg/m2/s) compared to MOSART (~0.0003 kg/m2/s), 30 times larger. 
+
+Things to check. model area, mesh area, area used rof_to_ocen mapping. direct_to_outlet routing check. 
+
+maybe good to have unit-test for direct_to_outlet routines
+relevant lines:
+https://github.com/ESCOMP/mizuRoute/blob/72ebcf693906cc9b5e3332e334ebae6fde55619b/route/build/src/mpi_process.f90#L287
+https://github.com/ESCOMP/mizuRoute/blob/72ebcf693906cc9b5e3332e334ebae6fde55619b/route/build/src/mpi_process.f90#L2912
+https://github.com/ESCOMP/mizuRoute/blob/72ebcf693906cc9b5e3332e334ebae6fde55619b/route/build/cpl/RtmMod.F90#L504
+https://github.com/ESCOMP/mizuRoute/blob/72ebcf693906cc9b5e3332e334ebae6fde55619b/route/build/src/mpi_utils.f90#L880
+
+
+
+
 # August, 4th, 2026 Meeting with Dave L.
 
 Action items
