@@ -3,6 +3,10 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting. 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# September, 16st, 2026
+
+
+
 # September, 1st, 2026
 
 After including glc_runoff and expanding r05mz grid to cover land model land grid, there is still "big" water balance error (~0.01 kg/m2/s) compared to MOSART (~0.0003 kg/m2/s), 30 times larger. 
