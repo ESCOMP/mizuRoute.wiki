@@ -5,13 +5,13 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # September, 16st, 2026
 
-Summarize budget table description (so don't forget how to read the table) in CESM coupled run - budget report #573. and close it.  
+Merged unit conversion for direct transfer to outlet- #650, so that ready for new tag, v2.3.0
 
-Move project [planning for tags and PR's](https://github.com/orgs/ESCOMP/projects/14) to milestone
+Closing Issue #526 - Make a note that pass-through test show no loss of water and budget is nearly closed, and close it. 
 
-Issue #526 - Make a note that pass-through test show no loss of water and budget is nearly closed, and close it. 
+Closing discussion #573 (CESM coupled run - budget report). Summarize budget table description (so don't forget how to read the table)  
 
-Tagging v2.3.0
+Plan to move project [planning for tags and PR's](https://github.com/orgs/ESCOMP/projects/14) to milestone that includes relevant issues and PR. Erik created v2.3.0 milestone. Need to attach issues and PRs
 
 
 # September, 1st, 2026
