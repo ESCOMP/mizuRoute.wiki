@@ -5,6 +5,13 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 # September, 16st, 2026
 
+Summarize budget table description (so don't forget how to read the table) in CESM coupled run - budget report #573. and close it.  
+
+Move project [planning for tags and PR's](https://github.com/orgs/ESCOMP/projects/14) to milestone
+
+Issue #526 - Make a note that pass-through test show no loss of water and budget is nearly closed, and close it. 
+
+Tagging v2.3.0
 
 
 # September, 1st, 2026
