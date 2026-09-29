@@ -3,6 +3,11 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting. 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# September, 29st, 2026
+
+Went through John's PR (it is ready to be reviewed). Added a comment and a question. Erik will look later. 
+
+
 # September, 16st, 2026
 
 Merged unit conversion for direct transfer to outlet- #650, so that ready for new tag, v2.3.0
