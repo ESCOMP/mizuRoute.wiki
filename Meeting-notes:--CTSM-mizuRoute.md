@@ -10,8 +10,9 @@ Went through John's PR (it is ready to be reviewed). Added a comment and a quest
 To-do
 * test current CTSM with mizuRoute main branch to make sure runoff mapping is ok
 * HDMA, HDMA-lake, 0.5 degree. with irrigation options.
-* tagging v3.2.0
 * close #426
+* tagging v3.2.0
+
 
 # September, 16st, 2026
 
