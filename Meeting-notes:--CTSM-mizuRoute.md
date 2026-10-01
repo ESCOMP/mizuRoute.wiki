@@ -7,6 +7,11 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 
 Went through John's PR (it is ready to be reviewed). Added a comment and a question. Erik will look later. 
 
+To-do
+* test current CTSM with mizuRoute main branch to make sure runoff mapping is ok
+* HDMA, HDMA-lake, 0.5 degree. with irrigation options.
+* tagging v3.2.0
+* close #426
 
 # September, 16st, 2026
 
