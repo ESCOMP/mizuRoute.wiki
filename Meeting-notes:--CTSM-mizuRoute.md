@@ -3,6 +3,19 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting. 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# November 2nd, 2026
+
+Meeting with Dave 
+
+Agenda:
+- Naoki, show budget with MOM, and other fully coupled results
+- Results with new (new to us) global grid (HydroSHEDS) that allows ESMF mapping on the fly (https://www.hydrosheds.org/)
+- Used Codex to convert HydroSHEDS shape file to mesh and network (fixed holes and mismatches)
+- An issue is that we need to add some extra cells in catchment mesh for the mismatch of mizuRoute land/ocean grid with CTSM
+- Need for moving mizuRoute grids to the new MOM t233 grid (Post-CESM3 release)
+- Greenland and Antarctica river maps (have Greenland, and Antarctica from Sean)
+- Naoki needs a Claude account (can CGD give him one? RAL needs a project code that pays for it)
+
 # September, 29st, 2026
 
 Went through John's PR (it is ready to be reviewed). Added a comment and a question. Erik will look later. 
