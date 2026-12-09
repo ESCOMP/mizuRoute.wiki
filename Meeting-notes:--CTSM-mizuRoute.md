@@ -3,6 +3,12 @@ Link to [status of mizuRoute](https://github.com/ESCOMP/mizuRoute/wiki/Status-of
 Notes from (roughly) weekly meeting. 
 From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to the other high priority obligation for Erik
 
+# December 9th, 2026
+
+- Three PRs, stand-alone regression test, ctl-toml conversion tool and removing namelist. 
+- Going over CESM and CTSM test cases. 
+
+
 # November 2nd, 2026
 
 Meeting with Dave 
