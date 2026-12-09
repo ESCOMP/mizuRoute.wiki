@@ -8,6 +8,8 @@ From Oct 1st 2023 is bi-weekly, and paused from August and September 2025 due to
 - Three PRs, stand-alone regression test, ctl-toml conversion tool and removing namelist. 
 - Going over CESM and CTSM test cases. 
 
+Priority is to 1) merge these three PRs and 2) complete hydroshed network/mesh, then 3) work on tracer PR (resolve conflict and merge), and work on issue #661 (this takes some thinking and testing outside fortran code on physics)  
+
 
 # November 2nd, 2026
 
